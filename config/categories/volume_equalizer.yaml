@@ -1,0 +1,113 @@
+category_id: volume_equalizer
+display_name: 音量均衡器
+family: utility
+description: 多频段音效均衡、低音调校与频谱可视化音频工具。
+monetization_mode: regular
+is_game: false
+allow_reward_copy: false
+allow_cash_emoji: false
+allowed_styles:
+- japanese_cel
+- korean_manhwa
+- american_pop
+- modern_flat
+- clay_paper
+- watercolor_storybook
+- natural_lifestyle_photo
+- miniature_3d
+default_styles:
+- miniature_3d
+- modern_flat
+- korean_manhwa
+excluded_styles:
+- retro_pixel
+brand_cta_hex: '#5B21B6'
+cta_palette:
+- '#5B21B6'
+- '#0E7490'
+- '#1E40AF'
+- '#BE185D'
+- '#4338CA'
+dual_world_mode: unified
+scenes:
+- scene_id: vinyl_listening_nook
+  label: 黑胶试听角
+  prompt_hint: warm walnut shelf with turntable, glowing spectrum strip, and sleek EQ sliders
+  lighting: amber dusk studio mood light
+- scene_id: mixing_console_closeup
+  label: 调音台推子特写
+  prompt_hint: angled studio audio console with tactile metallic faders and crisp glowing bars
+  lighting: clean indigo and coral rim light
+- scene_id: subway_headphones_glow
+  label: 通勤耳机律动
+  prompt_hint: stylized sleek headphones floating amid translucent violet acoustic wave ribbons
+  lighting: crisp twilight atmospheric glow
+- scene_id: midnight_synth_desk
+  label: 深夜音频桌面
+  prompt_hint: tidy studio desk featuring compact speaker monitor, rotary dial, and soft equalizer arc
+  lighting: warm tungsten lamp with cool cyan rim
+- scene_id: acoustic_foam_booth
+  label: 录音棚声学墙
+  prompt_hint: minimal textured acoustic wall framing suspended glowing frequency equalizer columns
+  lighting: balanced soft studio key light
+- scene_id: home_theater_shelf
+  label: 客厅声场音箱
+  prompt_hint: clean contemporary soundbar credenza with subtle rising pastel audio wave curves
+  lighting: gentle evening living-room glow
+- scene_id: jogging_park_audio
+  label: 晨跑音频节奏
+  prompt_hint: clean park trail bench with sleek earbuds case radiating crisp geometric sound rings
+  lighting: fresh bright sunrise daylight
+- scene_id: cafe_focus_audio
+  label: 咖啡馆降噪调音
+  prompt_hint: calm wooden cafe corner with matte headphones and neat floating EQ knob dial
+  lighting: soft warm afternoon daylight
+- scene_id: minimal_pedestal_waves
+  label: 极简声波陈列台
+  prompt_hint: sleek matte slate plinth holding illuminated glass spectrum equalizer bars
+  lighting: crisp dramatic museum rim light
+gameplay_contract:
+  core_action: slide tactile multi-band EQ faders alongside luminous acoustic spectrum bars
+  forbidden_visuals:
+  - exaggerated 1000% volume claim
+  - broken speaker warning
+  ui_focus: clean vertical sliders, rotary bass knob, smooth glowing wave ribbons
+forbidden_terms:
+- 200% boost
+- 500% boost
+- 1000% louder
+- blown speaker
+value_pillars:
+- pillar_id: tactile_faders
+  label: 多段推子细腻调校
+  summary: 用精致旋钮和推子传达专业可控感
+  angles:
+  - curiosity
+  - calm_ritual
+- pillar_id: living_spectrum
+  label: 可视化律动频谱
+  summary: 干净发光波纹呈现层次清晰的音色
+  angles:
+  - instant_thrill
+  - fresh_drop
+- pillar_id: daily_listening
+  label: 耳机与音箱随心切换
+  summary: 贴近通勤、试听与夜晚专注场景
+  angles:
+  - light_challenge
+default_cta_labels:
+  EN: Open Now
+  PT: Abrir Agora
+  JA: 今すぐ開く
+  KO: 지금 열기
+  ES: Abrir Ahora
+  ID: Buka Sekarang
+reference_keywords:
+- equalizer
+- bass booster
+- audio spectrum
+- EQ faders
+safety_notes:
+- 避免夸大音量倍率数字（如 500%/1000%）或损坏扬声器的夸张表达
+cooldown_batches: 3
+enabled: true

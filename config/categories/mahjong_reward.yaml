@@ -1,0 +1,122 @@
+category_id: mahjong_reward
+display_name: 麻将（网赚）
+family: finance_reward
+description: 经典大字麻将配对消除游戏，结合礼盒、转盘与金币任务激励体验。
+monetization_mode: reward
+is_game: true
+allow_reward_copy: true
+allow_cash_emoji: true
+allowed_styles:
+- japanese_cel
+- korean_manhwa
+- american_pop
+- modern_flat
+- clay_paper
+- watercolor_storybook
+- miniature_3d
+- neon_arcade
+- retro_pixel
+default_styles:
+- miniature_3d
+- japanese_cel
+- clay_paper
+- watercolor_storybook
+excluded_styles:
+- natural_lifestyle_photo
+brand_cta_hex: '#166534'
+cta_palette:
+- '#166534'
+- '#B45309'
+- '#9A3412'
+- '#0F766E'
+- '#BE123C'
+dual_world_mode: unified
+scenes:
+- scene_id: jade_chest_pair
+  label: 翡翠牌对开宝箱
+  prompt_hint: emerald felt board highlighting matched ivory tiles unlocking a radiant gilded chest
+  lighting: warm crisp studio lighting
+- scene_id: golden_fan_wheel
+  label: 金扇转盘牌桌
+  prompt_hint: stylish teal tabletop framed by golden folding-fan wheel and glowing matched tile pairs
+  lighting: warm celebratory daylight
+- scene_id: lantern_gift_parlor
+  label: 灯笼茶室礼盒
+  prompt_hint: cozy glowing pavilion table displaying crisp jade tile rows beside an opening red-gold gift
+  lighting: rich amber evening lantern light
+- scene_id: bamboo_piggy_match
+  label: 竹案金猪好礼
+  prompt_hint: calm carved bamboo mat pairing chunky crisp tiles with a gleaming golden piggy emblem
+  lighting: fresh morning sunlit glow
+- scene_id: blossom_bonus_tray
+  label: 春樱锦盒配对
+  prompt_hint: bright cherry-blossom edged tray sparkling as twin tiles burst toward a shiny star ribbon
+  lighting: gentle warm spring daylight
+- scene_id: celadon_prize_board
+  label: 青瓷釉盘连对
+  prompt_hint: refined celadon board featuring crisp engraved pairs feeding glowing golden coin arcs
+  lighting: even bright studio light
+- scene_id: clay_fortune_table
+  label: 黏土招福茶桌
+  prompt_hint: tactile handcrafted miniature table pairing plump glossy mahjong tiles beside prize box
+  lighting: cheerful softbox key light
+- scene_id: autumn_scroll_bonus
+  label: 秋枫卷轴奖励
+  prompt_hint: warm crimson maple border framing clean ivory tile rows and shiny golden ticket cue
+  lighting: golden late-autumn sunlight
+- scene_id: minimal_slate_reward
+  label: 素雅护眼奖励盘
+  prompt_hint: calm slate-teal felt emphasizing giant legible matching pair and crisp gold reward seal
+  lighting: clean bright diffused daylight
+gameplay_contract:
+  core_action: pair bold engraved ivory-and-jade mahjong tiles cleanly to reveal sparkling golden reward chests or bonus coins
+  forbidden_visuals:
+  - guaranteed cash amounts
+  - fake bank transfer screenshots
+  - natural photo clutter
+  ui_focus: large legible matching tile pair + crisp celebratory golden reward cue
+forbidden_terms:
+- guaranteed payout
+- 100% cash out
+- get rich quick
+- instant bank deposit
+- fixed daily income
+- zero effort salary
+- guaranteed jackpot
+value_pillars:
+- pillar_id: pair_to_unlock
+  label: 成对消除领好礼
+  summary: 把清晰大字牌配对与礼盒转盘奖励直连
+  angles:
+  - reward_hook
+  - instant_thrill
+- pillar_id: eye_friendly_tiles
+  label: 大字清晰护眼舒心
+  summary: 温润玉质牌面提升点击亲和力
+  angles:
+  - calm_ritual
+  - fresh_drop
+- pillar_id: transparent_rewards
+  label: 激励反馈真实克制
+  summary: 允许合理金币/礼盒 Emoji，不虚构收益数字
+  angles:
+  - curiosity
+  - light_challenge
+default_cta_labels:
+  EN: Claim & Play
+  PT: Jogar e Ganhar
+  JA: 報酬と遊ぶ
+  KO: 보상 받기
+  ES: Jugar y Ganar
+  ID: Main & Klaim
+reference_keywords:
+- mahjong rewards
+- tile match bonus
+- gift chest
+- jade tiles
+safety_notes:
+- 奖励品类仅表达真实任务进度、抽奖转盘、礼盒或金币反馈，不承诺固定收益或保底提现金额
+- 不虚构具体到账数字、银行流水或瞬时暴富界面
+- 排除自然生活摄影，保持大字可读性与正向奖励表达
+cooldown_batches: 3
+enabled: true

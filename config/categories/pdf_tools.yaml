@@ -1,0 +1,114 @@
+category_id: pdf_tools
+display_name: PDF
+family: productivity
+description: 多格式文档阅读、拆分合并、扫描归档与电子签名效率工具。
+monetization_mode: regular
+is_game: false
+allow_reward_copy: false
+allow_cash_emoji: false
+allowed_styles:
+- japanese_cel
+- korean_manhwa
+- american_pop
+- modern_flat
+- clay_paper
+- watercolor_storybook
+- natural_lifestyle_photo
+- miniature_3d
+default_styles:
+- modern_flat
+- miniature_3d
+- natural_lifestyle_photo
+excluded_styles:
+- neon_arcade
+- retro_pixel
+brand_cta_hex: '#B91C1C'
+cta_palette:
+- '#B91C1C'
+- '#1E40AF'
+- '#0F766E'
+- '#374151'
+- '#991B1B'
+dual_world_mode: unified
+scenes:
+- scene_id: architect_drafting_desk
+  label: 建筑师绘图桌
+  prompt_hint: wide studio drafting table with neatly layered paper blueprints and brass pen
+  lighting: crisp diffused north window light
+- scene_id: library_study_carrel
+  label: 图书馆阅览桌
+  prompt_hint: quiet wooden study table with tabbed binder, fountain pen, and reading lamp
+  lighting: soft warm study lamp glow
+- scene_id: co_working_glass_booth
+  label: 共享办公隔间
+  prompt_hint: bright minimalist booth with sleek tablet showing abstract page thumbnails
+  lighting: airy daylight through frosted glass
+- scene_id: campus_lecture_desk
+  label: 校园阶梯教室桌
+  prompt_hint: clean classroom desk with color-coded lecture handouts and highlighter marker
+  lighting: bright morning classroom light
+- scene_id: print_shop_sorting_tray
+  label: 图文店整理台
+  prompt_hint: organized print studio counter with crisp bound reports and paper trimmer
+  lighting: neutral overhead studio lighting
+- scene_id: cafe_notebook_review
+  label: 咖啡桌文档审阅
+  prompt_hint: quiet corner wooden table with neat folder, spectacles, and ceramic cup
+  lighting: warm afternoon dappled sunlight
+- scene_id: home_office_organizer
+  label: 居家办公归档架
+  prompt_hint: tidy floating wooden wall shelf with slim color-tabbed document boxes
+  lighting: clean natural morning daylight
+- scene_id: studio_flatlay_contract
+  label: 桌面俯拍批注
+  prompt_hint: overhead flatlay of stacked ivory document sheets, red ribbon clip, and stylus
+  lighting: soft even shadowless studio light
+- scene_id: commuter_train_tablet
+  label: 通勤列车阅读
+  prompt_hint: calm train window tray holding slim tablet and sleek e-pen over paper stack
+  lighting: golden sunrise window light
+gameplay_contract:
+  core_action: organize, merge, annotate, or sign crisp layered document sheets
+  forbidden_visuals:
+  - fake compression percentage
+  - readable real contract PII
+  - system virus alert
+  ui_focus: clean paper stack, highlight bar, stylized signature pen nib
+forbidden_terms:
+- fake file size
+- legally binding guarantee
+- system corrupted
+value_pillars:
+- pillar_id: merge_and_split
+  label: 分拆合并一步到位
+  summary: 用整洁叠页传达快速文档整理
+  angles:
+  - instant_thrill
+  - fresh_drop
+- pillar_id: clean_signing
+  label: 随时批注与签名
+  summary: 强调清晰笔触与轻量办公体验
+  angles:
+  - calm_ritual
+  - curiosity
+- pillar_id: multi_format_hub
+  label: 多格式随身归档
+  summary: 呈现多种文件标签井然有序
+  angles:
+  - light_challenge
+default_cta_labels:
+  EN: Open Now
+  PT: Abrir Agora
+  JA: 今すぐ開く
+  KO: 지금 열기
+  ES: Abrir Ahora
+  ID: Buka Sekarang
+reference_keywords:
+- PDF reader
+- document scanner
+- merge PDF
+- sign docs
+safety_notes:
+- 不伪造具体压缩前后体积数字或真实个人证件/合同信息
+cooldown_batches: 3
+enabled: true

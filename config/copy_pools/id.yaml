@@ -1,0 +1,405 @@
+schema_version: 1
+language_code: ID
+locale: id-ID
+max_cta_chars: 18
+require_non_latin: false
+banned_english_leak_min_len: 3
+english_leak_allowlist:
+  - OK
+  - HD
+  - 4K
+  - 3D
+  - VIP
+  - PRO
+  - PDF
+  - AI
+  - TOP
+  - POP
+  - APP
+  - GAS
+  - SERU
+banned_mt_terms:
+  - bad: snag
+    replacement: ambil
+    reason: English leak / awkward MT term
+  - bad: 消去キャッシュ
+    replacement: bersihkan ruang
+    reason: Cross-language MT artifact leak
+  - bad: がるろーえ
+    replacement: coba sekarang
+    reason: Corrupted MT artifact leak
+  - bad: klik di sini segera
+    replacement: buka sekarang
+    reason: Spammy phrasing
+  - bad: uang pasti cair
+    replacement: bonus spesial
+    reason: Avoid misleading guaranteed-earnings wording
+reward_only_terms:
+  - uang tunai
+  - tarik saldo
+  - koin bonus
+  - roda keberuntungan
+  - peti harta
+  - kartu gosok
+  - celengan emas
+  - hadiah
+  - "💰"
+  - "💵"
+  - "🪙"
+invalid_symbols:
+  - "\ufffd"
+  - "□"
+  - "■"
+  - "◆"
+  - "◇"
+  - "▲"
+  - "▼"
+  - "►"
+  - "▸"
+  - "●"
+  - "○"
+  - "※"
+  - "√"
+  - "✗"
+copy_angles:
+  curiosity:
+    regular:
+      - headline: "Lihat yang baru hari ini ✨"
+        cta: "Lihat Yuk"
+        push_901:
+          title: "Ada pilihan baru yang muncul 👀"
+          body: "Buka {category_label} dan cek kejutan spesial hari ini."
+        push_902:
+          title: "Penasaran isinya apa?"
+          body: "Sekali tap langsung menuju momen terbaik {scene_hint}."
+        push_903:
+          title: "Intip sebentar yuk"
+          body: "Mampir ke {category_label} dan lihat sorotan hari ini."
+      - headline: "Ada kejutan seru menunggu"
+        cta: "Intip"
+        push_901:
+          title: "Sentuhan baru di layar kamu ✨"
+          body: "Pilihan favorit berikutnya di {category_label} sudah siap."
+        push_902:
+          title: "Sudah lihat pembaruan ini?"
+          body: "Balik sebentar dan cek tampilan terbaru hari ini."
+        push_903:
+          title: "Cuma sepuluh detik saja"
+          body: "Masuk ke {category_label} dan temukan yang lagi ramai."
+    reward:
+      - headline: "Ada bonus misteri hari ini 🎁"
+        cta: "Klaim"
+        push_901:
+          title: "Bonus koin sudah terbuka! 💰"
+          body: "Buka {category_label} buat cek tambahan seru hari ini."
+        push_902:
+          title: "Yuk buka kotak hari ini? 🪙"
+          body: "Satu ronde ringan {scene_hint} siap tambah koin kamu."
+        push_903:
+          title: "Intip cepat, bonus manis 💵"
+          body: "Mampir lagi buat main santai dan kumpulkan progres."
+      - headline: "Cek isi peti yang berkilau ✨"
+        cta: "Cek Bonus"
+        push_901:
+          title: "Peti hadiah lagi menyala 🎁"
+          body: "Tap buat lihat koin bonus yang siap di {category_label}."
+        push_902:
+          title: "Ada yang berkilau baru masuk 💰"
+          body: "Lihat keseruan di ronde unggulan hari ini."
+        push_903:
+          title: "Sekali tap langsung terbuka 🪙"
+          body: "Main sebentar dan nikmati ekstra hari ini."
+  instant_thrill:
+    regular:
+      - headline: "Langsung seru sekali tap ⚡"
+        cta: "Mulai"
+        push_901:
+          title: "Langsung gas ke keseruan!"
+          body: "Tanpa tunggu lama—buka {category_label} dan nikmati ritmenya."
+        push_902:
+          title: "Ada 2 menit buat segarkan diri? 🔥"
+          body: "Coba satu sesi ringan {scene_hint} sekarang juga."
+        push_903:
+          title: "Cepat, mulus, siap jalan"
+          body: "Lanjutkan momen terbaikmu di {category_label}."
+      - headline: "Selingan cepat bikin segar"
+        cta: "Main Yuk"
+        push_901:
+          title: "Ritme pas buat sekarang ⚡"
+          body: "Buka dan nikmati sorotan paling gesit di {category_label}."
+        push_902:
+          title: "Pas banget buat istirahat"
+          body: "Waktu mepet? Satu ronde singkat sudah bikin senang."
+        push_903:
+          title: "Semua sudah siap"
+          body: "Tinggal tap dan nikmati langkah berikutnya."
+    reward:
+      - headline: "Putar cepat, kumpulkan koin! 🪙"
+        cta: "Putar Yuk"
+        push_901:
+          title: "Ronde gesit, semangat bonus! 💰"
+          body: "Masuk ke {category_label} dan kumpulkan koin sambil santai."
+        push_902:
+          title: "Dorongan ekstra lagi aktif 💵"
+          body: "Sesi singkat tetap bisa bantu tambah progres."
+        push_903:
+          title: "Jaga ritme berkilau kamu 🔥"
+          body: "Tap sekarang dan nikmati tambahan koin seru."
+      - headline: "Aksi ringan penuh ekstra ✨"
+        cta: "Coba Yuk"
+        push_901:
+          title: "Ronde spesial dimulai! 🎉"
+          body: "Main sebentar di {category_label} biar hadiah makin dekat."
+        push_902:
+          title: "Semangatmu makin bernilai 🪙"
+          body: "Balik selagi dorongan ekstra masih menyala."
+        push_903:
+          title: "Sekali tap langsung asyik 💰"
+          body: "Ringkas, ceria, dan penuh kejutan manis."
+  fresh_drop:
+    regular:
+      - headline: "Pilihan terbaru sudah hadir"
+        cta: "Lihat Baru"
+        push_901:
+          title: "Daftar segar baru rilis ✨"
+          body: "Pilihan baru {scene_hint} sudah masuk ke {category_label}."
+        push_902:
+          title: "Tampilan rapi, nuansa baru"
+          body: "Cek kumpulan terbaru yang dipilih buat kamu."
+        push_903:
+          title: "Diperbarui buat hari ini"
+          body: "Mampir buat lihat apa saja yang baru masuk."
+      - headline: "Set baru siap dijelajahi"
+        cta: "Jelajahi"
+        push_901:
+          title: "Pembaruan segar sudah aktif"
+          body: "Pilih favoritmu lebih dulu dari yang lain."
+        push_902:
+          title: "Gaya baru siap dicoba"
+          body: "Masuk ke {category_label} dan lihat paket hari ini."
+        push_903:
+          title: "Segar buat temani harimu"
+          body: "Mampir kapan saja saat butuh suasana baru."
+    reward:
+      - headline: "Bonus baru resmi dibuka! 🎁"
+        cta: "Ambil"
+        push_901:
+          title: "Menu bonus segar hadir 💰"
+          body: "Target harian dan koin bonus siap di {category_label}."
+        push_902:
+          title: "Ekstra baru hari ini 🪙"
+          body: "Buka tantangan {scene_hint} terbaru dan mulai kumpulkan."
+        push_903:
+          title: "Jangan lewatkan ronde baru 💵"
+          body: "Cek acara terbaru sebelum berganti."
+      - headline: "Tahap bonus baru terbuka ✨"
+        cta: "Buka"
+        push_901:
+          title: "Semua sudah diperbarui! 🎉"
+          body: "Kotak dan misi baru hadir di {category_label}."
+        push_902:
+          title: "Harta harian baru masuk 💰"
+          body: "Lihat sebentar daftar bonus segar hari ini."
+        push_903:
+          title: "Koin baru siap dikumpulkan 🪙"
+          body: "Masuk sekarang buat mulai kumpulkan."
+  light_challenge:
+    regular:
+      - headline: "Bisa lewati ronde ini?"
+        cta: "Coba"
+        push_901:
+          title: "Siap untuk tantangan ringan?"
+          body: "Uji fokusmu di {scene_hint} dalam {category_label}."
+        push_902:
+          title: "Satu langkah bikin beda"
+          body: "Bisa selesai lebih mulus dari sebelumnya?"
+        push_903:
+          title: "Pemanasan seru buat otak"
+          body: "Masuk untuk sesi ringan tanpa ribet."
+      - headline: "Yuk pecahkan rekor terbaik"
+        cta: "Ikut"
+        push_901:
+          title: "Catatan terbaikmu menunggu"
+          body: "Buka {category_label} dan cek ritmemu hari ini."
+        push_902:
+          title: "Nemu langkah paling pas?"
+          body: "Tantangan singkat dan cerdas sudah menunggu."
+        push_903:
+          title: "Sesi singkat, rasa puas"
+          body: "Coba ronde ini di waktu istirahatmu."
+    reward:
+      - headline: "Tuntaskan level, dapat koin 🪙"
+        cta: "Gas Yuk"
+        push_901:
+          title: "Tantangan seru, bonus manis! 💰"
+          body: "Selesaikan {scene_hint} di {category_label} untuk koin ekstra."
+        push_902:
+          title: "Yuk jaga rentetan menang 💵"
+          body: "Tiap langkah mendekatkanmu ke kotak berikutnya."
+        push_903:
+          title: "Menang kecil, ekstra ceria ✨"
+          body: "Coba tahap hari ini dan lihat celengan terisi."
+      - headline: "Kuasai langkah buat ekstra"
+        cta: "Mulai"
+        push_901:
+          title: "Target bonus sudah dekat 🎯"
+          body: "Satu sesi di {category_label} bikin progres melaju."
+        push_902:
+          title: "Ritme pas, koin nambah 🪙"
+          body: "Masuk selagi pengganda masih aktif."
+        push_903:
+          title: "Siap nikmati progres baru? 🎉"
+          body: "Main santai dan kumpulkan tiap pencapaian."
+  calm_ritual:
+    regular:
+      - headline: "Waktunya rehat yang tenang"
+        cta: "Santai"
+        push_901:
+          title: "Momen ringan buat kamu"
+          body: "Buka {category_label} dan segarkan rutinitas tanpa buru-buru."
+        push_902:
+          title: "Lebih rapi dan menenangkan"
+          body: "Sesi santai {scene_hint} bikin pikiran adem."
+        push_903:
+          title: "Santai sesuai ritmemu"
+          body: "Luangkan semenit buat lihat pilihan hari ini."
+      - headline: "Segarkan harimu pelan-pelan ✨"
+        cta: "Cek Yuk"
+        push_901:
+          title: "Awal tenang buat sekarang"
+          body: "Buka {category_label} kapan pun butuh jeda."
+        push_902:
+          title: "Kebiasaan ringan yang nyaman"
+          body: "Mampir santai melihat sorotan hari ini."
+        push_903:
+          title: "Tarik napas dan tap pelan"
+          body: "Semua siap menemani waktumu."
+    reward:
+      - headline: "Santai dan kumpulkan koin 🪙"
+        cta: "Kumpul"
+        push_901:
+          title: "Bonus harian yang adem 💰"
+          body: "Nikmati semenit di {category_label} dan ambil check-in harian."
+        push_902:
+          title: "Rehat nyaman plus ekstra ☕"
+          body: "Satu putaran tenang {scene_hint} penuh bonus ringan."
+        push_903:
+          title: "Ritual bonus santai kamu ✨"
+          body: "Mampir sebentar dan jaga progres tetap aktif."
+      - headline: "Istirahat ditemani bonus 🎁"
+        cta: "Ambil"
+        push_901:
+          title: "Celengan harian menunggumu 💵"
+          body: "Kunjungan santai ke {category_label} menambah koleksi."
+        push_902:
+          title: "Tanpa buru-buru, tetap seru 🪙"
+          body: "Datang di waktumu dan ambil hadiah hari ini."
+        push_903:
+          title: "Jaga rentetan harianmu"
+          body: "Check-in sebelum hari berganti."
+  reward_hook:
+    regular:
+      - headline: "Buka fitur unggulan hari ini"
+        cta: "Aktifkan"
+        push_901:
+          title: "Sorotan spesial menanti ✨"
+          body: "Cek {category_label} untuk membuka pengalaman terbaik hari ini."
+        push_902:
+          title: "Jangan biarkan pilihan menunggu"
+          body: "Sekali tap langsung nikmati keunggulan {scene_hint}."
+        push_903:
+          title: "Simpel dan langsung terasa"
+          body: "Lihat kenapa pilihan ini disukai hari ini."
+      - headline: "Sorotan harianmu sudah siap"
+        cta: "Buka"
+        push_901:
+          title: "Siap untuk yang lebih rapi?"
+          body: "Buka {category_label} dan manfaatkan pilihan terbaik."
+        push_902:
+          title: "Sentuhan ekstra tersedia"
+          body: "Balik dan cek kombinasi spesial hari ini."
+        push_903:
+          title: "Langkah mudah buat harimu"
+          body: "Satu tap untuk mulai sekarang."
+    reward:
+      - headline: "Koin bonus siap menunggu 💰"
+        cta: "Klaim"
+        push_901:
+          title: "Progres bonus makin mantap! 💵"
+          body: "Masuk ke {category_label} buat kumpulkan koin dan buka peti."
+        push_902:
+          title: "Hadiah berkilau sudah baris 🪙"
+          body: "Main sebentar di {scene_hint} dan ambil ekstra hari ini."
+        push_903:
+          title: "Bonus koinmu sudah siap 🎉"
+          body: "Buka sekarang dan kumpulkan sambil bermain."
+      - headline: "Kumpulkan hadiah & koin 🎁"
+        cta: "Amankan"
+        push_901:
+          title: "Koin segar sudah tiba! 💰"
+          body: "Check-in di {category_label} dan buka kotak bonus."
+        push_902:
+          title: "Ekstra spesial lagi menyala ✨"
+          body: "Manfaatkan ronde cepat selagi koin berkilau."
+        push_903:
+          title: "Hadiah kecil buat jedamu 💵"
+          body: "Nikmati permainannya dan capai tiap tahap."
+reward_prop_hooks:
+  lucky_wheel:
+    label: "roda keberuntungan"
+    headline: "Putar roda keberuntungan 🎡"
+    push_hint: "Putar roda hari ini dan kumpulkan koin bonus! 🪙"
+  reward_reels:
+    label: "reel hadiah"
+    headline: "Cocokkan & putar reel hadiah 🎰"
+    push_hint: "Putar reel spesial buat kejutan berkilau! 💰"
+  treasure_chest:
+    label: "peti harta"
+    headline: "Buka peti harta hari ini 🎁"
+    push_hint: "Peti berkilau berisi koin bonus siap dibuka! 🪙"
+  mystery_gifts:
+    label: "hadiah misteri"
+    headline: "Buka hadiah misteri hari ini 🎁"
+    push_hint: "Cek kotak mana yang menyimpan koin ekstra! ✨"
+  scratch_card:
+    label: "kartu gosok"
+    headline: "Gosok & ungkap bonusmu 💵"
+    push_hint: "Kartu gosok baru hadir dengan kejutan seru! 💰"
+  golden_piggy:
+    label: "celengan emas"
+    headline: "Isi celengan emas kamu 🪙"
+    push_hint: "Tiap kemenangan mengisi celengan emas makin penuh! 💰"
+fallback_ctas:
+  regular:
+    - "Lihat Yuk"
+    - "Buka"
+    - "Jelajahi"
+    - "Mulai"
+    - "Coba"
+    - "Santai"
+    - "Aktifkan"
+    - "Intip"
+  reward:
+    - "Klaim"
+    - "Putar Yuk"
+    - "Ambil"
+    - "Kumpul"
+    - "Amankan"
+    - "Cek Bonus"
+    - "Buka"
+    - "Coba Yuk"
+fallback_openers:
+  regular:
+    - "Lihat"
+    - "Ada"
+    - "Set"
+    - "Bisa"
+    - "Waktu"
+    - "Cek"
+  reward:
+    - "Bonus"
+    - "Peti"
+    - "Putar"
+    - "Ekstra"
+    - "Santai"
+    - "Koin"

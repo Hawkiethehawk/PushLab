@@ -1,0 +1,116 @@
+category_id: room_sort
+display_name: 整理排序
+family: game
+description: 温馨房间物品分类归位与收纳整理治愈益智游戏。
+monetization_mode: regular
+is_game: true
+allow_reward_copy: false
+allow_cash_emoji: false
+allowed_styles:
+- japanese_cel
+- korean_manhwa
+- american_pop
+- modern_flat
+- clay_paper
+- watercolor_storybook
+- miniature_3d
+- neon_arcade
+- retro_pixel
+default_styles:
+- miniature_3d
+- clay_paper
+- watercolor_storybook
+- japanese_cel
+excluded_styles:
+- natural_lifestyle_photo
+brand_cta_hex: '#0F766E'
+cta_palette:
+- '#0F766E'
+- '#B45309'
+- '#1D4ED8'
+- '#9D174D'
+- '#047857'
+dual_world_mode: unified
+scenes:
+- scene_id: cozy_vanity_drawer
+  label: 奶油梳妆分格
+  prompt_hint: warm pastel vanity tray filled with neatly aligned miniature brushes, jars, and ribbons
+  lighting: soft warm morning daylight
+- scene_id: sunlit_kitchen_pantry
+  label: 阳光厨房储物柜
+  prompt_hint: tidy stylized pantry cupboard organizing glass spice jars and pastel tins in crisp rows
+  lighting: bright golden kitchen light
+- scene_id: pastel_bookshelf_nook
+  label: 彩色书架整理角
+  prompt_hint: charming wooden bookshelf with color-graded books, mini plants, and cute ceramic figurines
+  lighting: airy cozy afternoon daylight
+- scene_id: craft_desk_organizer
+  label: 手作桌面收纳格
+  prompt_hint: clean overhead craft table sorting colorful spools, pencils, stickers, and clay buttons
+  lighting: even bright studio light
+- scene_id: wardrobe_fold_cubes
+  label: 折叠衣橱方格
+  prompt_hint: warm oak closet cubes displaying crisply folded sweaters, hats, and color-coded baskets
+  lighting: soft warm bedroom sun
+- scene_id: bakery_display_rack
+  label: 甜品店整理架
+  prompt_hint: tidy pastel counter arranging miniature jars, tea tins, and cake boxes neatly by size
+  lighting: cheerful sunlit cafe glow
+- scene_id: travel_suitcase_pack
+  label: 旅行箱完美装箱
+  prompt_hint: open pastel suitcase packed snugly with tidy folded outfits, camera, and travel bottles
+  lighting: fresh bright holiday daylight
+- scene_id: bathroom_spa_caddy
+  label: 洗漱台治愈收纳
+  prompt_hint: clean mint tiled nook aligning smooth soap bottles, rolled towels, and glass tumblers
+  lighting: crisp airy spa daylight
+- scene_id: art_studio_palette_box
+  label: 画室颜料归位盒
+  prompt_hint: charming watercolor studio box organizing vibrant pigment pans, brushes, and paper clips
+  lighting: gentle soft window illumination
+gameplay_contract:
+  core_action: sort cozy everyday miniature objects cleanly by shape or color into matching compartments inside a tidy room
+    nook
+  forbidden_visuals:
+  - gross messy trash
+  - realistic photo clutter
+  - cash payout claims
+  ui_focus: crisp compartment grid, sparkling neatly placed final item
+forbidden_terms:
+- win real money
+- cash out
+- gross hoard
+value_pillars:
+- pillar_id: perfect_fit
+  label: 严丝合缝强迫症治愈
+  summary: 强调物品咔哒归位的满足感
+  angles:
+  - calm_ritual
+  - instant_thrill
+- pillar_id: cozy_mini_world
+  label: 精致微缩小世界
+  summary: 温暖可爱的日常物件激发收藏欲
+  angles:
+  - fresh_drop
+  - curiosity
+- pillar_id: tidy_flow
+  label: 一眼理清秩序之美
+  summary: 从待整理到闪亮整洁的爽快
+  angles:
+  - light_challenge
+default_cta_labels:
+  EN: Play Now
+  PT: Jogar Agora
+  JA: 今すぐ遊ぶ
+  KO: 지금 플레이
+  ES: Jugar Ahora
+  ID: Main Sekarang
+reference_keywords:
+- room sort
+- tidy objects
+- cozy organizing
+- compartment puzzle
+safety_notes:
+- 保持温馨可爱、干净无脏乱垃圾元素；排除自然生活摄影
+cooldown_batches: 3
+enabled: true

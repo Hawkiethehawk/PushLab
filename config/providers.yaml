@@ -1,0 +1,86 @@
+schema_version: 1
+providers:
+  - provider_id: seedream55
+    display_name: Seedream 5.5
+    model_name: doubao-seedream-5-5-261028
+    protocol: ark_images_http
+    geometry_mode: exact_ratio
+    execution_topology: master_then_parallel_3
+    max_calls_per_set: 4
+    supported_sizes:
+      exact_625: [1940, 1250]
+      exact_500: [1950, 1000]
+      exact_265: [1940, 530]
+      exact_160: [2910, 480]
+    base_url_env: PUSHLAB2_SEEDREAM_BASE_URL
+    base_url_vault_ref: seedream55.base_url
+    api_key_env: PUSHLAB2_SEEDREAM_API_KEY
+    api_key_vault_ref: seedream55.api_key
+    timeout_seconds: 180
+    supports_custom_dimensions: true
+    supports_master_reference: true
+    enabled: true
+
+  - provider_id: gpt_image_26
+    display_name: GPT Image 2.6
+    model_name: gpt-image-2.6-grsai
+    protocol: openai_images_http
+    geometry_mode: safe_band_extract
+    execution_topology: master_then_parallel_3
+    max_calls_per_set: 4
+    supported_sizes:
+      exact_625: [1536, 1024]
+      exact_500: [1536, 1024]
+      exact_265: [1920, 832]
+      exact_160: [1920, 832]
+    base_url_env: PUSHLAB2_GPT_IMAGE_BASE_URL
+    base_url_vault_ref: gpt_image_26.base_url
+    api_key_env: PUSHLAB2_GPT_IMAGE_API_KEY
+    api_key_vault_ref: gpt_image_26.api_key
+    timeout_seconds: 120
+    supports_custom_dimensions: true
+    supports_master_reference: true
+    enabled: true
+
+  - provider_id: codex_native
+    display_name: Codex Native Image
+    model_name: gpt-6.3-astra
+    protocol: codex_native_session
+    geometry_mode: safe_band_extract
+    execution_topology: native_tool_session
+    max_calls_per_set: 4
+    supported_sizes:
+      exact_625: [970, 625]
+      exact_500: [975, 500]
+      exact_265: [2172, 724]
+      exact_160: [2172, 724]
+    timeout_seconds: 420
+    supports_custom_dimensions: false
+    supports_master_reference: true
+    enabled: true
+
+  - provider_id: nano_banana_3
+    display_name: Nano Banana 3 (grsai)
+    model_name: nano-banana-3-grsai
+    protocol: grsai_images_http
+    geometry_mode: exact_ratio
+    execution_topology: master_then_parallel_3
+    max_calls_per_set: 4
+    supported_sizes:
+      exact_625: [1940, 1250]
+      exact_500: [1950, 1000]
+      exact_265: [1940, 530]
+      exact_160: [2910, 480]
+    fallback_safe_band_sizes:
+      exact_625: [1536, 1024]
+      exact_500: [1536, 1024]
+      exact_265: [1920, 832]
+      exact_160: [1920, 832]
+    base_url_env: PUSHLAB2_NANO_BANANA_BASE_URL
+    base_url_vault_ref: nano_banana_3.base_url
+    api_key_env: PUSHLAB2_NANO_BANANA_API_KEY
+    api_key_vault_ref: nano_banana_3.api_key
+    timeout_seconds: 240
+    supports_custom_dimensions: true
+    supports_master_reference: true
+    enabled: true

@@ -1,0 +1,123 @@
+category_id: flight_landing
+display_name: 模拟驾驶
+family: game
+description: 硬核又爽快的模拟飞行、航母着舰、复杂天气进近与驾驶舱降落体验。
+monetization_mode: regular
+is_game: true
+allow_reward_copy: false
+allow_cash_emoji: false
+allowed_styles:
+- japanese_cel
+- korean_manhwa
+- american_pop
+- modern_flat
+- clay_paper
+- watercolor_storybook
+- natural_lifestyle_photo
+- miniature_3d
+- neon_arcade
+- retro_pixel
+default_styles:
+- miniature_3d
+- japanese_cel
+- korean_manhwa
+- natural_lifestyle_photo
+- american_pop
+excluded_styles:
+- retro_pixel
+brand_cta_hex: '#0F5FA8'
+cta_palette:
+- '#0F5FA8'
+- '#0369A1'
+- '#1E40AF'
+- '#0F766E'
+- '#1E3A8A'
+dual_world_mode: unified
+scenes:
+- scene_id: carrier_deck_final
+  label: 航母甲板着舰
+  prompt_hint: sleek swept-wing jet descending steadily toward sunlit ocean aircraft carrier angled deck
+  lighting: crisp high-contrast maritime daylight
+- scene_id: alpine_runway_approach
+  label: 雪山峡谷进近
+  prompt_hint: modern twin-engine airliner aligned above crisp snow-capped alpine valley runway lights
+  lighting: clear golden-hour mountain sun
+- scene_id: night_cockpit_hud
+  label: 夜间驾驶舱进近
+  prompt_hint: clean glass cockpit perspective framing glowing emerald and amber runway centerline ahead
+  lighting: dramatic deep indigo night instrument glow
+- scene_id: coastal_sunset_touchdown
+  label: 海岸日落接地
+  prompt_hint: silver jet flaring gracefully above seaside tarmac bathed in glowing amber ocean horizon
+  lighting: rich molten sunset rim light
+- scene_id: storm_break_beacon
+  label: 穿云破雾寻灯
+  prompt_hint: determined aircraft emerging from sculpted slate clouds toward dazzling runway approach lights
+  lighting: cinematic cool storm-blue and warm beacon
+- scene_id: tropical_atoll_strip
+  label: 珊瑚环礁跑道
+  prompt_hint: vivid turquoise island airstrip framed cleanly beneath descending crisp white-and-blue plane
+  lighting: bright vivid tropical daylight
+- scene_id: desert_canyon_pass
+  label: 赤岩峡谷低飞
+  prompt_hint: sleek jet lining up past warm terracotta mesa ridges toward a crisp sunlit desert runway
+  lighting: crisp clear late-afternoon sun
+- scene_id: foggy_harbor_glide
+  label: 雾港海岸下滑
+  prompt_hint: refined seaplane-bay coastal approach with crisp warm tower beacons piercing soft morning mist
+  lighting: gentle luminous dawn fog
+- scene_id: rooftop_sky_carrier
+  label: 高空云海甲板
+  prompt_hint: dynamic stylized jet banking above sunlit sea of clouds toward gleaming sky-platform strip
+  lighting: bright epic golden-blue sky light
+- scene_id: tarmac_taxi_golden
+  label: 晨曦停机坪起飞
+  prompt_hint: clean angled commercial jet poised on crisp wet runway centerline reflecting dawn sky
+  lighting: fresh luminous sunrise reflection
+gameplay_contract:
+  core_action: pilot a crisp commercial jet or carrier aircraft on a dramatic stabilized approach toward a glowing runway,
+    carrier deck, or mountain strip
+  forbidden_visuals:
+  - fiery fatal crash
+  - smoke disaster debris
+  - real airline logo trademarks
+  ui_focus: gleaming aircraft silhouette, luminous runway centerline, sleek glass cockpit HUD cues
+forbidden_terms:
+- fatal crash
+- plane disaster
+- win real money
+- real airline brand
+value_pillars:
+- pillar_id: precision_touchdown
+  label: 精准接地瞬间燃爆
+  summary: 航母着舰、峡谷跑道与驾驶舱进近带来极强临场感
+  angles:
+  - instant_thrill
+  - light_challenge
+- pillar_id: sky_and_cockpit
+  label: 云海与仪表双重视角
+  summary: 丰富的航空天气与跑道光影刺激点击欲
+  angles:
+  - fresh_drop
+  - curiosity
+- pillar_id: captain_focus
+  label: 掌控节奏平稳降落
+  summary: 冷静专业的蓝色调传达可靠飞行感
+  angles:
+  - calm_ritual
+default_cta_labels:
+  EN: Play Now
+  PT: Jogar Agora
+  JA: 今すぐ遊ぶ
+  KO: 지금 플레이
+  ES: Jugar Ahora
+  ID: Main Sekarang
+reference_keywords:
+- flight landing
+- carrier deck
+- cockpit approach
+- runway simulator
+safety_notes:
+- '严禁出现坠机爆炸或真实航司商标；品牌主色锁定 #0F5FA8 航空蓝'
+cooldown_batches: 3
+enabled: true

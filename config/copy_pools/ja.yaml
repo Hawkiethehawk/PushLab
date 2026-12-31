@@ -1,0 +1,407 @@
+schema_version: 1
+language_code: JA
+locale: ja-JP
+max_cta_chars: 10
+require_non_latin: true
+banned_english_leak_min_len: 3
+english_leak_allowlist:
+  - OK
+  - HD
+  - 4K
+  - 3D
+  - VIP
+  - PRO
+  - PDF
+  - AI
+banned_mt_terms:
+  - bad: 消去キャッシュ
+    replacement: 不要データを整理
+    reason: 不自然な機械翻訳表現（キャッシュ消去の直訳）
+  - bad: がるろーえ
+    replacement: 今すぐ確認
+    reason: 壊れた機械翻訳ノイズ
+  - bad: スナッグ
+    replacement: 手に入れる
+    reason: 不自然なカタカナ直訳
+  - bad: snag
+    replacement: ゲット
+    reason: 英語混入・機械翻訳ノイズ
+  - bad: 必ず儲かる
+    replacement: 特典を楽しもう
+    reason: 誤認を招く保証表現を回避
+  - bad: 現金を確実に
+    replacement: コイン特典を
+    reason: 誤認を招く保証表現を回避
+  - bad: 今すぐここをクリック
+    replacement: さっと開く
+    reason: 不自然な直訳CTA
+reward_only_terms:
+  - ボーナスコイン
+  - コイン特典
+  - 報酬ボックス
+  - ラッキールーレット
+  - 宝箱
+  - スクラッチ
+  - 金のブタ
+  - ボーナススロット
+  - 賞金
+  - "💰"
+  - "💵"
+  - "🪙"
+invalid_symbols:
+  - "\ufffd"
+  - "□"
+  - "■"
+  - "◆"
+  - "◇"
+  - "▲"
+  - "▼"
+  - "►"
+  - "▸"
+  - "●"
+  - "○"
+  - "※"
+  - "√"
+  - "✗"
+copy_angles:
+  curiosity:
+    regular:
+      - headline: "今日の注目、もう見た？✨"
+        cta: "今すぐ見る"
+        push_901:
+          title: "新しいピックアップが届きました 👀"
+          body: "{category_label}を開いて、今日のちょっとした驚きを見てみよう。"
+        push_902:
+          title: "中身が気になりませんか？"
+          body: "{scene_hint}の新しい魅力がひとタップで広がります。"
+        push_903:
+          title: "10秒だけのぞいてみよう"
+          body: "{category_label}で今日の注目を気軽にチェック。"
+      - headline: "ちょっとした発見が待機中"
+        cta: "のぞいてみる"
+        push_901:
+          title: "新しいポイントが見つかりました ✨"
+          body: "{category_label}で次のお気に入りが待っています。"
+        push_902:
+          title: "この変化に気づいた？"
+          body: "前回よりすっきりした画面をさっと確認しよう。"
+        push_903:
+          title: "すきま時間にぴったり"
+          body: "今日のトレンドを気軽にチェックしてみましょう。"
+    reward:
+      - headline: "秘密のボーナスが到着 🎁"
+        cta: "受け取る"
+        push_901:
+          title: "うれしいコイン特典が開放！💰"
+          body: "{category_label}を開いて、今日のボーナスをチェックしよう。"
+        push_902:
+          title: "今日のギフト、開けてみる？🪙"
+          body: "{scene_hint}のひと回りで特典コインをためるチャンス。"
+        push_903:
+          title: "ひと目見て楽しくプラス 💵"
+          body: "気分転換がてら今日の進捗ボーナスを受け取ろう。"
+      - headline: "ボックスの中身がきらり ✨"
+        cta: "特典を見る"
+        push_901:
+          title: "報酬ボックスが光っています 🎁"
+          body: "{category_label}に届いたボーナスコインを確認しよう。"
+        push_902:
+          title: "きらめく新着が届きました 💰"
+          body: "今日の注目ラウンドをのぞいてみましょう。"
+        push_903:
+          title: "ひとタップでワクワク開放 🪙"
+          body: "短いプレイで今日の特典を楽しもう。"
+  instant_thrill:
+    regular:
+      - headline: "ひとタップですぐ気分転換 ⚡"
+        cta: "今すぐ開始"
+        push_901:
+          title: "待ち時間なしですぐスタート！"
+          body: "{category_label}を開いて軽やかなテンポを楽しもう。"
+        push_902:
+          title: "2分だけスッキリしませんか？🔥"
+          body: "{scene_hint}の爽快なひと回りがすぐ遊べます。"
+        push_903:
+          title: "サクッと快適、準備OK"
+          body: "お気に入りの流れをそのまま続けよう。"
+      - headline: "今すぐ軽快スタート"
+        cta: "すぐ遊ぶ"
+        push_901:
+          title: "リズムよく始めよう ⚡"
+          body: "{category_label}の一番フレッシュな体験へ直行。"
+        push_902:
+          title: "休憩にちょうどいい長さ"
+          body: "短時間でも満足できるひと回りをどうぞ。"
+        push_903:
+          title: "準備はもう万端"
+          body: "タップひとつで次のシーンへ。"
+    reward:
+      - headline: "サクッと回してコインゲット 🪙"
+        cta: "今すぐ回す"
+        push_901:
+          title: "軽快ラウンドで特典アップ！💰"
+          body: "{category_label}で楽しく遊びながらコインを集めよう。"
+        push_902:
+          title: "ボーナスタイム開催中 💵"
+          body: "短いひと回りでもしっかり特典に近づけます。"
+        push_903:
+          title: "この流れをキープしよう 🔥"
+          body: "今すぐ開いて特典付きのテンポを体験。"
+      - headline: "爽快プレイ＋うれしい特典 ✨"
+        cta: "試してみる"
+        push_901:
+          title: "特典ラウンドがスタート！🎉"
+          body: "{category_label}を軽く遊んで報酬ゲージを進めよう。"
+        push_902:
+          title: "勢いそのままコイン獲得 🪙"
+          body: "ブーストが有効なうちにひと遊び。"
+        push_903:
+          title: "ひとタップで弾む楽しさ 💰"
+          body: "テンポよく遊んでワクワクを受け取ろう。"
+  fresh_drop:
+    regular:
+      - headline: "本日の新着が登場しました"
+        cta: "新着を見る"
+        push_901:
+          title: "フレッシュな注目が到着 ✨"
+          body: "{category_label}に新しい{scene_hint}が加わりました。"
+        push_902:
+          title: "すっきり見やすい最新ラインナップ"
+          body: "今日の気分に合うお気に入りを選ぼう。"
+        push_903:
+          title: "今日らしい彩りに更新"
+          body: "届いたばかりのコレクションをのぞいてみよう。"
+      - headline: "新しいセットが準備完了"
+        cta: "見てみる"
+        push_901:
+          title: "アップデートが完了しました"
+          body: "いち早くお気に入りを見つけましょう。"
+        push_902:
+          title: "新しい雰囲気を楽しもう"
+          body: "{category_label}で最新の組み合わせをチェック。"
+        push_903:
+          title: "毎日が少し新鮮に"
+          body: "気が向いたときにさっと開けます。"
+    reward:
+      - headline: "新着ボーナスがスタート！🎁"
+        cta: "特典受取"
+        push_901:
+          title: "新しい報酬メニュー登場 💰"
+          body: "{category_label}で今日のチャレンジとコイン特典を確認。"
+        push_902:
+          title: "本日のフレッシュ特典 🪙"
+          body: "新しい{scene_hint}で気軽にコインを集めよう。"
+        push_903:
+          title: "更新されたばかりの新ラウンド 💵"
+          body: "切り替わる前にチェックしておこう。"
+      - headline: "新しい特典ステージ開放 ✨"
+        cta: "開いてみる"
+        push_901:
+          title: "デイリー更新完了！🎉"
+          body: "{category_label}に新しいギフトボックスが並びました。"
+        push_902:
+          title: "きらめく新アイテム追加 💰"
+          body: "今日のボーナス一覧を軽く見てみよう。"
+        push_903:
+          title: "新着コインを集めよう 🪙"
+          body: "まずはひとタップでスタート特典を。"
+  light_challenge:
+    regular:
+      - headline: "このステージ、行けそう？"
+        cta: "挑戦する"
+        push_901:
+          title: "かるいチャレンジはいかが？"
+          body: "{category_label}の{scene_hint}でテンポよく腕試し。"
+        push_902:
+          title: "ひと手ですっきり解決"
+          body: "前回よりスムーズにクリアできるかな？"
+        push_903:
+          title: "気晴らしにちょうどいい難しさ"
+          body: "すきま時間に軽くトライしてみよう。"
+      - headline: "自己ベスト更新にトライ"
+        cta: "やってみる"
+        push_901:
+          title: "次の記録が待っています"
+          body: "{category_label}を開いて今日の調子をチェック。"
+        push_902:
+          title: "いい流れを見つけられる？"
+          body: "心地よい手応えのステージを用意しました。"
+        push_903:
+          title: "短時間でスッキリ達成感"
+          body: "今の休憩にひと勝負どうぞ。"
+    reward:
+      - headline: "クリアでボーナスコイン 🪙"
+        cta: "挑戦する"
+        push_901:
+          title: "楽しい挑戦にごほうび付き！💰"
+          body: "{category_label}の{scene_hint}をクリアしてコインを集めよう。"
+        push_902:
+          title: "連続記録をのばそう 💵"
+          body: "ひと勝つたびに次の報酬ボックスに近づきます。"
+        push_903:
+          title: "小さな達成、うれしい特典 ✨"
+          body: "今日のステージでコイン貯金を育てよう。"
+      - headline: "ひと工夫で特典アップ"
+        cta: "進む"
+        push_901:
+          title: "ボーナス目標がすぐそこ 🎯"
+          body: "{category_label}のひと回りでゲージが前進します。"
+        push_902:
+          title: "テンポよく特典ゲット 🪙"
+          body: "倍率アップ中に軽くチャレンジ。"
+        push_903:
+          title: "気持ちいい達成感をどうぞ 🎉"
+          body: "リラックスしながら目標を目指そう。"
+  calm_ritual:
+    regular:
+      - headline: "ほっと一息のルーティン"
+        cta: "ひと休み"
+        push_901:
+          title: "静かなリフレッシュ時間"
+          body: "{category_label}を軽く開いて、気分をすっきり整えよう。"
+        push_902:
+          title: "心地よくシンプルに"
+          body: "{scene_hint}の落ち着いたひとときをどうぞ。"
+        push_903:
+          title: "マイペースでOK"
+          body: "今日のピックアップをゆったり眺めよう。"
+      - headline: "今日を軽やかに整えよう ✨"
+        cta: "チェック"
+        push_901:
+          title: "穏やかなリズムで再開"
+          body: "切り替えたいときに{category_label}へどうぞ。"
+        push_902:
+          title: "無理なく続く心地よい習慣"
+          body: "今日のハイライトをのんびり確認。"
+        push_903:
+          title: "深呼吸してひとタップ"
+          body: "いつでもすっきり始められます。"
+    reward:
+      - headline: "ゆったり遊んでコイン収集 🪙"
+        cta: "集める"
+        push_901:
+          title: "やさしい毎日ボーナス 💰"
+          body: "{category_label}でひと息つきながら今日のコインを受け取ろう。"
+        push_902:
+          title: "ほっと一息＋特典タイム ☕"
+          body: "{scene_hint}を穏やかに楽しんで特典プラス。"
+        push_903:
+          title: "心地よいごほうび習慣 ✨"
+          body: "軽く立ち寄って毎日の進捗をキープ。"
+      - headline: "くつろぎ時間にプチ特典 🎁"
+        cta: "受け取る"
+        push_901:
+          title: "今日の貯金箱が待ってます 💵"
+          body: "{category_label}への立ち寄りでコインが少しずつ増えます。"
+        push_902:
+          title: "マイペースでうれしい実り 🪙"
+          body: "急がなくてOK、今日のギフトをどうぞ。"
+        push_903:
+          title: "毎日のリズムをキープ"
+          body: "今日が終わる前にそっとチェックイン。"
+  reward_hook:
+    regular:
+      - headline: "今日の注目を開放しよう"
+        cta: "開放する"
+        push_901:
+          title: "特別なピックアップが待機中 ✨"
+          body: "{category_label}で今日いちばんの体験をチェックしよう。"
+        push_902:
+          title: "せっかくの注目をお見逃しなく"
+          body: "{scene_hint}の便利なポイントをすぐ体感。"
+        push_903:
+          title: "ひとタップで気持ちいい変化"
+          body: "今日おすすめのセットアップを試そう。"
+      - headline: "今日のハイライトが準備OK"
+        cta: "開く"
+        push_901:
+          title: "もっと心地よい選択を"
+          body: "{category_label}を開いて今日の注目を活用しよう。"
+        push_902:
+          title: "すっきり仕上げのポイント"
+          body: "こだわりの組み合わせをのぞいてみよう。"
+        push_903:
+          title: "手軽にうれしいワンポイント"
+          body: "ワンタップで今すぐチェック。"
+    reward:
+      - headline: "ボーナスコインが待機中 💰"
+        cta: "今すぐ受取"
+        push_901:
+          title: "報酬ゲージがぐっと前進！💵"
+          body: "{category_label}でコインを集めてボーナスボックスを開けよう。"
+        push_902:
+          title: "きらめく特典が並びました 🪙"
+          body: "{scene_hint}を軽く遊んで追加ドロップを受け取ろう。"
+        push_903:
+          title: "今日のコイン準備OK 🎉"
+          body: "今すぐ開いて楽しく特典を積み上げよう。"
+      - headline: "今日のギフト＆コイン回収 🎁"
+        cta: "ゲット"
+        push_901:
+          title: "フレッシュなコインが到着！💰"
+          body: "{category_label}に立ち寄ってギフトボックスを受け取ろう。"
+        push_902:
+          title: "追加特典タイム実施中 ✨"
+          body: "きらめくうちにサクッとひと回り。"
+        push_903:
+          title: "今日も楽しくプラス 💵"
+          body: "プレイを楽しみながらマイルストーンを集めよう。"
+reward_prop_hooks:
+  lucky_wheel:
+    label: "ラッキールーレット"
+    headline: "ラッキールーレットを回そう 🎡"
+    push_hint: "今日のラッキールーレットでボーナスコインをゲット！🪙"
+  reward_reels:
+    label: "ボーナススロット"
+    headline: "揃えて回すボーナススロット 🎰"
+    push_hint: "きらめくリールをひと回しして特典を楽しもう！💰"
+  treasure_chest:
+    label: "宝箱"
+    headline: "光る宝箱を開けてみよう 🎁"
+    push_hint: "ボーナスコインが詰まった宝箱が開放待ち！🪙"
+  mystery_gifts:
+    label: "ミステリーギフト"
+    headline: "今日のギフトを開封しよう 🎁"
+    push_hint: "どの箱から追加コインが出るかワクワク確認！✨"
+  scratch_card:
+    label: "スクラッチ"
+    headline: "削ってボーナスを発見 💵"
+    push_hint: "新しいスクラッチで今日の特典をめくろう！💰"
+  golden_piggy:
+    label: "金のブタ"
+    headline: "金のブタをいっぱいに 🪙"
+    push_hint: "ひと勝つたびに金のブタへコインがどんどん貯まります！💰"
+fallback_ctas:
+  regular:
+    - "今すぐ見る"
+    - "開く"
+    - "見てみる"
+    - "今すぐ開始"
+    - "挑戦する"
+    - "ひと休み"
+    - "開放する"
+    - "チェック"
+  reward:
+    - "受け取る"
+    - "今すぐ回す"
+    - "ゲット"
+    - "集める"
+    - "特典を見る"
+    - "開いてみる"
+    - "今すぐ受取"
+    - "挑戦する"
+fallback_openers:
+  regular:
+    - "今日"
+    - "ひと"
+    - "新着"
+    - "すぐ"
+    - "かる"
+    - "ほっ"
+  reward:
+    - "特典"
+    - "秘密"
+    - "新着"
+    - "光る"
+    - "毎日"
+    - "きら"

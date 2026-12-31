@@ -1,0 +1,412 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="color-scheme" content="light dark" />
+  <title>PushLab v2 · 五阶段素材工作台</title>
+  <link rel="stylesheet" href="/static/styles.css" />
+</head>
+<body>
+  <div class="app-shell">
+    <header class="topbar">
+      <div class="topbar-brand">
+        <div class="brand-mark" aria-hidden="true">PL</div>
+        <div class="brand-text">
+          <div class="brand-title-row">
+            <h1 class="brand-title">PushLab v2</h1>
+            <span class="badge badge-subtle">5-Stage Studio</span>
+          </div>
+          <p class="brand-subtitle">品类驱动 · 不可变创意契约 · 多引擎生图与 1:1 交付</p>
+        </div>
+      </div>
+
+      <div class="topbar-actions">
+        <div id="health-pill" class="health-pill" data-state="loading" role="status" aria-live="polite">
+          <span class="status-dot" aria-hidden="true"></span>
+          <span id="health-pill-text">检测服务中…</span>
+        </div>
+        <button id="theme-toggle-btn" class="btn btn-ghost btn-sm" type="button" title="切换亮色 / 暗色主题" aria-label="切换主题">
+          <span id="theme-toggle-label">自动主题</span>
+        </button>
+      </div>
+    </header>
+
+    <nav class="stepper" aria-label="五阶段向导">
+      <ol class="stepper-list" id="stepper-list">
+        <li>
+          <button class="step-btn" type="button" data-step="1" aria-current="step">
+            <span class="step-index">1</span>
+            <span class="step-meta">
+              <span class="step-title">选择品类</span>
+              <span class="step-desc" id="step-desc-1">常规 / 网赚</span>
+            </span>
+          </button>
+        </li>
+        <li>
+          <button class="step-btn" type="button" data-step="2">
+            <span class="step-index">2</span>
+            <span class="step-meta">
+              <span class="step-title">锚定参考池</span>
+              <span class="step-desc" id="step-desc-2">四要素与快照</span>
+            </span>
+          </button>
+        </li>
+        <li>
+          <button class="step-btn" type="button" data-step="3">
+            <span class="step-index">3</span>
+            <span class="step-meta">
+              <span class="step-title">灵感与创意</span>
+              <span class="step-desc" id="step-desc-3">10–20 套多样性</span>
+            </span>
+          </button>
+        </li>
+        <li>
+          <button class="step-btn" type="button" data-step="4">
+            <span class="step-index">4</span>
+            <span class="step-meta">
+              <span class="step-title">生图与派发</span>
+              <span class="step-desc" id="step-desc-4">四引擎与 Gate 0</span>
+            </span>
+          </button>
+        </li>
+        <li>
+          <button class="step-btn" type="button" data-step="5">
+            <span class="step-index">5</span>
+            <span class="step-meta">
+              <span class="step-title">预览与交付</span>
+              <span class="step-desc" id="step-desc-5">1:1 画廊与导出</span>
+            </span>
+          </button>
+        </li>
+      </ol>
+    </nav>
+
+    <section class="context-bar" id="context-bar" aria-label="当前工作上下文">
+      <div class="context-item">
+        <span class="context-label">品类</span>
+        <span class="context-value" id="ctx-category">未选择</span>
+      </div>
+      <div class="context-sep" aria-hidden="true"></div>
+      <div class="context-item">
+        <span class="context-label">快照</span>
+        <span class="context-value mono" id="ctx-snapshot">未冻结</span>
+      </div>
+      <div class="context-sep" aria-hidden="true"></div>
+      <div class="context-item">
+        <span class="context-label">批次</span>
+        <span class="context-value mono" id="ctx-batch">未生成</span>
+      </div>
+      <div class="context-sep" aria-hidden="true"></div>
+      <div class="context-item">
+        <span class="context-label">引擎</span>
+        <span class="context-value mono" id="ctx-provider">未选择</span>
+      </div>
+    </section>
+
+    <main class="main-content">
+      <!-- Step 1: Category Selection -->
+      <section id="step-panel-1" class="step-panel" data-panel="1" aria-labelledby="panel-title-1">
+        <div class="panel-header">
+          <div>
+            <h2 id="panel-title-1" class="panel-title">Step 1 · 选择品类</h2>
+            <p class="panel-subtitle">按常规与网赚分组加载声明式 YAML 品类，确认允许风格、双世界模式与品牌 CTA 色值。</p>
+          </div>
+          <div class="panel-actions">
+            <span id="category-yaml-source" class="badge badge-subtle mono">YAML 来源：加载中</span>
+            <button id="btn-reload-categories" class="btn btn-secondary" type="button">热重载 YAML</button>
+          </div>
+        </div>
+
+        <div class="toolbar">
+          <div class="search-wrap">
+            <input id="category-search" class="input" type="search" placeholder="搜索品类名称、category_id 或场景…" aria-label="搜索品类" />
+          </div>
+          <div class="segmented" role="group" aria-label="变现模式筛选">
+            <button class="seg-btn active" type="button" data-cat-filter="all">全部</button>
+            <button class="seg-btn" type="button" data-cat-filter="regular">常规</button>
+            <button class="seg-btn" type="button" data-cat-filter="reward">网赚</button>
+          </div>
+        </div>
+
+        <div id="category-kpi-row" class="kpi-row"></div>
+        <div id="category-groups" class="category-groups"></div>
+
+        <div class="panel-footer">
+          <div class="footer-hint" id="step1-footer-hint">请先选择一个品类以进入参考池锚定。</div>
+          <button id="btn-step1-next" class="btn btn-primary" type="button" disabled>下一步：锚定参考池 →</button>
+        </div>
+      </section>
+
+      <!-- Step 2: Reference Pool Snapshot -->
+      <section id="step-panel-2" class="step-panel hidden" data-panel="2" aria-labelledby="panel-title-2">
+        <div class="panel-header">
+          <div>
+            <h2 id="panel-title-2" class="panel-title">Step 2 · 锚定参考池</h2>
+            <p class="panel-subtitle">核验同品类与同变现模式的参考应用、四要素证据（background / hero / cta / copy）及缓存主参考图，冻结快照。</p>
+          </div>
+          <div class="panel-actions">
+            <button id="btn-refresh-pools" class="btn btn-secondary" type="button">刷新参考池</button>
+            <button id="btn-freeze-snapshot" class="btn btn-primary" type="button" disabled>冻结参考池快照</button>
+          </div>
+        </div>
+
+        <div id="snapshot-status-banner" class="banner hidden" role="status"></div>
+
+        <div id="pool-list-container" class="pool-container">
+          <div class="empty-state">请先在 Step 1 选择一个品类。</div>
+        </div>
+
+        <div class="panel-footer">
+          <button class="btn btn-ghost" type="button" data-goto-step="1">← 返回选择品类</button>
+          <button id="btn-step2-next" class="btn btn-primary" type="button">下一步：灵感与创意 →</button>
+        </div>
+      </section>
+
+      <!-- Step 3: Stage 3 Inspiration & 10-20 Sets -->
+      <section id="step-panel-3" class="step-panel hidden" data-panel="3" aria-labelledby="panel-title-3">
+        <div class="panel-header">
+          <div>
+            <h2 id="panel-title-3" class="panel-title">Step 3 · 灵感发现与 10–20 套创意</h2>
+            <p class="panel-subtitle">配置语言、套系数量与实拍比例，构建不可变 CreativeIntent 批次并审查多样性看板、修复日志与 901–903 / 906 文案。</p>
+          </div>
+          <div class="panel-actions">
+            <label class="inline-field">
+              <span class="sr-only">加载历史批次</span>
+              <select id="history-batch-select" class="select">
+                <option value="">加载历史批次…</option>
+              </select>
+            </label>
+            <button id="btn-refresh-batches" class="btn btn-ghost btn-sm" type="button">刷新列表</button>
+          </div>
+        </div>
+
+        <div class="card control-card">
+          <div class="control-grid">
+            <div class="control-group">
+              <label class="field-label" for="plan-language">目标语言</label>
+              <div id="plan-language-group" class="segmented" role="group" aria-label="选择目标语言">
+                <button class="seg-btn active" type="button" data-lang="EN">EN</button>
+                <button class="seg-btn" type="button" data-lang="PT">PT</button>
+                <button class="seg-btn" type="button" data-lang="JA">JA</button>
+                <button class="seg-btn" type="button" data-lang="KO">KO</button>
+                <button class="seg-btn" type="button" data-lang="ES">ES</button>
+                <button class="seg-btn" type="button" data-lang="ID">ID</button>
+              </div>
+              <input id="plan-language" type="hidden" value="EN" />
+            </div>
+
+            <div class="control-group">
+              <label class="field-label" for="plan-set-count">套系数量（10–20）</label>
+              <div class="range-pair">
+                <input id="plan-set-count-range" class="range-input" type="range" min="10" max="20" step="1" value="12" aria-label="套系数量滑块" />
+                <input id="plan-set-count" class="input input-num" type="number" min="10" max="20" step="1" value="12" />
+              </div>
+            </div>
+
+            <div class="control-group">
+              <label class="field-label" for="plan-live-ratio">实拍比例 live_ratio</label>
+              <div class="range-pair">
+                <input id="plan-live-ratio-range" class="range-input" type="range" min="0" max="1" step="0.05" value="0.65" aria-label="实拍比例滑块" />
+                <input id="plan-live-ratio" class="input input-num" type="number" min="0" max="1" step="0.05" value="0.65" />
+              </div>
+            </div>
+
+            <div class="control-group control-submit">
+              <button id="btn-plan-batch" class="btn btn-primary btn-block" type="button">生成灵感与创意批次</button>
+            </div>
+          </div>
+        </div>
+
+        <div id="diversity-dashboard" class="hidden">
+          <div class="section-heading">
+            <h3>Batch Diversity Dashboard · 批次多样性看板</h3>
+            <span id="diversity-lint-badge" class="badge badge-subtle">等待规划</span>
+          </div>
+          <div id="diversity-kpi-row" class="kpi-row"></div>
+          <div class="two-col-grid">
+            <div class="card">
+              <h4 class="card-title">风格分布 (style_id)</h4>
+              <div id="style-dist-bar" class="dist-bar"></div>
+              <div id="style-dist-legend" class="dist-legend"></div>
+            </div>
+            <div class="card">
+              <h4 class="card-title">主体模式比例 (subject_mode)</h4>
+              <div id="subject-mode-bar" class="dist-bar"></div>
+              <div id="subject-mode-legend" class="dist-legend"></div>
+            </div>
+          </div>
+
+          <div class="card repair-card">
+            <div class="card-header-row">
+              <h4 class="card-title">生图前 Auto-Repair 日志（最多 3 轮）</h4>
+              <span id="repair-count-badge" class="badge badge-subtle">0 条</span>
+            </div>
+            <div id="repair-log-container"></div>
+          </div>
+        </div>
+
+        <div id="batch-intents-section" class="hidden">
+          <div class="toolbar">
+            <div class="segmented" role="group" aria-label="文案视图切换">
+              <button class="seg-btn active" type="button" data-copy-view="all">全部视图</button>
+              <button class="seg-btn" type="button" data-copy-view="906">906 标题 / CTA</button>
+              <button class="seg-btn" type="button" data-copy-view="901_903">901–903 推送文案</button>
+            </div>
+            <span id="batch-meta-pill" class="badge badge-subtle mono"></span>
+          </div>
+          <div id="intents-container" class="intents-grid"></div>
+        </div>
+
+        <div id="step3-empty-state" class="empty-state">设置参数并点击「生成灵感与创意批次」，或从右上角加载历史批次。</div>
+
+        <div class="panel-footer">
+          <button class="btn btn-ghost" type="button" data-goto-step="2">← 返回参考池</button>
+          <button id="btn-step3-next" class="btn btn-primary" type="button">下一步：选择生图引擎 →</button>
+        </div>
+      </section>
+
+      <!-- Step 4: Provider Selection, Gate 0 & SSE Dispatch -->
+      <section id="step-panel-4" class="step-panel hidden" data-panel="4" aria-labelledby="panel-title-4">
+        <div class="panel-header">
+          <div>
+            <h2 id="panel-title-4" class="panel-title">Step 4 · 选择生图路径与派发</h2>
+            <p class="panel-subtitle">4 个对等引擎按自身几何模式路由，确认 Gate 0 预算后通过 SSE 实时追踪派发进度。</p>
+          </div>
+          <div class="panel-actions">
+            <button id="btn-refresh-providers" class="btn btn-secondary" type="button">刷新引擎状态</button>
+          </div>
+        </div>
+
+        <div id="provider-grid" class="provider-grid"></div>
+
+        <section id="gate0-banner" class="card gate0-card" aria-labelledby="gate0-title">
+          <div class="gate0-header">
+            <div>
+              <span id="gate0-risk-badge" class="badge badge-warn">Gate 0 待确认</span>
+              <h3 id="gate0-title" class="gate0-title">Gate 0 风险分级与预算确认</h3>
+            </div>
+            <div class="gate0-budget">
+              <span class="gate0-budget-label">最大 POST 预算</span>
+              <span id="gate0-budget-value" class="gate0-budget-value mono">—</span>
+            </div>
+          </div>
+
+          <div id="gate0-summary-grid" class="gate0-grid"></div>
+          <ul id="gate0-reasons" class="gate0-reasons"></ul>
+
+          <div class="gate0-controls">
+            <label class="check-row">
+              <input id="chk-confirm-gate0" type="checkbox" />
+              <span>我已确认范围、目标引擎、套系数与最大 POST 预算，授权执行本次派发（<code>confirm_gate0=true</code>）</span>
+            </label>
+            <label class="check-row">
+              <input id="chk-manual-prompt-review" type="checkbox" />
+              <span>启用人工 Prompt 审阅（<code>manual_prompt_review</code>，默认关闭）</span>
+            </label>
+          </div>
+
+          <div class="gate0-actions">
+            <button id="btn-start-generation" class="btn btn-primary" type="button" disabled>开始生图派发</button>
+            <span id="dispatch-status-text" class="footer-hint">等待选择批次、引擎并勾选 Gate 0 确认。</span>
+          </div>
+        </section>
+
+        <section class="card sse-card" aria-labelledby="sse-title">
+          <div class="card-header-row">
+            <div class="sse-title-group">
+              <h3 id="sse-title" class="card-title">实时派发进度日志 (SSE · /api/events)</h3>
+              <span id="sse-status-pill" class="badge badge-subtle">未连接</span>
+            </div>
+            <div class="panel-actions">
+              <label class="check-inline">
+                <input id="chk-sse-autoscroll" type="checkbox" checked />
+                <span>自动滚动</span>
+              </label>
+              <button id="btn-sse-reconnect" class="btn btn-ghost btn-sm" type="button">重连 SSE</button>
+              <button id="btn-sse-clear" class="btn btn-ghost btn-sm" type="button">清空日志</button>
+            </div>
+          </div>
+          <div class="progress-track" aria-hidden="true">
+            <div id="sse-progress-fill" class="progress-fill" style="width: 0%"></div>
+          </div>
+          <div id="sse-log" class="log-console" role="log" aria-live="polite"></div>
+        </section>
+
+        <div class="panel-footer">
+          <button class="btn btn-ghost" type="button" data-goto-step="3">← 返回灵感与创意</button>
+          <button id="btn-step4-next" class="btn btn-primary" type="button">下一步：成图 1:1 预览 →</button>
+        </div>
+      </section>
+
+      <!-- Step 5: 1:1 Preview & Delivery -->
+      <section id="step-panel-5" class="step-panel hidden" data-panel="5" aria-labelledby="panel-title-5">
+        <div class="panel-header">
+          <div>
+            <h2 id="panel-title-5" class="panel-title">Step 5 · 成图 1:1 预览与交付</h2>
+            <p class="panel-subtitle">真实宽高比展示 4 规格成图，点击任意图片可进入 1:1 原始像素灯箱并核对非阻塞像素观察项。</p>
+          </div>
+          <div class="panel-actions">
+            <div class="segmented" role="group" aria-label="成图版本切换">
+              <button class="seg-btn active" type="button" data-media-mode="delivered">交付版 (delivered)</button>
+              <button class="seg-btn" type="button" data-media-mode="raw">原图 (raw)</button>
+            </div>
+            <button id="btn-refresh-delivery" class="btn btn-secondary" type="button">刷新结果</button>
+            <button id="btn-export-bundle" class="btn btn-primary" type="button">生成交付包</button>
+          </div>
+        </div>
+
+        <div id="delivery-links-bar" class="card export-bar">
+          <div class="export-info">
+            <h3 class="card-title">交付产物链接</h3>
+            <p id="export-meta-text" class="panel-subtitle">导出后可直接打开或下载 <code>preview.html</code>、<code>文案库.xlsx</code> 与 <code>export_manifest.json</code>。</p>
+          </div>
+          <div id="export-links-group" class="export-links"></div>
+        </div>
+
+        <div id="similarity-alert-banner" class="banner banner-warn hidden" role="status"></div>
+
+        <div id="gallery-container" class="gallery-list">
+          <div class="empty-state">尚无已完成的批次成图。请在 Step 4 派发或选择历史批次。</div>
+        </div>
+
+        <div class="panel-footer">
+          <button class="btn btn-ghost" type="button" data-goto-step="4">← 返回生图与派发</button>
+          <span class="footer-hint">所有非物理完整性像素提示均为非阻塞观察项（<code>blocking=false</code>）。</span>
+        </div>
+      </section>
+    </main>
+  </div>
+
+  <!-- 1:1 Lightbox Modal -->
+  <div id="lightbox" class="lightbox hidden" role="dialog" aria-modal="true" aria-labelledby="lightbox-title">
+    <div class="lightbox-backdrop" data-lightbox-close="true"></div>
+    <div class="lightbox-dialog">
+      <div class="lightbox-header">
+        <div>
+          <h3 id="lightbox-title" class="lightbox-title">—</h3>
+          <p id="lightbox-subtitle" class="lightbox-subtitle mono">—</p>
+        </div>
+        <div class="lightbox-actions">
+          <div class="segmented" role="group" aria-label="灯箱版本切换">
+            <button class="seg-btn active" type="button" data-lb-mode="delivered">交付版</button>
+            <button class="seg-btn" type="button" data-lb-mode="raw">原图</button>
+          </div>
+          <button id="btn-lb-zoom" class="btn btn-secondary btn-sm" type="button">1:1 原始像素</button>
+          <button id="btn-lb-prev" class="btn btn-ghost btn-sm" type="button" aria-label="上一张">←</button>
+          <button id="btn-lb-next" class="btn btn-ghost btn-sm" type="button" aria-label="下一张">→</button>
+          <button id="btn-lb-close" class="btn btn-ghost btn-sm" type="button" aria-label="关闭">✕</button>
+        </div>
+      </div>
+      <div id="lightbox-stage" class="lightbox-stage">
+        <img id="lightbox-img" class="lightbox-img fit" alt="素材预览" />
+      </div>
+      <div id="lightbox-meta" class="lightbox-meta"></div>
+    </div>
+  </div>
+
+  <div id="toast-root" class="toast-root" aria-live="polite" aria-atomic="true"></div>
+
+  <script type="module" src="/static/app.js"></script>
+</body>
+</html>

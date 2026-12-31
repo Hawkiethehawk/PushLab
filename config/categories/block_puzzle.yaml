@@ -1,0 +1,115 @@
+category_id: block_puzzle
+display_name: 方块拼图
+family: game
+description: 木质与宝石积木拖拽填行消除益智游戏，主打清爽整行清除与脑力满足。
+monetization_mode: regular
+is_game: true
+allow_reward_copy: false
+allow_cash_emoji: false
+allowed_styles:
+- japanese_cel
+- korean_manhwa
+- american_pop
+- modern_flat
+- clay_paper
+- watercolor_storybook
+- miniature_3d
+- neon_arcade
+- retro_pixel
+default_styles:
+- miniature_3d
+- clay_paper
+- modern_flat
+- american_pop
+excluded_styles:
+- natural_lifestyle_photo
+brand_cta_hex: '#B45309'
+cta_palette:
+- '#B45309'
+- '#1E40AF'
+- '#0F766E'
+- '#7C2D12'
+- '#4338CA'
+dual_world_mode: unified
+scenes:
+- scene_id: walnut_craft_board
+  label: 胡桃木工坊棋盘
+  prompt_hint: warm sculpted oak game board framed by smooth painted wood blocks mid row clear
+  lighting: soft warm workshop daylight
+- scene_id: pastel_clay_grid
+  label: 奶油黏土拼盘
+  prompt_hint: cozy sculpted matte clay grid with rounded pastel blocks clicking into place
+  lighting: bright even tabletop studio light
+- scene_id: jade_temple_table
+  label: 翡翠石案积木
+  prompt_hint: clean carved cream stone grid filled with glowing amber and teal gem blocks
+  lighting: crisp golden angled key light
+- scene_id: neon_grid_pulse
+  label: 霓虹几何清行
+  prompt_hint: sleek midnight grid plate lighting up a crisp horizontal streak of cyan and gold cubes
+  lighting: vivid electric rim illumination
+- scene_id: sunlit_study_board
+  label: 晨光书房桌盘
+  prompt_hint: tidy birch tabletop holding crisp geometric wooden tile tray with glowing clear line
+  lighting: airy soft morning daylight
+- scene_id: coastal_driftwood
+  label: 海岸暖木棋盘
+  prompt_hint: bright stylized seaside dock table with smooth sea-glass and honey-wood puzzle blocks
+  lighting: fresh golden coastal sun
+- scene_id: origami_paper_grid
+  label: 折纸艺术格子
+  prompt_hint: layered crisp paper-craft square matrix holding bold folded geometric block shapes
+  lighting: clean shadowless craft light
+- scene_id: autumn_cabin_hearth
+  label: 秋意木屋棋局
+  prompt_hint: cozy stylized timber desk featuring warm maple and amber block pieces glowing on row clear
+  lighting: warm late-afternoon window sun
+- scene_id: minimal_mint_tray
+  label: 薄荷极简托盘
+  prompt_hint: sleek matte mint pedestal framing crisp beveled coral, navy, and gold block tiles
+  lighting: bright balanced studio light
+gameplay_contract:
+  core_action: snap geometric wooden or jewel block shapes into a single crisp square grid to clear a glowing full line
+  forbidden_visuals:
+  - natural photo clutter
+  - duplicate puzzle grids
+  - reward cash overlays
+  ui_focus: single grid board, glowing cleared row sweep, tactile beveled block pieces
+forbidden_terms:
+- win real money
+- cash out
+- daily income
+value_pillars:
+- pillar_id: line_clear_snap
+  label: 一放即消整行爽感
+  summary: 聚焦木块卡位与整行发光清除瞬间
+  angles:
+  - instant_thrill
+  - light_challenge
+- pillar_id: calm_strategy
+  label: 不限时烧脑刚刚好
+  summary: 呈现干净有序的方块逻辑美感
+  angles:
+  - calm_ritual
+  - curiosity
+- pillar_id: tactile_blocks
+  label: 温润积木精致手感
+  summary: 强调倒角立体材质与高对比配色
+  angles:
+  - fresh_drop
+default_cta_labels:
+  EN: Play Now
+  PT: Jogar Agora
+  JA: 今すぐ遊ぶ
+  KO: 지금 플레이
+  ES: Jugar Ahora
+  ID: Main Sekarang
+reference_keywords:
+- block puzzle
+- wood block
+- line clear
+- grid logic
+safety_notes:
+- 常规品类不含网赚/提现元素；排除自然生活摄影风格
+cooldown_batches: 3
+enabled: true

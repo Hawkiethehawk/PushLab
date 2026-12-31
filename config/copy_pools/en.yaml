@@ -1,0 +1,404 @@
+schema_version: 1
+language_code: EN
+locale: en-US
+max_cta_chars: 18
+require_non_latin: false
+banned_english_leak_min_len: 0
+english_leak_allowlist:
+  - OK
+  - HD
+  - 4K
+  - 3D
+  - VIP
+  - PRO
+  - PDF
+  - AI
+banned_mt_terms:
+  - bad: snag
+    replacement: grab
+    reason: Awkward slang flagged in copy blocklist; use natural verb
+  - bad: erase cache
+    replacement: clear junk
+    reason: Literal translation artifact
+  - bad: 消去キャッシュ
+    replacement: clear junk
+    reason: Cross-language MT artifact leak
+  - bad: がるろーえ
+    replacement: try now
+    reason: Corrupted MT artifact leak
+  - bad: click here immediately
+    replacement: jump right in
+    reason: Spammy phrasing
+  - bad: free guaranteed cash
+    replacement: bonus rewards waiting
+    reason: Avoid misleading guaranteed-earnings wording
+reward_only_terms:
+  - cash out
+  - real money
+  - payout
+  - jackpot
+  - lucky wheel
+  - golden piggy
+  - scratch card
+  - reward reels
+  - bonus coins
+  - "💰"
+  - "💵"
+  - "🪙"
+invalid_symbols:
+  - "\ufffd"
+  - "□"
+  - "■"
+  - "◆"
+  - "◇"
+  - "▲"
+  - "▼"
+  - "►"
+  - "▸"
+  - "●"
+  - "○"
+  - "※"
+  - "√"
+  - "✗"
+copy_angles:
+  curiosity:
+    regular:
+      - headline: "Wait until you see today's pick ✨"
+        cta: "Peek Now"
+        push_901:
+          title: "Something new just popped up 👀"
+          body: "Open {category_label} for a quick surprise crafted for right now."
+        push_902:
+          title: "Curious what's waiting inside?"
+          body: "A fresh {scene_hint} moment is ready to explore in one tap."
+        push_903:
+          title: "One quick tap reveals it"
+          body: "Take a short break with {category_label} and check today's highlight."
+      - headline: "A fresh surprise is unlocked"
+        cta: "Open Now"
+        push_901:
+          title: "New detail ready for you ✨"
+          body: "Your next favorite {category_label} pick is queued up."
+        push_902:
+          title: "Did you spot this update?"
+          body: "Swing back in and see what changed since your last visit."
+        push_903:
+          title: "Worth a ten-second look"
+          body: "Jump into {category_label} and discover what's trending today."
+    reward:
+      - headline: "A mystery bonus waits inside 🎁"
+        cta: "Claim Now"
+        push_901:
+          title: "Surprise reward unlocked! 💰"
+          body: "Open {category_label} to check today's bonus drop and keep going."
+        push_902:
+          title: "Ready to unwrap today's pick? 🪙"
+          body: "A fresh {scene_hint} round with extra coins is live now."
+        push_903:
+          title: "Quick peek, sweet reward 💵"
+          body: "Step back in for a fun round and collect your daily progress bonus."
+      - headline: "Check what landed in your vault ✨"
+        cta: "Check Bonus"
+        push_901:
+          title: "Your reward chest is glowing 🎁"
+          body: "Tap in to see what bonus coins popped up in {category_label}."
+        push_902:
+          title: "Something shiny just arrived 💰"
+          body: "See what awaits inside today's featured round."
+        push_903:
+          title: "One spin could reveal it 🪙"
+          body: "Drop in for a quick session and enjoy today's extra perks."
+  instant_thrill:
+    regular:
+      - headline: "Ready in one quick tap ⚡"
+        cta: "Start Now"
+        push_901:
+          title: "Jump straight into the action!"
+          body: "No waiting around—launch {category_label} and feel the momentum."
+        push_902:
+          title: "Got two minutes to spark joy? 🔥"
+          body: "Dive into a crisp {scene_hint} run right from your lock screen."
+        push_903:
+          title: "Fast, smooth, ready to go"
+          body: "Hit play and keep your streak alive in {category_label}."
+      - headline: "Quick burst of fun right now"
+        cta: "Play Now"
+        push_901:
+          title: "Instant rhythm starts here ⚡"
+          body: "Open up and catch the fastest highlight in {category_label}."
+        push_902:
+          title: "Right on cue for a break"
+          body: "Short on time? One crisp round fits right in."
+        push_903:
+          title: "Tap in and ride the wave"
+          body: "Everything is loaded and waiting for your next move."
+    reward:
+      - headline: "Spin fast, grab extra coins! 🪙"
+        cta: "Spin Now"
+        push_901:
+          title: "Fast round, bonus energy! 💰"
+          body: "Jump into {category_label} and rack up coins on the move."
+        push_902:
+          title: "Bonus rush is live now 💵"
+          body: "Quick rounds mean more chances to collect shiny rewards."
+        push_903:
+          title: "Keep the streak glowing 🔥"
+          body: "Tap in now for an instant session with extra coin boosts."
+      - headline: "Quick rounds, bigger thrills ✨"
+        cta: "Try It"
+        push_901:
+          title: "Lights on—bonus round starts! 🎉"
+          body: "Play a snappy set in {category_label} and collect reward progress."
+        push_902:
+          title: "Momentum pays off nicely 🪙"
+          body: "Dive back in before your active boost cools down."
+        push_903:
+          title: "One tap to the fun 💰"
+          body: "Short, crisp, and packed with cheerful reward pops."
+  fresh_drop:
+    regular:
+      - headline: "Today's fresh drop just landed"
+        cta: "See New"
+        push_901:
+          title: "Brand-new picks are here ✨"
+          body: "Fresh {scene_hint} options just rolled into {category_label}."
+        push_902:
+          title: "Clean look, brand-new feel"
+          body: "Check out the latest batch handpicked for your screen."
+        push_903:
+          title: "Updated for today's vibe"
+          body: "Come browse the newest arrivals in {category_label}."
+      - headline: "New batch ready to explore"
+        cta: "Explore"
+        push_901:
+          title: "Fresh update live now"
+          body: "See what's new and pick your favorite before everyone else."
+        push_902:
+          title: "Bright new styles arrived"
+          body: "Step inside {category_label} to check today's curated set."
+        push_903:
+          title: "Freshness unlocked today"
+          body: "A tidy new drop is waiting whenever you're ready."
+    reward:
+      - headline: "New reward drop is live! 🎁"
+        cta: "Get Drop"
+        push_901:
+          title: "Fresh bonus pool just landed 💰"
+          body: "New daily tasks and coin rewards are ready in {category_label}."
+        push_902:
+          title: "Today's fresh perks are up 🪙"
+          body: "Open the latest {scene_hint} challenge and start collecting."
+        push_903:
+          title: "Don't miss the new round 💵"
+          body: "Check the newest bonus event before it cycles out."
+      - headline: "Fresh bonus stage unlocked ✨"
+        cta: "Open Drop"
+        push_901:
+          title: "Daily refresh complete! 🎉"
+          body: "New reward goals and gift boxes await inside {category_label}."
+        push_902:
+          title: "New treasures rotated in 💰"
+          body: "Take a quick look at today's refreshed bonus lineup."
+        push_903:
+          title: "Fresh coins ready to gather 🪙"
+          body: "Drop in now and claim your kickoff bonus."
+  light_challenge:
+    regular:
+      - headline: "Think you can beat this round?"
+        cta: "Try Now"
+        push_901:
+          title: "Up for a light challenge?"
+          body: "Test your rhythm on today's {scene_hint} setup in {category_label}."
+        push_902:
+          title: "One clever move changes all"
+          body: "Can you clear this stage cleaner than last time?"
+        push_903:
+          title: "Quick brain boost ready"
+          body: "Step in for a fun, stress-free challenge today."
+      - headline: "Ready for a neat comeback?"
+        cta: "Accept"
+        push_901:
+          title: "Your best score is waiting"
+          body: "Pop into {category_label} and see how smooth today feels."
+        push_902:
+          title: "Can you spot the winning line?"
+          body: "A crisp new puzzle moment is lined up right now."
+        push_903:
+          title: "Short match, big satisfaction"
+          body: "Give this round a quick shot during your break."
+    reward:
+      - headline: "Clear a stage, earn bonus coins 🪙"
+        cta: "Beat It"
+        push_901:
+          title: "Fun challenge, sweet bonus! 💰"
+          body: "Clear a quick {scene_hint} level in {category_label} for extra coins."
+        push_902:
+          title: "Ready to top your streak? 💵"
+          body: "Each smooth win adds progress toward your next reward box."
+        push_903:
+          title: "Small win, shiny perk ✨"
+          body: "Give today's stage a shot and watch your coin jar grow."
+      - headline: "Master this move for rewards"
+        cta: "Go Now"
+        push_901:
+          title: "Bonus goal is within reach 🎯"
+          body: "One crisp session in {category_label} moves the reward bar forward."
+        push_902:
+          title: "Beat the clock for extra coins 🪙"
+          body: "Jump in now while the bonus multiplier is active."
+        push_903:
+          title: "Ready for a rewarding win? 🎉"
+          body: "Take on today's lighthearted round and enjoy the climb."
+  calm_ritual:
+    regular:
+      - headline: "Time for a calm daily reset"
+        cta: "Unwind"
+        push_901:
+          title: "A quiet moment just for you"
+          body: "Ease into {category_label} and refresh your routine effortlessly."
+        push_902:
+          title: "Keep things light and tidy"
+          body: "A smooth {scene_hint} check-in brings instant calm."
+        push_903:
+          title: "Gentle pace, clear mind"
+          body: "Take a peaceful minute with today's handpicked view."
+      - headline: "Refresh your day gently ✨"
+        cta: "Check In"
+        push_901:
+          title: "Easy rhythm for right now"
+          body: "Open {category_label} whenever you want a clean fresh start."
+        push_902:
+          title: "Simple habits feel best"
+          body: "Drop by for a relaxing look at today's highlight."
+        push_903:
+          title: "Breathe easy and tap in"
+          body: "Everything is neat, calm, and ready at your own pace."
+    reward:
+      - headline: "Relax and collect daily coins 🪙"
+        cta: "Check In"
+        push_901:
+          title: "Easy daily bonus waiting 💰"
+          body: "Enjoy a calm minute in {category_label} and gather today's check-in coins."
+        push_902:
+          title: "Cozy break, nice rewards ☕"
+          body: "Slow down for a smooth {scene_hint} round with gentle bonus pops."
+        push_903:
+          title: "Your calm reward ritual ✨"
+          body: "Tap in lightly and keep your daily progress glowing."
+      - headline: "Unwind with a sweet perk 🎁"
+        cta: "Collect"
+        push_901:
+          title: "Daily coin jar is ready 💵"
+          body: "A peaceful visit to {category_label} adds to your reward tally."
+        push_902:
+          title: "Gentle play, happy gains 🪙"
+          body: "No rush—just drop in and collect today's gift."
+        push_903:
+          title: "Keep your cozy streak alive"
+          body: "Check in before the day wraps up for a friendly bonus."
+  reward_hook:
+    regular:
+      - headline: "Unlock today's featured perk"
+        cta: "Unlock"
+        push_901:
+          title: "A little highlight awaits ✨"
+          body: "Check {category_label} now to unlock today's featured experience."
+        push_902:
+          title: "Don't leave your pick waiting"
+          body: "A neat {scene_hint} boost is ready whenever you tap in."
+        push_903:
+          title: "Simple tap, instant value"
+          body: "See why this highlight is everyone's favorite today."
+      - headline: "Your daily highlight is ready"
+        cta: "View Now"
+        push_901:
+          title: "Ready for something better?"
+          body: "Open {category_label} and put today's best pick to work."
+        push_902:
+          title: "Extra polish unlocked today"
+          body: "Swing back in for your curated {scene_hint} feature."
+        push_903:
+          title: "Easy win for your day"
+          body: "Tap once and enjoy the freshest setup inside."
+    reward:
+      - headline: "Bonus coins waiting right now 💰"
+        cta: "Claim Bonus"
+        push_901:
+          title: "Reward progress boosted! 💵"
+          body: "Jump into {category_label} to collect coins and unlock bonus chests."
+        push_902:
+          title: "Shiny rewards lined up 🪙"
+          body: "Play a quick {scene_hint} round and claim today's extra drop."
+        push_903:
+          title: "Your coin bonus is ready 🎉"
+          body: "Open now to keep stacking rewards through the fun gameplay."
+      - headline: "Collect today's gift & coins 🎁"
+        cta: "Grab Gift"
+        push_901:
+          title: "Fresh coins waiting for you! 💰"
+          body: "Check into {category_label} and claim today's bonus gift box."
+        push_902:
+          title: "Extra reward perk active ✨"
+          body: "Don't pass up a quick session while extra coins are glowing."
+        push_903:
+          title: "Treat yourself to a round 💵"
+          body: "Enjoy the gameplay and gather every reward milestone."
+reward_prop_hooks:
+  lucky_wheel:
+    label: "lucky wheel"
+    headline: "Give the lucky wheel a spin 🎡"
+    push_hint: "Spin today's lucky wheel for a fun bonus coin drop! 🪙"
+  reward_reels:
+    label: "reward reels"
+    headline: "Match & watch reward reels roll 🎰"
+    push_hint: "Give the reward reels a quick whirl for sparkling bonus prizes! 💰"
+  treasure_chest:
+    label: "treasure chest"
+    headline: "Pop open the treasure chest 🎁"
+    push_hint: "A glowing treasure chest of bonus coins is ready to unlatch! 🪙"
+  mystery_gifts:
+    label: "mystery gifts"
+    headline: "Unwrap today's mystery gifts 🎁"
+    push_hint: "Tap to reveal which mystery gift box holds extra coins today! ✨"
+  scratch_card:
+    label: "scratch card"
+    headline: "Scratch to reveal a bonus 💵"
+    push_hint: "Swipe a fresh scratch card and uncover today's playful reward! 💰"
+  golden_piggy:
+    label: "golden piggy"
+    headline: "Fill up the golden piggy 🪙"
+    push_hint: "Every quick win drops shiny extra coins into your golden piggy! 💰"
+fallback_ctas:
+  regular:
+    - "Open Now"
+    - "Explore"
+    - "Start Now"
+    - "Peek Now"
+    - "Check In"
+    - "View Now"
+    - "Try Now"
+    - "See New"
+  reward:
+    - "Claim Now"
+    - "Spin Now"
+    - "Grab Gift"
+    - "Get Drop"
+    - "Collect"
+    - "Open Box"
+    - "Play Now"
+    - "Check Perk"
+fallback_openers:
+  regular:
+    - "Today"
+    - "Quick"
+    - "Fresh"
+    - "Ready"
+    - "Peek"
+    - "Enjoy"
+  reward:
+    - "Bonus"
+    - "Shiny"
+    - "Lucky"
+    - "Fresh"
+    - "Daily"
+    - "Sweet"

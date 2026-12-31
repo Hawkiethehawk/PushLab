@@ -1,0 +1,114 @@
+category_id: qr_scanner
+display_name: QR扫描
+family: utility
+description: 快捷二维码与条形码识别工具，聚焦取景对焦、商品比价与票据核验。
+monetization_mode: regular
+is_game: false
+allow_reward_copy: false
+allow_cash_emoji: false
+allowed_styles:
+- japanese_cel
+- korean_manhwa
+- american_pop
+- modern_flat
+- clay_paper
+- watercolor_storybook
+- natural_lifestyle_photo
+- miniature_3d
+default_styles:
+- modern_flat
+- natural_lifestyle_photo
+- miniature_3d
+excluded_styles:
+- neon_arcade
+- retro_pixel
+brand_cta_hex: '#1D4ED8'
+cta_palette:
+- '#1D4ED8'
+- '#0F766E'
+- '#1E40AF'
+- '#0369A1'
+- '#334155'
+dual_world_mode: unified
+scenes:
+- scene_id: cafe_counter_scan
+  label: 咖啡馆点单台
+  prompt_hint: espresso bar counter with stylized table menu card and sleek scanning frame
+  lighting: warm morning cafe window light
+- scene_id: parcel_shipping_desk
+  label: 包裹分拣台
+  prompt_hint: neat wooden shipping desk holding kraft parcel box with abstract striped label
+  lighting: bright crisp daylight studio
+- scene_id: grocery_aisle_tag
+  label: 超市货架标签
+  prompt_hint: clean grocery aisle featuring fresh produce crate and abstract price tag
+  lighting: even retail overhead illumination
+- scene_id: museum_exhibit_plaque
+  label: 展馆导览铭牌
+  prompt_hint: minimalist gallery pedestal next to framed artwork and small guide plaque
+  lighting: soft architectural gallery spotlight
+- scene_id: airport_gate_kiosk
+  label: 登机口自助台
+  prompt_hint: modern travel gate kiosk displaying abstract boarding pass stub
+  lighting: cool airy terminal daylight
+- scene_id: bookstore_spine_check
+  label: 书店图书核对
+  prompt_hint: tidy independent bookstore table with stacked hardcover books and barcode sticker
+  lighting: gentle warm pendant lighting
+- scene_id: transit_turnstile_entry
+  label: 地铁闸机入口
+  prompt_hint: clean transit entry gate with abstract pass card held over illuminated pad
+  lighting: modern cool daylight transit hall
+- scene_id: office_badge_checkin
+  label: 办公前台签到
+  prompt_hint: bright reception desk with visitor lanyard badge and sleek scanner stand
+  lighting: clear neutral office daylight
+- scene_id: farmers_market_stall
+  label: 市集手工艺摊
+  prompt_hint: cheerful artisan craft table with ceramic mug tag and abstract scan mark
+  lighting: golden late morning outdoor shade
+gameplay_contract:
+  core_action: align abstract viewfinder brackets toward stylized barcode or label prop
+  forbidden_visuals:
+  - real scannable QR code
+  - readable URL
+  - personal contact info
+  ui_focus: clean scan frame corners and subtle light beam
+forbidden_terms:
+- guaranteed virus free
+- secret wifi hack
+- real scannable qr
+value_pillars:
+- pillar_id: instant_focus
+  label: 秒速对焦识别
+  summary: 突出对准即扫的干脆手感
+  angles:
+  - curiosity
+  - instant_thrill
+- pillar_id: daily_errands
+  label: 日常票据与包裹
+  summary: 连接购物、取件、点单真实高频场景
+  angles:
+  - calm_ritual
+  - fresh_drop
+- pillar_id: clean_frame
+  label: 简洁无干扰取景
+  summary: 强调干净取景框与清晰反馈
+  angles:
+  - light_challenge
+default_cta_labels:
+  EN: Open Now
+  PT: Abrir Agora
+  JA: 今すぐ開く
+  KO: 지금 열기
+  ES: Abrir Ahora
+  ID: Buka Sekarang
+reference_keywords:
+- QR scanner
+- barcode reader
+- viewfinder
+- label scan
+safety_notes:
+- 严禁生成真实可扫描的二维码矩阵、真实网址或个人联系方式
+cooldown_batches: 3
+enabled: true

@@ -1,0 +1,73 @@
+schema_version: 1
+min_white_text_contrast: 4.5
+
+shapes:
+  - shape_id: pill
+    display_name: 圆润胶囊
+    prompt_descriptor: "smooth fully rounded capsule pill button with clean symmetrical end-caps"
+  - shape_id: angled_badge
+    display_name: 斜切徽章
+    prompt_descriptor: "crisp slightly slanted parallelogram badge button with sharp clean corners"
+  - shape_id: jelly_block
+    display_name: 果冻软块
+    prompt_descriptor: "plump soft-cornered cushion block button with bouncy rounded edges"
+  - shape_id: beveled_3d_key
+    display_name: 斜面 3D 按键
+    prompt_descriptor: "tactile beveled 3D keycap button with subtle raised rim and crisp bottom lip"
+  - shape_id: neon_outline_tag
+    display_name: 霓虹描边标签
+    prompt_descriptor: "sleek dark-filled tag button framed by a crisp luminous inner border"
+
+materials:
+  - material_id: matte_lacquer
+    display_name: 哑光漆面
+    prompt_descriptor: "smooth satin-matte lacquered finish with gentle diffused edge shading"
+  - material_id: polished_resin
+    display_name: 抛光树脂
+    prompt_descriptor: "glossy translucent resin surface with one crisp top specular highlight streak"
+  - material_id: brushed_metal
+    display_name: 拉丝金属
+    prompt_descriptor: "refined anodized brushed-metal sheen with tight crisp rim highlights"
+  - material_id: neon_glass
+    display_name: 霓虹玻璃
+    prompt_descriptor: "tinted glowing glass core with vivid edge luminescence and high inner contrast"
+  - material_id: warm_glaze
+    display_name: 温润釉面
+    prompt_descriptor: "soft ceramic glaze finish with rounded soft highlight and cozy tactile depth"
+
+geometry_slots:
+  exact_625:
+    target_size: [970, 625]
+    role: master
+    prompt_descriptor: "Primary master hero banner filling the full 970x625 canvas with balanced focal hierarchy and clean high-contrast title and CTA placement."
+
+  exact_500:
+    target_size: [975, 500]
+    role: derived_wide
+    prompt_descriptor: "Wide banner reframed cleanly to 975x500 preserving the master world, color harmony, hero subject, title clarity, and tactile CTA prominence."
+
+  exact_265:
+    target_size: [970, 265]
+    role: derived_narrow
+    width_pct_range: [28, 34]
+    height_pct_range: [38, 44]
+    right_inset_pct: 3
+    safe_margin_top_bottom_pct: 10
+    overlay_style: foreground_ui_pill_overlay
+    prompt_descriptor: "Slim horizontal notification banner using a clean foreground_ui_pill_overlay CTA anchored on the right side (28-34% width, 38-44% height, 3% right inset, 10% top/bottom safe margin) floating crisply above a continuous unobstructed background."
+
+  exact_160:
+    target_size: [970, 160]
+    role: derived_narrow
+    width_pct_range: [34, 38]
+    height_pct_range: [61, 64]
+    right_inset_pct: 3
+    safe_margin_top_bottom_pct: 10
+    overlay_style: foreground_ui_pill_overlay
+    prompt_descriptor: "Ultra-slim horizontal notification strip using a clean foreground_ui_pill_overlay CTA anchored on the right side (34-38% width, 61-64% height, 3% right inset, 10% top/bottom safe margin) floating crisply above a continuous edge-to-edge background."
+
+prompt_budget:
+  recommended_max_chars: 950
+  hard_max_chars: 1425
+  narrow_min_chars: 380
+  wide_min_chars: 480

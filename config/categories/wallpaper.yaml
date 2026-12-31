@@ -1,0 +1,119 @@
+category_id: wallpaper
+display_name: 壁纸
+family: lifestyle
+description: 4K 高清静态与动态手机壁纸精选库，突出屏幕高对比视觉与环境光反差。
+monetization_mode: regular
+is_game: false
+allow_reward_copy: false
+allow_cash_emoji: false
+allowed_styles:
+- japanese_cel
+- korean_manhwa
+- american_pop
+- modern_flat
+- clay_paper
+- watercolor_storybook
+- natural_lifestyle_photo
+- miniature_3d
+default_styles:
+- miniature_3d
+- japanese_cel
+- korean_manhwa
+- watercolor_storybook
+- natural_lifestyle_photo
+excluded_styles:
+- retro_pixel
+brand_cta_hex: '#1D4ED8'
+cta_palette:
+- '#1D4ED8'
+- '#6D28D9'
+- '#0E7490'
+- '#BE123C'
+- '#1E3A8A'
+dual_world_mode: high_contrast_screen_vs_ambient
+scenes:
+- scene_id: slate_desk_aurora
+  label: 极光冰原炫彩屏
+  prompt_hint: vivid 4K emerald-violet aurora borealis ribbon art glowing across crystalline night peaks
+  lighting: luminous emerald-violet screen glow vs warm coral-amber complementary stage
+- scene_id: linen_bedside_nebula
+  label: 品红星云光环屏
+  prompt_hint: radiant 4K magenta and electric-indigo cosmic nebula swirl art with starlight dust
+  lighting: blazing magenta cosmic core vs cool teal-aqua complementary stage
+- scene_id: concrete_plinth_koi
+  label: 朱红锦鲤水波屏
+  prompt_hint: brilliant 4K scarlet-gold koi fish gliding through crystal ripple reflections
+  lighting: fiery scarlet-gold radiance vs deep sapphire-cobalt complementary stage
+- scene_id: misty_window_mountain
+  label: 晨曦雪峰金顶屏
+  prompt_hint: ultra-sharp 4K sunlit alpine snow peaks illuminated by turquoise glacier lakes and golden dawn rays
+  lighting: golden-cyan alpine luminance vs rich indigo-plum complementary stage
+- scene_id: matte_wood_botanical
+  label: 翡翠琉璃叶脉屏
+  prompt_hint: jewel-toned 4K translucent emerald tropical leaves glistening with prism dew droplets
+  lighting: vivid emerald glass shimmer vs warm sunset-peach complementary stage
+- scene_id: velvet_tray_ocean
+  label: 深海荧光浪涌屏
+  prompt_hint: glowing 4K bioluminescent turquoise ocean waves cresting beneath iridescent mist
+  lighting: electric turquoise luminescence vs vibrant tangerine-violet complementary stage
+- scene_id: travertine_arch_sunset
+  label: 熔金落日云海屏
+  prompt_hint: molten 4K amber and vermilion sunset cloud sea reflecting over a mirror horizon
+  lighting: molten amber radiance vs crisp royal-blue complementary stage
+- scene_id: brushed_metal_cyber
+  label: 电光蓝宝石城市屏
+  prompt_hint: electric 4K sapphire futuristic skyline reflections with luminous golden bridge lights
+  lighting: high-energy sapphire-gold display vs vibrant coral-crimson and deep indigo complementary stage
+- scene_id: ceramic_shelf_blossom
+  label: 绯樱光雨春风屏
+  prompt_hint: radiant 4K sunlit sakura blossom canopy bursting with luminous floating petals
+  lighting: glowing sakura-pink brightness vs crisp mint-teal complementary stage
+gameplay_contract:
+  core_action: display ultra-vivid 4K artwork inside a modern edge-to-edge punch-hole smartphone contrasting against a rich style-driven complementary commercial stage
+  forbidden_visuals:
+  - match world/theme/palette inside and outside phone
+  - trademarked car/superhero brands
+  - cropped blurry lock screen
+  - drab flat gray empty background
+  - wide old-style notch
+  ui_focus: razor-sharp modern punch-hole phone display separated from a rich style-driven stage by complementary color temperature, depth bokeh, and crisp rim glow
+forbidden_terms:
+- match world inside outside
+- match palette inside outside
+- free brand logo
+value_pillars:
+- pillar_id: screen_pop
+  label: 一亮屏就惊艳
+  summary: 严格保持手机屏内高对比 4K 发光画面与屏外克制低饱和环境的双世界反差
+  angles:
+  - instant_thrill
+  - fresh_drop
+- pillar_id: curated_packs
+  label: 每日精选主题合集
+  summary: 呈现清晰干净的分组切换与高品位审美
+  angles:
+  - curiosity
+  - calm_ritual
+- pillar_id: fresh_refresh
+  label: 一键焕新锁屏气质
+  summary: 用质感光影传达换壁纸的愉悦瞬间
+  angles:
+  - light_challenge
+default_cta_labels:
+  EN: Open Now
+  PT: Abrir Agora
+  JA: 今すぐ開く
+  KO: 지금 열기
+  ES: Abrir Ahora
+  ID: Buka Sekarang
+reference_keywords:
+- 4K wallpaper
+- live wallpaper
+- lock screen
+- dual world screen contrast
+safety_notes:
+- 强制 dual_world_mode=high_contrast_screen_vs_ambient：宽图（625/500）使用竖屏超窄边框居中打孔旗舰手机（zero wide notch），窄图（265/160）强制使用横屏居中打孔智能手机（horizontal landscape-oriented punch-hole smartphone，禁止竖屏手机与宽刘海）；屏内为高对比发光 4K 作品且无锁屏时间/电量/状态栏
+- 屏外舞台严格由 Stage 3 选定的 art_style_id（styles.yaml backdrop_stage_hint）× palette_key × 多源灵感主导，通过互补色温、浅景深层次与手机轮廓高光实现主次分离，禁止压成死灰素背景
+- 禁止使用屏内外同主题/同配色融合表述，不照搬第三方受保护车型或 IP
+cooldown_batches: 3
+enabled: true

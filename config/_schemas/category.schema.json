@@ -1,0 +1,130 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://pushlab2.local/schemas/category.schema.json",
+  "title": "PushLab v2 Category Configuration",
+  "type": "object",
+  "required": [
+    "category_id",
+    "display_name",
+    "family",
+    "description",
+    "enabled"
+  ],
+  "additionalProperties": false,
+  "properties": {
+    "category_id": {
+      "type": "string",
+      "pattern": "^[a-z][a-z0-9_]{1,48}$"
+    },
+    "display_name": { "type": "string", "minLength": 1 },
+    "family": {
+      "type": "string",
+      "enum": ["utility", "content", "lifestyle", "finance_reward", "game", "social", "productivity"]
+    },
+    "description": { "type": "string" },
+    "monetization_mode": {
+      "type": "string",
+      "enum": ["regular", "reward"],
+      "default": "regular"
+    },
+    "is_game": { "type": "boolean", "default": false },
+    "allow_reward_copy": { "type": "boolean", "default": false },
+    "allow_cash_emoji": { "type": "boolean", "default": false },
+    "allowed_styles": {
+      "type": "array",
+      "items": { "type": "string", "minLength": 1 },
+      "default": []
+    },
+    "default_styles": {
+      "type": "array",
+      "items": { "type": "string", "minLength": 1 },
+      "default": []
+    },
+    "excluded_styles": {
+      "type": "array",
+      "items": { "type": "string", "minLength": 1 },
+      "default": []
+    },
+    "brand_cta_hex": {
+      "type": "string",
+      "pattern": "^$|^#[0-9A-Fa-f]{6}$",
+      "default": ""
+    },
+    "cta_palette": {
+      "type": "array",
+      "items": { "type": "string", "pattern": "^#[0-9A-Fa-f]{6}$" },
+      "default": []
+    },
+    "dual_world_mode": {
+      "type": "string",
+      "enum": ["unified", "high_contrast_screen_vs_ambient"],
+      "default": "unified"
+    },
+    "scenes": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": ["scene_id", "label"],
+        "additionalProperties": false,
+        "properties": {
+          "scene_id": { "type": "string", "minLength": 1 },
+          "label": { "type": "string", "minLength": 1 },
+          "prompt_hint": { "type": "string", "default": "" },
+          "lighting": { "type": "string", "default": "" }
+        }
+      },
+      "default": []
+    },
+    "gameplay_contract": {
+      "type": "object",
+      "additionalProperties": true,
+      "default": {}
+    },
+    "forbidden_terms": {
+      "type": "array",
+      "items": { "type": "string", "minLength": 1 },
+      "default": []
+    },
+    "value_pillars": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": ["pillar_id", "label", "summary"],
+        "additionalProperties": false,
+        "properties": {
+          "pillar_id": { "type": "string", "pattern": "^[a-z][a-z0-9_]{1,48}$" },
+          "label": { "type": "string", "minLength": 1 },
+          "summary": { "type": "string", "minLength": 1 },
+          "angles": {
+            "type": "array",
+            "items": { "type": "string" },
+            "default": []
+          }
+        }
+      },
+      "default": []
+    },
+    "default_cta_labels": {
+      "type": "object",
+      "additionalProperties": { "type": "string", "minLength": 1 },
+      "default": {}
+    },
+    "reference_keywords": {
+      "type": "array",
+      "items": { "type": "string" },
+      "default": []
+    },
+    "safety_notes": {
+      "type": "array",
+      "items": { "type": "string" },
+      "default": []
+    },
+    "cooldown_batches": {
+      "type": "integer",
+      "minimum": 0,
+      "maximum": 50,
+      "default": 3
+    },
+    "enabled": { "type": "boolean" }
+  }
+}

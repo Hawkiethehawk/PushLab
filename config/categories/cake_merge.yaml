@@ -1,0 +1,116 @@
+category_id: cake_merge
+display_name: 合成
+family: game
+description: 默认以蛋糕与甜点合并为核心的休闲合成游戏，突出焦糖琥珀烘焙质感与升级惊喜。
+monetization_mode: regular
+is_game: true
+allow_reward_copy: false
+allow_cash_emoji: false
+allowed_styles:
+- japanese_cel
+- korean_manhwa
+- american_pop
+- modern_flat
+- clay_paper
+- watercolor_storybook
+- miniature_3d
+- neon_arcade
+- retro_pixel
+default_styles:
+- miniature_3d
+- clay_paper
+- watercolor_storybook
+- japanese_cel
+excluded_styles:
+- natural_lifestyle_photo
+brand_cta_hex: '#B45309'
+cta_palette:
+- '#B45309'
+- '#9A3412'
+- '#BE185D'
+- '#78350F'
+- '#B91C1C'
+dual_world_mode: unified
+scenes:
+- scene_id: parisian_patisserie_counter
+  label: 法式甜品展示台
+  prompt_hint: warm marble patisserie counter glowing with merging cream puffs and caramel layer cakes
+  lighting: soft golden morning bakery light
+- scene_id: caramel_oven_board
+  label: 焦糖烘焙烤盘
+  prompt_hint: clean amber ceramic baking tray where glossy tarts merge into a crowned tiered cake
+  lighting: warm cozy golden rim light
+- scene_id: strawberry_tea_stand
+  label: 草莓下午茶架
+  prompt_hint: tiered porcelain dessert stand shimmering as twin berry cupcakes fuse into a frosted cake
+  lighting: airy bright sunlit afternoon
+- scene_id: clay_bakery_diorama
+  label: 黏土微缩蛋糕屋
+  prompt_hint: tactile handcrafted miniature bakery tabletop brimming with plump frosting cake tiles
+  lighting: cheerful diffused studio light
+- scene_id: honeycomb_dessert_tray
+  label: 蜂蜜釉面棋盘
+  prompt_hint: warm honey-glazed hexagonal board glowing with glossy mousse and choux merge sparkles
+  lighting: warm luminous golden light
+- scene_id: matcha_cafe_plate
+  label: 抹茶慕斯圆盘
+  prompt_hint: stylish ivory plate with delicate cream swirl merging glossy matcha and caramel cakes
+  lighting: soft calm diffused daylight
+- scene_id: festival_cake_showcase
+  label: 庆典糖霜舞台
+  prompt_hint: cheerful awning-lit cake showcase bursting with gold confetti around a towering tiered cake
+  lighting: bright joyful warm spotlights
+- scene_id: midnight_cocoa_bar
+  label: 可可暗金甜品吧
+  prompt_hint: rich matte espresso counter highlighting luminous amber caramel drizzle and glowing cake merge
+  lighting: warm moody gold accent light
+- scene_id: watercolor_bake_journal
+  label: 水彩甜点菜单盘
+  prompt_hint: whimsical hand-painted patisserie plate with radiant merged fruit tarts and icing sparkles
+  lighting: soft luminous daylight wash
+gameplay_contract:
+  core_action: slide and merge two matching glossy cake or pastry slices into a bigger decadent tiered dessert on a clean
+    bakery counter
+  forbidden_visuals:
+  - natural photo clutter
+  - cash payout claims
+  - savory fast food or unrelated items
+  ui_focus: default cake/dessert merge chain, caramel glaze shine, sparkling golden upgrade burst
+forbidden_terms:
+- win real money
+- cash out
+- diet cure
+value_pillars:
+- pillar_id: dessert_merge_joy
+  label: 两两合并升级大蛋糕
+  summary: 默认聚焦蛋糕甜点合成链，强化升级光效
+  angles:
+  - instant_thrill
+  - fresh_drop
+- pillar_id: warm_caramel_appeal
+  label: 焦糖琥珀治愈食欲
+  summary: 温润釉面与糖霜高光带来愉悦感
+  angles:
+  - calm_ritual
+  - curiosity
+- pillar_id: cozy_combo
+  label: 连锁合成越堆越大
+  summary: 轻量策略与满满成就感
+  angles:
+  - light_challenge
+default_cta_labels:
+  EN: Play Now
+  PT: Jogar Agora
+  JA: 今すぐ遊ぶ
+  KO: 지금 플레이
+  ES: Jugar Ahora
+  ID: Main Sekarang
+reference_keywords:
+- cake merge
+- dessert merge
+- pastry puzzle
+- slide and merge
+safety_notes:
+- '默认主题聚焦蛋糕/甜点合成（品牌色 #B45309 焦糖琥珀）；排除自然生活摄影'
+cooldown_batches: 3
+enabled: true

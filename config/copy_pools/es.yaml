@@ -1,0 +1,403 @@
+schema_version: 1
+language_code: ES
+locale: es-MX
+max_cta_chars: 18
+require_non_latin: false
+banned_english_leak_min_len: 3
+english_leak_allowlist:
+  - OK
+  - HD
+  - 4K
+  - 3D
+  - VIP
+  - PRO
+  - PDF
+  - AI
+  - TOP
+  - POP
+  - APP
+banned_mt_terms:
+  - bad: snag
+    replacement: conseguir
+    reason: English leak / awkward MT term
+  - bad: 消去キャッシュ
+    replacement: limpiar espacio
+    reason: Cross-language MT artifact leak
+  - bad: がるろーえ
+    replacement: probar ahora
+    reason: Corrupted MT artifact leak
+  - bad: haga clic aquí ahora mismo
+    replacement: entra ya
+    reason: Spammy phrasing
+  - bad: dinero garantizado
+    replacement: bonos especiales
+    reason: Avoid misleading guaranteed-earnings wording
+reward_only_terms:
+  - dinero real
+  - retiro
+  - monedas bono
+  - ruleta de la suerte
+  - cofre del tesoro
+  - raspadita
+  - alcancía dorada
+  - premio
+  - "💰"
+  - "💵"
+  - "🪙"
+invalid_symbols:
+  - "\ufffd"
+  - "□"
+  - "■"
+  - "◆"
+  - "◇"
+  - "▲"
+  - "▼"
+  - "►"
+  - "▸"
+  - "●"
+  - "○"
+  - "※"
+  - "√"
+  - "✗"
+copy_angles:
+  curiosity:
+    regular:
+      - headline: "Mira lo que llegó hoy ✨"
+        cta: "Ver Ahora"
+        push_901:
+          title: "Una novedad acaba de salir 👀"
+          body: "Abre {category_label} y descubre la sorpresa de hoy."
+        push_902:
+          title: "¿Curiosidad por verlo?"
+          body: "Un toque te lleva directo a lo mejor de {scene_hint}."
+        push_903:
+          title: "Vale un vistazo rápido"
+          body: "Pásate por {category_label} y revisa el destacado de hoy."
+      - headline: "Hay una sorpresa esperando"
+        cta: "Asomarse"
+        push_901:
+          title: "Un detalle nuevo en tu pantalla ✨"
+          body: "Tu próximo favorito en {category_label} ya está listo."
+        push_902:
+          title: "¿Ya viste el cambio?"
+          body: "Vuelve un segundo y descubre cómo luce hoy."
+        push_903:
+          title: "Diez segundos y lo ves"
+          body: "Entra a {category_label} y mira qué está sonando."
+    reward:
+      - headline: "Un bono sorpresa te espera 🎁"
+        cta: "Reclamar"
+        push_901:
+          title: "¡Bono de monedas disponible! 💰"
+          body: "Abre {category_label} y revisa las recompensas de hoy."
+        push_902:
+          title: "¿Abrimos la caja de hoy? 🪙"
+          body: "Una ronda ligera de {scene_hint} con monedas extra."
+        push_903:
+          title: "Vistazo rápido, buen extra 💵"
+          body: "Vuelve por un rato divertido y suma tu avance diario."
+      - headline: "Mira qué brilla en tu bóveda ✨"
+        cta: "Ver Bono"
+        push_901:
+          title: "Tu cofre está brillando 🎁"
+          body: "Toca para ver las monedas bono en {category_label}."
+        push_902:
+          title: "Llegó algo brillante hoy 💰"
+          body: "Revisa la ronda destacada del momento."
+        push_903:
+          title: "Un toque revela el detalle 🪙"
+          body: "Entra un momento y disfruta los extras de hoy."
+  instant_thrill:
+    regular:
+      - headline: "Listo en un solo toque ⚡"
+        cta: "Empezar"
+        push_901:
+          title: "¡Entra directo a la acción!"
+          body: "Sin esperar: abre {category_label} y toma el ritmo."
+        push_902:
+          title: "¿Dos minutos para despejarte? 🔥"
+          body: "Disfruta una vuelta ágil de {scene_hint} ahora mismo."
+        push_903:
+          title: "Rápido, suave y listo"
+          body: "Dale play y sigue tu buena racha."
+      - headline: "Un respiro lleno de energía"
+        cta: "Jugar Ya"
+        push_901:
+          title: "Ritmo listo para ti ⚡"
+          body: "Abre y disfruta lo más ágil de {category_label}."
+        push_902:
+          title: "Cabe justo en tu pausa"
+          body: "¿Poco tiempo? Una ronda corta te cambia el ánimo."
+        push_903:
+          title: "Todo cargado para ti"
+          body: "Solo toca y sigue al próximo paso."
+    reward:
+      - headline: "¡Gira rápido y suma monedas! 🪙"
+        cta: "Girar Ya"
+        push_901:
+          title: "¡Ronda ágil con energía extra! 💰"
+          body: "Entra a {category_label} y junta monedas jugando."
+        push_902:
+          title: "Impulso de bonos activo 💵"
+          body: "Partidas cortas te dan más oportunidades de sumar."
+        push_903:
+          title: "Mantén la racha encendida 🔥"
+          body: "Toca ahora y aprovecha el ritmo de monedas extra."
+      - headline: "Acción ligera con extras ✨"
+        cta: "Probar"
+        push_901:
+          title: "¡Arranca la ronda especial! 🎉"
+          body: "Juega un momento en {category_label} y avanza en premios."
+        push_902:
+          title: "Tu ritmo suma más hoy 🪙"
+          body: "Regresa mientras el impulso sigue encendido."
+        push_903:
+          title: "Un toque a la diversión 💰"
+          body: "Corto, alegre y lleno de buenas sorpresas."
+  fresh_drop:
+    regular:
+      - headline: "Ya llegó lo nuevo de hoy"
+        cta: "Ver Nuevo"
+        push_901:
+          title: "Selección recién salida ✨"
+          body: "Opciones frescas de {scene_hint} llegaron a {category_label}."
+        push_902:
+          title: "Estilo limpio y renovado"
+          body: "Explora los últimos destacados pensados para ti."
+        push_903:
+          title: "Actualizado al ritmo de hoy"
+          body: "Pásate a ver lo que acaba de estrenarse."
+      - headline: "Nueva colección lista ya"
+        cta: "Explorar"
+        push_901:
+          title: "Actualización lista hoy"
+          body: "Elige tu favorito antes que nadie."
+        push_902:
+          title: "Nuevos estilos disponibles"
+          body: "Entra a {category_label} y revisa lo de hoy."
+        push_903:
+          title: "Todo fresco para tu día"
+          body: "Pásate cuando quieras un cambio ligero."
+    reward:
+      - headline: "¡Nueva ronda de bonos hoy! 🎁"
+        cta: "Obtener"
+        push_901:
+          title: "Nuevos bonos disponibles 💰"
+          body: "Metas renovadas y monedas listas en {category_label}."
+        push_902:
+          title: "Extras frescos de hoy 🪙"
+          body: "Abre el nuevo reto de {scene_hint} y empieza a sumar."
+        push_903:
+          title: "No dejes pasar la ronda 💵"
+          body: "Revisa el evento actual antes de que rote."
+      - headline: "Nueva etapa bono abierta ✨"
+        cta: "Abrir"
+        push_901:
+          title: "¡Todo renovado hoy! 🎉"
+          body: "Cajas y retos nuevos llegaron a {category_label}."
+        push_902:
+          title: "Tesoros del día listos 💰"
+          body: "Echa un vistazo a la lista fresca de bonos."
+        push_903:
+          title: "Monedas nuevas para juntar 🪙"
+          body: "Entra ya y toma tu impulso inicial."
+  light_challenge:
+    regular:
+      - headline: "¿Puedes superar esta ronda?"
+        cta: "Intentar"
+        push_901:
+          title: "¿Te late un reto ligero?"
+          body: "Pon a prueba tu ritmo en {scene_hint} dentro de {category_label}."
+        push_902:
+          title: "Una buena jugada cambia todo"
+          body: "¿Podrás pasarla mejor que la última vez?"
+        push_903:
+          title: "Chispa rápida para tu mente"
+          body: "Entra a un reto divertido y sin estrés."
+      - headline: "¿Listo para mejorar tu marca?"
+        cta: "Aceptar"
+        push_901:
+          title: "Tu récord te está esperando"
+          body: "Entra a {category_label} y mide tu ritmo hoy."
+        push_902:
+          title: "¿Ves la jugada ganadora?"
+          body: "Un nivel ingenioso te espera ahora mismo."
+        push_903:
+          title: "Ronda corta, gran gusto"
+          body: "Inténtalo en tu siguiente pausa."
+    reward:
+      - headline: "Supera el nivel y suma monedas 🪙"
+        cta: "Superar"
+        push_901:
+          title: "¡Buen reto, lindo bono! 💰"
+          body: "Completa una ronda de {scene_hint} en {category_label} por monedas extra."
+        push_902:
+          title: "¿Listo para tu racha? 💵"
+          body: "Cada logro te acerca a la siguiente caja."
+        push_903:
+          title: "Pequeño logro, gran detalle ✨"
+          body: "Juega la etapa de hoy y mira crecer tu alcancía."
+      - headline: "Domina el paso por extras"
+        cta: "Ir Ahora"
+        push_901:
+          title: "La meta bono está cerca 🎯"
+          body: "Una partida en {category_label} hace avanzar tu barra."
+        push_902:
+          title: "Buen ritmo, más monedas 🪙"
+          body: "Entra mientras el multiplicador sigue activo."
+        push_903:
+          title: "¿Listo para subir hoy? 🎉"
+          body: "Disfruta el reto y suma cada avance."
+  calm_ritual:
+    regular:
+      - headline: "Hora de una pausa tranquila"
+        cta: "Relajarse"
+        push_901:
+          title: "Un momento ligero para ti"
+          body: "Entra a {category_label} y renueva tu rutina con calma."
+        push_902:
+          title: "Todo más claro y ligero"
+          body: "Un vistazo por {scene_hint} trae serenidad."
+        push_903:
+          title: "Ritmo suave, mente clara"
+          body: "Tómate un minuto con el destacado de hoy."
+      - headline: "Renueva tu día sin prisa ✨"
+        cta: "Entrar"
+        push_901:
+          title: "Un comienzo tranquilo hoy"
+          body: "Abre {category_label} cuando quieras despejarte."
+        push_902:
+          title: "Hábitos simples que gustan"
+          body: "Pasa un momento relajado con lo de hoy."
+        push_903:
+          title: "Respira y toca suave"
+          body: "Todo listo a tu propio ritmo."
+    reward:
+      - headline: "Relájate y junta monedas 🪙"
+        cta: "Recoger"
+        push_901:
+          title: "Bono diario tranquilo 💰"
+          body: "Disfruta un minuto en {category_label} y recoge tu check-in."
+        push_902:
+          title: "Pausa agradable con extra ☕"
+          body: "Una vuelta serena de {scene_hint} con bonos suaves."
+        push_903:
+          title: "Tu ritual diario de bonos ✨"
+          body: "Pasa un segundo y mantén tu avance activo."
+      - headline: "Descansa con un detalle extra 🎁"
+        cta: "Obtener"
+        push_901:
+          title: "Tu alcancía te espera 💵"
+          body: "Una visita calma a {category_label} suma monedas."
+        push_902:
+          title: "Sin prisa, solo alegría 🪙"
+          body: "Entra a tu ritmo y recoge el regalo de hoy."
+        push_903:
+          title: "Cuida tu racha ligera"
+          body: "Haz check-in antes de terminar el día."
+  reward_hook:
+    regular:
+      - headline: "Desbloquea lo mejor de hoy"
+        cta: "Activar"
+        push_901:
+          title: "Un destacado especial espera ✨"
+          body: "Revisa {category_label} y activa la experiencia de hoy."
+        push_902:
+          title: "No dejes tu pick esperando"
+          body: "Un toque trae lo mejor de {scene_hint} para ti."
+        push_903:
+          title: "Un toque, valor directo"
+          body: "Descubre por qué todos lo eligen hoy."
+      - headline: "Tu destacado diario llegó"
+        cta: "Abrir"
+        push_901:
+          title: "¿Listo para algo mejor?"
+          body: "Entra a {category_label} y aprovecha lo elegido hoy."
+        push_902:
+          title: "Un toque extra disponible"
+          body: "Regresa y descubre la novedad lista."
+        push_903:
+          title: "Un acierto fácil hoy"
+          body: "Toca una vez y disfruta todo listo."
+    reward:
+      - headline: "Monedas bono listas ahora 💰"
+        cta: "Reclamar"
+        push_901:
+          title: "¡Avance bono acelerado! 💵"
+          body: "Entra a {category_label} para juntar monedas y abrir cofres."
+        push_902:
+          title: "Recompensas brillantes hoy 🪙"
+          body: "Juega una ronda en {scene_hint} y recoge el extra."
+        push_903:
+          title: "Tu bono te está esperando 🎉"
+          body: "Abre ahora y sigue sumando mientras juegas."
+      - headline: "Recoge regalo y monedas 🎁"
+        cta: "Asegurar"
+        push_901:
+          title: "¡Monedas frescas para ti! 💰"
+          body: "Haz check-in en {category_label} y abre tu caja bono."
+        push_902:
+          title: "Ventaja extra encendida ✨"
+          body: "Aprovecha una ronda rápida mientras brilla."
+        push_903:
+          title: "Date un gusto ligero 💵"
+          body: "Diviértete y suma cada hito del día."
+reward_prop_hooks:
+  lucky_wheel:
+    label: "ruleta de la suerte"
+    headline: "Gira la ruleta de la suerte 🎡"
+    push_hint: "¡Dale un giro a la ruleta y suma monedas bono! 🪙"
+  reward_reels:
+    label: "rodillos de bono"
+    headline: "Combina y gira los rodillos 🎰"
+    push_hint: "¡Haz girar los rodillos para sorpresas brillantes! 💰"
+  treasure_chest:
+    label: "cofre del tesoro"
+    headline: "Abre el cofre del tesoro 🎁"
+    push_hint: "¡Un cofre brillante con monedas bono te espera! 🪙"
+  mystery_gifts:
+    label: "regalos sorpresa"
+    headline: "Abre los regalos de hoy 🎁"
+    push_hint: "¡Descubre qué caja guarda monedas extra hoy! ✨"
+  scratch_card:
+    label: "raspadita"
+    headline: "Raspa y descubre tu bono 💵"
+    push_hint: "¡Una raspadita nueva trae una sorpresa divertida! 💰"
+  golden_piggy:
+    label: "alcancía dorada"
+    headline: "Llena tu alcancía dorada 🪙"
+    push_hint: "¡Cada victoria llena aún más tu alcancía dorada! 💰"
+fallback_ctas:
+  regular:
+    - "Ver Ahora"
+    - "Abrir"
+    - "Explorar"
+    - "Empezar"
+    - "Intentar"
+    - "Relajarse"
+    - "Activar"
+    - "Entrar"
+  reward:
+    - "Reclamar"
+    - "Girar Ya"
+    - "Obtener"
+    - "Recoger"
+    - "Asegurar"
+    - "Ver Bono"
+    - "Abrir"
+    - "Probar"
+fallback_openers:
+  regular:
+    - "Hoy"
+    - "Mira"
+    - "Listo"
+    - "Hora"
+    - "Nuevo"
+    - "Todo"
+  reward:
+    - "Bono"
+    - "Cofre"
+    - "Ronda"
+    - "Extras"
+    - "Brillo"
+    - "Lindo"

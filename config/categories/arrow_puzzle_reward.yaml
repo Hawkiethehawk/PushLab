@@ -1,0 +1,122 @@
+category_id: arrow_puzzle_reward
+display_name: 箭头（网赚）
+family: finance_reward
+description: 点击疏通方向箭头的爽快解谜游戏，结合礼盒、转盘与任务金币激励。
+monetization_mode: reward
+is_game: true
+allow_reward_copy: true
+allow_cash_emoji: true
+allowed_styles:
+- japanese_cel
+- korean_manhwa
+- american_pop
+- modern_flat
+- clay_paper
+- watercolor_storybook
+- miniature_3d
+- neon_arcade
+- retro_pixel
+default_styles:
+- miniature_3d
+- american_pop
+- modern_flat
+- clay_paper
+excluded_styles:
+- natural_lifestyle_photo
+brand_cta_hex: '#1D4ED8'
+cta_palette:
+- '#1D4ED8'
+- '#B45309'
+- '#0F766E'
+- '#6D28D9'
+- '#BE123C'
+dual_world_mode: unified
+scenes:
+- scene_id: ivory_chest_escape
+  label: 象牙棋盘领宝箱
+  prompt_hint: clean ivory puzzle board launching a glowing teal arrow straight toward an open gold chest
+  lighting: bright crisp studio key light
+- scene_id: neon_wheel_trail
+  label: 霓虹矢道幸运轮
+  prompt_hint: sleek slate frame guiding radiant golden arrow arcs around a luminous bonus wheel
+  lighting: electric cyan and gold glow
+- scene_id: gift_exit_corridor
+  label: 礼盒通道清屏
+  prompt_hint: bright sculpted tray clearing bright coral arrows along crisp lanes into a sparkling gift box
+  lighting: cheerful even daylight
+- scene_id: piggy_slide_grid
+  label: 金猪滑道箭阵
+  prompt_hint: playful pastel clay board shooting rounded arrows outward beside a shiny golden piggy icon
+  lighting: soft joyful studio light
+- scene_id: cobalt_ticket_burst
+  label: 钴蓝金券矢局
+  prompt_hint: punchy solid cobalt platform shooting crisp speed streaks toward a gleaming golden ticket
+  lighting: high-energy crisp lighting
+- scene_id: wooden_prize_maze
+  label: 原木巧解礼盘
+  prompt_hint: warm birch tray lining smooth painted arrows toward a sparkling golden star ribbon
+  lighting: warm morning window light
+- scene_id: jade_courtyard_bonus
+  label: 翡翠石阵开礼
+  prompt_hint: clean cream stone matrix sliding glowing amber arrows free with subtle gold confetti
+  lighting: warm angled golden sun
+- scene_id: pop_arcade_reels
+  label: 波普转轴箭道
+  prompt_hint: bold geometric pop-art board linking escaping neon arrows to glowing golden bonus reels
+  lighting: vibrant crisp arcade light
+- scene_id: frosted_star_escape
+  label: 琉璃星辉破局
+  prompt_hint: translucent frosted grid releasing crisp jewel arrows with sparkling coin arc trails
+  lighting: cool luminous modern daylight
+gameplay_contract:
+  core_action: slide bold colorful directional arrows cleanly free along open paths to burst golden treasure chests or reward
+    reels
+  forbidden_visuals:
+  - guaranteed cash payout amounts
+  - fake bank screenshots
+  - natural photo clutter
+  ui_focus: bold interlocking directional arrows + radiant exit trail feeding golden reward prop
+forbidden_terms:
+- guaranteed payout
+- 100% cash out
+- get rich quick
+- instant bank deposit
+- fixed daily income
+- zero effort salary
+value_pillars:
+- pillar_id: unblock_and_claim
+  label: 清空箭阵解锁惊喜
+  summary: 疏通方向箭头直接联动礼盒转盘激励
+  angles:
+  - reward_hook
+  - instant_thrill
+- pillar_id: crisp_direction
+  label: 方向清晰一眼上手
+  summary: 鲜明彩箭与尾迹凸显爽快解谜
+  angles:
+  - curiosity
+  - fresh_drop
+- pillar_id: honest_incentive
+  label: 任务进度清晰呈现
+  summary: 允许合法金币/礼盒 Emoji，不虚构收益
+  angles:
+  - light_challenge
+  - calm_ritual
+default_cta_labels:
+  EN: Claim & Play
+  PT: Jogar e Ganhar
+  JA: 報酬と遊ぶ
+  KO: 보상 받기
+  ES: Jugar y Ganar
+  ID: Main & Klaim
+reference_keywords:
+- arrow puzzle rewards
+- tap away bonus
+- prize trail
+- direction clear
+safety_notes:
+- 奖励品类仅表达真实任务进度、抽奖转盘、礼盒或金币反馈，不承诺固定收益或保底提现金额
+- 不虚构具体到账数字、银行流水或瞬时暴富界面
+- 排除自然生活摄影，保持方向清晰与正向奖励反馈
+cooldown_batches: 3
+enabled: true

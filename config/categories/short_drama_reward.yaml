@@ -1,0 +1,121 @@
+category_id: short_drama_reward
+display_name: 短剧（网赚）
+family: content
+description: 竖屏高能短剧追更应用，结合观剧进度、礼盒与金币奖励任务反馈。
+monetization_mode: reward
+is_game: false
+allow_reward_copy: true
+allow_cash_emoji: true
+allowed_styles:
+- japanese_cel
+- korean_manhwa
+- american_pop
+- modern_flat
+- clay_paper
+- watercolor_storybook
+- natural_lifestyle_photo
+- miniature_3d
+default_styles:
+- korean_manhwa
+- japanese_cel
+- miniature_3d
+excluded_styles:
+- retro_pixel
+brand_cta_hex: '#BE123C'
+cta_palette:
+- '#BE123C'
+- '#B45309'
+- '#7E22CE'
+- '#9D174D'
+- '#C2410C'
+dual_world_mode: unified
+scenes:
+- scene_id: velvet_cinema_reel
+  label: 丝绒影院卷轴
+  prompt_hint: dramatic crimson curtain backdrop framing glowing vertical drama frame and golden gift box
+  lighting: rich theatrical spotlight rim light
+- scene_id: penthouse_twist_night
+  label: 夜景露台反转
+  prompt_hint: sleek twilight city-view lounge highlighting luminous episode card and sparkling reward coins
+  lighting: glamorous deep indigo and amber neon
+- scene_id: rooftop_rain_hook
+  label: 雨夜街头悬念
+  prompt_hint: stylish wet city crosswalk reflecting warm marquee lights beside glowing golden ticket stub
+  lighting: moody cinematic magenta-blue rain glow
+- scene_id: ballroom_reveal_stage
+  label: 华丽舞会揭晓
+  prompt_hint: grand chandelier bokeh backdrop with suspended gilded reel card and mystery prize ribbon
+  lighting: warm sparkling golden event lighting
+- scene_id: espresso_drama_break
+  label: 午休追剧桌面
+  prompt_hint: cozy stylish cafe table holding portrait drama card beside popping gold bonus chest
+  lighting: soft warm afternoon key light
+- scene_id: subway_cliffhanger
+  label: 通勤追剧时刻
+  prompt_hint: modern evening window reflection paired with bright glowing play button and coin burst
+  lighting: crisp twilight blue-gold contrast
+- scene_id: vintage_marquee_box
+  label: 复古灯箱剧场
+  prompt_hint: charming illuminated theater marquee frame wrapped around glowing drama preview card
+  lighting: warm incandescent golden marquee glow
+- scene_id: studio_clapper_reward
+  label: 片场打板礼盒
+  prompt_hint: sleek film clapperboard resting beside radiant episode preview card and gift ribbon
+  lighting: crisp studio three-point lighting
+- scene_id: starlight_gift_lounge
+  label: 星光礼遇客厅
+  prompt_hint: plush modern sofa corner illuminated by soft drama screen glow and floating golden sparkles
+  lighting: cozy warm dusk ambient glow
+gameplay_contract:
+  core_action: combine dramatic episodic cliffhanger reel cards with crisp reward chest, coin, or gift-box cues
+  forbidden_visuals:
+  - guaranteed cash amounts
+  - fake bank transfer screenshots
+  - explicit violent imagery
+  ui_focus: glowing vertical episode frames paired with golden reward emblem and clean progress ribbon
+forbidden_terms:
+- guaranteed payout
+- 100% cash out
+- get rich quick
+- instant bank deposit
+- fixed daily income
+- zero effort salary
+- binge to retire
+- instant paypal proof
+value_pillars:
+- pillar_id: cliffhanger_hook
+  label: 高能反转停不下来
+  summary: 用戏剧感分镜钩住下一集好奇心
+  angles:
+  - curiosity
+  - instant_thrill
+- pillar_id: watch_reward_loop
+  label: 追剧解锁任务礼盒
+  summary: 明确呈现金币、礼盒与任务进度反馈，不虚构收益
+  angles:
+  - reward_hook
+  - fresh_drop
+- pillar_id: bite_size_binge
+  label: 碎片时间随时看
+  summary: 突出一集两分钟的轻松节奏
+  angles:
+  - calm_ritual
+  - light_challenge
+default_cta_labels:
+  EN: Claim & Play
+  PT: Jogar e Ganhar
+  JA: 報酬と遊ぶ
+  KO: 보상 받기
+  ES: Jugar y Ganar
+  ID: Main & Klaim
+reference_keywords:
+- short drama
+- vertical reels
+- episode rewards
+- gift chest
+safety_notes:
+- 奖励品类仅表达真实任务进度、抽奖转盘、礼盒或金币反馈，不承诺固定收益或保底提现金额
+- 不虚构具体到账数字、银行流水或瞬时暴富界面
+- 短剧画面保持健康正向，避免低俗或暴力冲突
+cooldown_batches: 3
+enabled: true

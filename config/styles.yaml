@@ -1,0 +1,121 @@
+schema_version: 1
+styles:
+  - style_id: japanese_cel
+    display_name: 日系赛璐璐
+    media_prefix: "Japanese cel-shaded illustration, crisp clean ink outlines, two-tone shadow planes, luminous ambient rim light, polished modern animation aesthetic"
+    palette_hint: "fresh pastel highlights paired with vivid focal accents"
+    texture_hint: "smooth flat color fills with subtle airbrushed light gradients"
+    backdrop_stage_hint: "anime-inspired luminous sky-and-cloud horizon with drifting light motes, crisp stylized window framing, diagonal sunbeams, and layered cel-shaded bokeh"
+    lighting_signature: "golden-hour anime rim light with crisp cel highlights and cool azure ambient shadows"
+    wallpaper_contrast_strategy: "pair warm sunlit cel sky accents outside with crisp cool-toned screen artwork inside, separated by bright rim outline and layered atmospheric depth"
+    photorealistic: false
+    game_only: false
+    enabled: true
+
+  - style_id: korean_manhwa
+    display_name: 韩漫
+    media_prefix: "Modern Korean manhwa digital illustration, sleek refined line art, glossy directional lighting, clean sculpted shading, stylish contemporary polish"
+    palette_hint: "sophisticated cool-warm contrast with clean luminous whites"
+    texture_hint: "silky digital brushwork with crisp specular highlights"
+    backdrop_stage_hint: "sleek editorial city-dusk glass atrium backdrop with diagonal glossy light ribbons, crystalline bokeh orbs, and sweeping color gradients"
+    lighting_signature: "high-fashion directional key light with silky specular sheen and vivid magenta-cyan edge bounce"
+    wallpaper_contrast_strategy: "contrast sleek gradient light ribbons and shallow glass bokeh outside against razor-sharp screen art inside using crisp edge separation"
+    photorealistic: false
+    game_only: false
+    enabled: true
+
+  - style_id: american_pop
+    display_name: 美式波普
+    media_prefix: "Bold American pop-art vector illustration, confident geometric shapes, dynamic halftone shadow accents, snappy graphic silhouettes, high-energy commercial finish"
+    palette_hint: "punchy primary accents against clean solid backgrounds"
+    texture_hint: "subtle screen-print grain and crisp edge separation"
+    backdrop_stage_hint: "high-energy pop-art graphic stage with bold complementary color-blocked panels, radial halftone sunburst rays, angled Memphis geometric ribbons, and subtle screen-print texture"
+    lighting_signature: "crisp comic-poster spotlighting with punchy rim strokes, high-contrast color blocking, and snappy graphic drop shadows"
+    wallpaper_contrast_strategy: "separate the vibrant 4K display from the bold pop-art graphic stage via complementary color temperature, distinct geometric poster background, and bold crisp edge rim light—never drab gray desaturation"
+    photorealistic: false
+    game_only: false
+    enabled: true
+
+  - style_id: modern_flat
+    display_name: 现代扁平插画
+    media_prefix: "Contemporary editorial flat vector illustration, balanced geometric forms, soft layered gradients, generous negative space, crisp UI-friendly composition"
+    palette_hint: "harmonious brand-ready duotone and bright focal highlight"
+    texture_hint: "minimal matte grain overlay with razor-sharp vector edges"
+    backdrop_stage_hint: "layered editorial duotone stage featuring sweeping curved arches, floating frosted vector shapes, radiant mesh gradient sweep, and airy balanced composition"
+    lighting_signature: "clean radiant softbox gradient glow with crisp geometric shadow planes and luminous focal lift"
+    wallpaper_contrast_strategy: "use rich complementary duotone mesh gradients and sculptural vector arches behind the device so the screen artwork stays crisp and unmistakably focal"
+    photorealistic: false
+    game_only: false
+    enabled: true
+
+  - style_id: clay_paper
+    display_name: 黏土纸艺
+    media_prefix: "Tactile claymation and layered cut-paper diorama craft, softly rounded sculpted forms, delicate paper depth shadows, warm studio key light"
+    palette_hint: "cheerful matte craft pigments with gentle shadow warmth"
+    texture_hint: "subtle thumbprint clay sheen and crisp matte cardstock edges"
+    backdrop_stage_hint: "handcrafted layered cut-paper theater diorama with colorful curved cardstock waves, sculpted miniature pastel arches, and playful soft depth shadows"
+    lighting_signature: "warm tactile tabletop studio softbox lighting casting gentle layered paper shadows with cozy rim warmth"
+    wallpaper_contrast_strategy: "contrast rich handcrafted matte paper-cut hues around the phone against the glossy backlit 4K glass display inside"
+    photorealistic: false
+    game_only: false
+    enabled: true
+
+  - style_id: watercolor_storybook
+    display_name: 水彩绘本
+    media_prefix: "Whimsical watercolor storybook illustration, gentle hand-painted washes, delicate soft-edge ink accents, airy luminous paper highlights"
+    palette_hint: "transparent warm-cool botanical washes with bright focal pops"
+    texture_hint: "visible cold-press cotton paper grain and feathered pigment blooms"
+    backdrop_stage_hint: "expressive luminous watercolor wash stage with feathered teal-peach pigment blooms, delicate botanical silhouettes, golden splatter flecks, and cold-press paper texture"
+    lighting_signature: "airy translucent daylight glow with warm paper highlights and feathery pigment halo separation"
+    wallpaper_contrast_strategy: "frame the razor-sharp digital 4K screen inside soft painterly watercolor blooms in complementary tones so crisp glass contrasts with organic washes"
+    photorealistic: false
+    game_only: false
+    enabled: true
+
+  - style_id: natural_lifestyle_photo
+    display_name: 自然生活摄影
+    media_prefix: "Authentic natural-light lifestyle photography, shallow depth of field, candid editorial framing, soft window daylight, crisp realistic subject detail"
+    palette_hint: "true-to-life warm neutrals with one vivid real-world accent"
+    texture_hint: "organic camera lens sharpness and subtle natural film grain"
+    backdrop_stage_hint: "sun-drenched editorial lifestyle interior with golden window light shafts, colorful prismatic glass reflections, lush soft-focus foliage bokeh, and rich warm wood-and-stone styling"
+    lighting_signature: "natural golden-hour sunlight beams with creamy f/1.8 lens bokeh, crisp specular edges, and rich authentic color depth"
+    wallpaper_contrast_strategy: "separate the crisp backlit phone display from the richly lit lifestyle environment via shallow depth-of-field bokeh, complementary daylight warmth, and natural edge speculars"
+    photorealistic: true
+    game_only: false
+    enabled: true
+
+  - style_id: miniature_3d
+    display_name: 精致 3D 微缩景观
+    media_prefix: "Refined 3D miniature isometric render, smooth physically based materials, soft global illumination, cozy studio tilt-shift depth, crisp rounded bevels"
+    palette_hint: "balanced satin pastels with crisp high-contrast focal objects"
+    texture_hint: "silky matte plastic, warm frosted glass, and subtle brushed metal"
+    backdrop_stage_hint: "flagship 3D product-launch stage with sculptural frosted-glass arches, iridescent acrylic prisms casting colorful caustics, silky ribbon gradients, and elevated geometric plinth"
+    lighting_signature: "studio global illumination with colorful caustic light sweeps, satin Fresnel rim highlights, and velvety tilt-shift depth"
+    wallpaper_contrast_strategy: "use iridescent glass caustics and sculptural 3D color gradients in complementary hues behind the razor-sharp flagship display"
+    photorealistic: false
+    game_only: false
+    enabled: true
+
+  - style_id: neon_arcade
+    display_name: 霓虹街机
+    media_prefix: "Vibrant neon arcade game art, electric rim-lit silhouettes, glossy synthwave glow layers, dynamic kinetic energy streaks, crisp arcade cabinet polish"
+    palette_hint: "deep midnight navy base lit by cyan, magenta, and amber glows"
+    texture_hint: "luminous bloom halos with subtle crisp scanline shimmer"
+    backdrop_stage_hint: "electric synthwave arcade stage with glowing perspective grid floor, kinetic magenta-cyan laser streaks, volumetric haze, and crisp neon geometric halos"
+    lighting_signature: "high-contrast electric dual-tone neon rim lighting with glowing bloom halos and glossy floor reflections"
+    wallpaper_contrast_strategy: "counterbalance vibrant cyan-magenta neon horizon streaks with bold contrasting focal hues inside the screen and sharp bright bezel rim glow"
+    photorealistic: false
+    game_only: true
+    enabled: true
+
+  - style_id: retro_pixel
+    display_name: 复古像素
+    media_prefix: "Crisp modern retro 16-bit pixel art, handcrafted pixel clusters, expressive sprite silhouettes, clean palette dithering, nostalgic indie game charm"
+    palette_hint: "limited vibrant arcade palette with clear foreground-background separation"
+    texture_hint: "razor-sharp nearest-neighbor pixels without blurry smoothing"
+    backdrop_stage_hint: "vibrant 16-bit parallax arcade stage with dithered sunset clouds, floating pixel sparkles, retro tile platforms, and crisp color-ramp gradients"
+    lighting_signature: "crisp pixel-cluster rim highlights with lively arcade palette contrast and clean foreground-background separation"
+    wallpaper_contrast_strategy: "pair dithered retro arcade parallax hues outside with distinctly brighter focal artwork inside, crisp nearest-neighbor separation"
+    photorealistic: false
+    game_only: true
+    enabled: true

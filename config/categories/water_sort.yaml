@@ -1,0 +1,116 @@
+category_id: water_sort
+display_name: 水排序
+family: game
+description: 彩色液体试管倾倒归类益智游戏，强调通透玻璃质感与流畅倾倒弧线。
+monetization_mode: regular
+is_game: true
+allow_reward_copy: false
+allow_cash_emoji: false
+allowed_styles:
+- japanese_cel
+- korean_manhwa
+- american_pop
+- modern_flat
+- clay_paper
+- watercolor_storybook
+- miniature_3d
+- neon_arcade
+- retro_pixel
+default_styles:
+- miniature_3d
+- japanese_cel
+- watercolor_storybook
+- clay_paper
+excluded_styles:
+- natural_lifestyle_photo
+brand_cta_hex: '#0E7490'
+cta_palette:
+- '#0E7490'
+- '#6D28D9'
+- '#1D4ED8'
+- '#0F766E'
+- '#BE123C'
+dual_world_mode: unified
+scenes:
+- scene_id: alchemy_glass_rack
+  label: 奇幻玻璃试管架
+  prompt_hint: polished brass-trimmed rack holding glowing layered crystal tubes mid sleek pour
+  lighting: bright sunlit studio rim light
+- scene_id: pastel_lab_counter
+  label: 马卡龙试验台
+  prompt_hint: clean glossy pastel tabletop with crisp rounded tubes pouring vibrant cyan liquid
+  lighting: airy shadowless softbox lighting
+- scene_id: botanical_apothecary
+  label: 植物花露工坊
+  prompt_hint: bright stylized conservatory sill displaying vivid botanical colored elixir vials
+  lighting: warm golden sunlit leaf glow
+- scene_id: ice_crystal_bar
+  label: 冰晶虹彩水台
+  prompt_hint: frosted translucent glacier plinth framing radiant sapphire, coral, and lemon tubes
+  lighting: crisp cool crystalline backlight
+- scene_id: watercolor_studio_tray
+  label: 水彩颜料调液
+  prompt_hint: bright painted tabletop holding sleek clear vials pouring luminous jewel pigments
+  lighting: soft diffused daylight
+- scene_id: starlight_potion_ring
+  label: 星辉彩液圆台
+  prompt_hint: midnight indigo pedestal glowing softly under iridescent layered glass flasks
+  lighting: vivid cyan and gold magical rim light
+- scene_id: ceramic_tea_infusion
+  label: 琉璃茶汤分装
+  prompt_hint: clean sculpted ceramic tray with crisp glass tubes pouring glowing amber and jade layers
+  lighting: gentle calm morning sunbeams
+- scene_id: retro_arcade_tubes
+  label: 复古像素液管
+  prompt_hint: crisp playful pixel-art laboratory shelf bursting with sparkling matched color tubes
+  lighting: bright arcade accent lighting
+- scene_id: coastal_glass_stand
+  label: 海风玻璃陈列架
+  prompt_hint: clean white coastal plinth holding bright sea-glass colored tubes with sparkling droplets
+  lighting: fresh bright ocean daylight
+gameplay_contract:
+  core_action: pour a crisp ribbon of glowing colored liquid between clear rounded glass tubes until each tube holds one solid
+    color
+  forbidden_visuals:
+  - natural photo clutter
+  - cash payout claims in regular mode
+  - broken shattered glass
+  ui_focus: single tilted pouring tube, smooth laminar stream, vivid crisp color layers
+forbidden_terms:
+- win real money
+- cash out
+- instant withdrawal
+value_pillars:
+- pillar_id: smooth_pour
+  label: 丝滑倾倒极度治愈
+  summary: 突出彩液倾倒弧线与水面波纹
+  angles:
+  - calm_ritual
+  - instant_thrill
+- pillar_id: color_satisfaction
+  label: 同色归满瞬间解压
+  summary: 高对比分层液体一眼读懂规则
+  angles:
+  - fresh_drop
+  - curiosity
+- pillar_id: tidy_brain_teaser
+  label: 一步错步步想的巧思
+  summary: 激发轻松挑战与整理欲
+  angles:
+  - light_challenge
+default_cta_labels:
+  EN: Play Now
+  PT: Jogar Agora
+  JA: 今すぐ遊ぶ
+  KO: 지금 플레이
+  ES: Jugar Ahora
+  ID: Main Sekarang
+reference_keywords:
+- water sort
+- color tubes
+- liquid pour
+- sorting puzzle
+safety_notes:
+- 常规版本不出现现金或提现文案；排除自然生活摄影
+cooldown_batches: 3
+enabled: true

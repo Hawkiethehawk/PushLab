@@ -1,0 +1,116 @@
+category_id: solitaire
+display_name: 纸牌
+family: game
+description: 经典克朗代克纸牌接龙游戏，聚焦顺畅翻牌列叠与沉稳桌面质感。
+monetization_mode: regular
+is_game: true
+allow_reward_copy: false
+allow_cash_emoji: false
+allowed_styles:
+- japanese_cel
+- korean_manhwa
+- american_pop
+- modern_flat
+- clay_paper
+- watercolor_storybook
+- miniature_3d
+- neon_arcade
+- retro_pixel
+default_styles:
+- miniature_3d
+- modern_flat
+- watercolor_storybook
+- japanese_cel
+excluded_styles:
+- natural_lifestyle_photo
+brand_cta_hex: '#166534'
+cta_palette:
+- '#166534'
+- '#0F766E'
+- '#1E40AF'
+- '#991B1B'
+- '#7C2D12'
+dual_world_mode: unified
+scenes:
+- scene_id: emerald_felt_classic
+  label: 经典祖母绿绒面
+  prompt_hint: crisp emerald felt table framing neatly cascaded classic cards mid golden arc flip
+  lighting: balanced bright overhead table light
+- scene_id: coastal_breeze_table
+  label: 海风蓝绒接龙
+  prompt_hint: airy cerulean tabletop with clean ivory fanned card columns and gentle gull sky glow
+  lighting: fresh sunny coastal daylight
+- scene_id: autumn_oak_lounge
+  label: 橡木秋意牌局
+  prompt_hint: warm walnut card table inlaid with teal mat and crisp gilded deck flips
+  lighting: warm afternoon window glow
+- scene_id: botanical_conservatory_deck
+  label: 温室花影桌牌
+  prompt_hint: bright airy stylized garden desk framed by sunlit leaves around tidy card stacks
+  lighting: soft dappled morning sunlight
+- scene_id: midnight_velvet_ace
+  label: 午夜星绒叠牌
+  prompt_hint: deep navy velvet tabletop sparkling softly beneath soaring glowing suit cards
+  lighting: crisp warm-gold and cyan rim light
+- scene_id: paper_craft_columns
+  label: 纸艺层叠接龙
+  prompt_hint: tactile matte layered cardstock columns casting gentle crisp shadows on sage table
+  lighting: clean even studio key light
+- scene_id: cafe_brass_lamp
+  label: 咖啡馆铜灯纸牌
+  prompt_hint: cozy illustrated table glowing softly under vintage dome lamp with neat card spread
+  lighting: warm inviting evening glow
+- scene_id: festival_gold_cascade
+  label: 庆典金弧飞牌
+  prompt_hint: cheerful clean royal-blue felt lit by crisp celebratory trailing arc of flipped cards
+  lighting: luminous bright key lighting
+- scene_id: nordic_minimal_slate
+  label: 北欧极简灰蓝盘
+  prompt_hint: clean muted slate-teal surface showcasing extra-crisp large-index classic card suits
+  lighting: bright crisp diffused daylight
+gameplay_contract:
+  core_action: cascade crisp fanned playing cards along clean classic felt columns toward a neat glowing ace stack
+  forbidden_visuals:
+  - gambling chips in regular mode
+  - fake no-ads badges
+  - cashout banners
+  ui_focus: single clean felt tabletop, crisp corner suit glyphs, dynamic card flip arc
+forbidden_terms:
+- win real money
+- casino bet
+- cash out
+- guaranteed win
+value_pillars:
+- pillar_id: classic_cascade
+  label: 经典接龙丝滑翻牌
+  summary: 呈现干净牌列与顺畅飞牌弧线
+  angles:
+  - calm_ritual
+  - instant_thrill
+- pillar_id: clear_large_suits
+  label: 大花色清晰易读
+  summary: 高对比红黑花色减少视觉疲劳
+  angles:
+  - fresh_drop
+  - curiosity
+- pillar_id: daily_deal
+  label: 每日一局轻松动脑
+  summary: 温和吸引玩家开启挑战
+  angles:
+  - light_challenge
+default_cta_labels:
+  EN: Play Now
+  PT: Jogar Agora
+  JA: 今すぐ遊ぶ
+  KO: 지금 플레이
+  ES: Jugar Ahora
+  ID: Main Sekarang
+reference_keywords:
+- solitaire
+- klondike
+- card cascade
+- daily deal
+safety_notes:
+- 避免容量、无广告或必胜承诺；常规模式不含赌博/现金要素；排除自然生活摄影
+cooldown_batches: 3
+enabled: true

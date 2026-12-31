@@ -1,0 +1,72 @@
+schema_version: 1
+fallback_region: GLOBAL
+regions:
+  - region_code: US
+    language_code: EN
+    locale: en-US
+    display_name: United States (English)
+    cultural_tone: Direct, upbeat, action-oriented, clear value benefit
+    visual_notes: Clean modern layouts, diverse contemporary characters, crisp sans-serif typography
+    currency_symbol: "$"
+    is_fallback: false
+    enabled: true
+
+  - region_code: BR
+    language_code: PT
+    locale: pt-BR
+    display_name: Brazil (Portuguese)
+    cultural_tone: Warm, energetic, expressive, friendly community vibe
+    visual_notes: Bright sunlit tones, expressive faces, vibrant accent palettes
+    currency_symbol: "R$"
+    is_fallback: false
+    enabled: true
+
+  - region_code: JP
+    language_code: JA
+    locale: ja-JP
+    display_name: Japan (Japanese)
+    cultural_tone: Polite, refined, reassuring, neat visual hierarchy
+    visual_notes: Clean breathing room, soft harmonious accents, refined UI balance
+    currency_symbol: "¥"
+    is_fallback: false
+    enabled: true
+
+  - region_code: KR
+    language_code: KO
+    locale: ko-KR
+    display_name: South Korea (Korean)
+    cultural_tone: Crisp, stylish, concise, modern everyday rhythm
+    visual_notes: High-clarity contrast, sleek contemporary framing, crisp proportions
+    currency_symbol: "₩"
+    is_fallback: false
+    enabled: true
+
+  - region_code: MX
+    language_code: ES
+    locale: es-MX
+    display_name: Mexico (Spanish)
+    cultural_tone: Approachable, lively, clear everyday motivation
+    visual_notes: Rich warm highlights, clear focal subject, bold legible contrast
+    currency_symbol: "$"
+    is_fallback: false
+    enabled: true
+
+  - region_code: ID
+    language_code: ID
+    locale: id-ID
+    display_name: Indonesia (Indonesian)
+    cultural_tone: Friendly, encouraging, easy-to-scan short phrases
+    visual_notes: Cheerful bright lighting, approachable props, clean uncluttered framing
+    currency_symbol: "Rp"
+    is_fallback: false
+    enabled: true
+
+  - region_code: GLOBAL
+    language_code: EN
+    locale: en-US
+    display_name: Global Neutral Fallback
+    cultural_tone: Neutral, universally clear, culturally inclusive English
+    visual_notes: Universally recognizable everyday icons and balanced modern composition
+    currency_symbol: "$"
+    is_fallback: true
+    enabled: true

@@ -1,0 +1,103 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://pushlab2.local/schemas/cta_presets.schema.json",
+  "title": "PushLab v2 CTA Presets and Geometry Configuration",
+  "type": "object",
+  "required": [
+    "schema_version",
+    "min_white_text_contrast",
+    "shapes",
+    "materials",
+    "geometry_slots",
+    "prompt_budget"
+  ],
+  "additionalProperties": false,
+  "properties": {
+    "schema_version": { "type": "integer", "const": 1 },
+    "min_white_text_contrast": { "type": "number", "minimum": 1.0, "maximum": 21.0 },
+    "shapes": {
+      "type": "array",
+      "minItems": 1,
+      "items": {
+        "type": "object",
+        "required": ["shape_id", "display_name", "prompt_descriptor"],
+        "additionalProperties": false,
+        "properties": {
+          "shape_id": { "type": "string", "pattern": "^[a-z][a-z0-9_]{1,48}$" },
+          "display_name": { "type": "string", "minLength": 1 },
+          "prompt_descriptor": { "type": "string", "minLength": 5 }
+        }
+      }
+    },
+    "materials": {
+      "type": "array",
+      "minItems": 1,
+      "items": {
+        "type": "object",
+        "required": ["material_id", "display_name", "prompt_descriptor"],
+        "additionalProperties": false,
+        "properties": {
+          "material_id": { "type": "string", "pattern": "^[a-z][a-z0-9_]{1,48}$" },
+          "display_name": { "type": "string", "minLength": 1 },
+          "prompt_descriptor": { "type": "string", "minLength": 5 }
+        }
+      }
+    },
+    "geometry_slots": {
+      "type": "object",
+      "required": ["exact_625", "exact_500", "exact_265", "exact_160"],
+      "additionalProperties": false,
+      "patternProperties": {
+        "^exact_(625|500|265|160)$": {
+          "type": "object",
+          "required": ["target_size", "role"],
+          "additionalProperties": false,
+          "properties": {
+            "target_size": {
+              "type": "array",
+              "prefixItems": [
+                { "type": "integer", "minimum": 64 },
+                { "type": "integer", "minimum": 64 }
+              ],
+              "minItems": 2,
+              "maxItems": 2
+            },
+            "role": { "type": "string", "enum": ["master", "derived_wide", "derived_narrow"] },
+            "width_pct_range": {
+              "type": "array",
+              "prefixItems": [{ "type": "number" }, { "type": "number" }],
+              "minItems": 2,
+              "maxItems": 2
+            },
+            "height_pct_range": {
+              "type": "array",
+              "prefixItems": [{ "type": "number" }, { "type": "number" }],
+              "minItems": 2,
+              "maxItems": 2
+            },
+            "right_inset_pct": { "type": "number", "minimum": 0, "maximum": 30 },
+            "safe_margin_top_bottom_pct": { "type": "number", "minimum": 0, "maximum": 30 },
+            "overlay_style": { "type": "string" },
+            "prompt_descriptor": { "type": "string" }
+          }
+        }
+      }
+    },
+    "prompt_budget": {
+      "type": "object",
+      "required": [
+        "recommended_max_chars",
+        "hard_max_chars",
+        "narrow_min_chars",
+        "wide_min_chars"
+      ],
+      "additionalProperties": false,
+      "properties": {
+        "recommended_max_chars": { "type": "integer", "minimum": 200 },
+        "hard_max_chars": { "type": "integer", "minimum": 300 },
+        "narrow_min_chars": { "type": "integer", "minimum": 50 },
+        "wide_min_chars": { "type": "integer", "minimum": 50 }
+      }
+    }
+  }
+}

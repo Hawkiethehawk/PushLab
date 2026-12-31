@@ -1,0 +1,114 @@
+category_id: bible
+display_name: 圣经
+family: content
+description: 每日经文卡片、安静阅读计划与离线章节浏览应用。
+monetization_mode: regular
+is_game: false
+allow_reward_copy: false
+allow_cash_emoji: false
+allowed_styles:
+- japanese_cel
+- korean_manhwa
+- american_pop
+- modern_flat
+- clay_paper
+- watercolor_storybook
+- natural_lifestyle_photo
+- miniature_3d
+default_styles:
+- watercolor_storybook
+- natural_lifestyle_photo
+- clay_paper
+excluded_styles:
+- neon_arcade
+- retro_pixel
+- american_pop
+brand_cta_hex: '#7C2D12'
+cta_palette:
+- '#7C2D12'
+- '#92400E'
+- '#1E3A5F'
+- '#3F6212'
+- '#6B21A8'
+dual_world_mode: unified
+scenes:
+- scene_id: morning_sun_table
+  label: 晨光木桌阅读
+  prompt_hint: open linen-bound book beside ceramic tea cup and olive branch on sunlit oak table
+  lighting: warm golden sunrise window light
+- scene_id: stained_glass_window
+  label: 彩窗柔光长凳
+  prompt_hint: quiet arched stone sill illuminated by gentle colorful stained-glass sunlight beams
+  lighting: serene diffused morning cathedral glow
+- scene_id: botanical_garden_bench
+  label: 静谧花园长椅
+  prompt_hint: weathered cedar garden bench holding ribbon-marked daily verse card beneath leaves
+  lighting: soft dappled afternoon sun
+- scene_id: evening_candle_desk
+  label: 暮色书灯桌角
+  prompt_hint: peaceful study corner with warm linen lampshade, open cream page, and brass bookmark
+  lighting: gentle cozy amber evening light
+- scene_id: coastal_dawn_ledge
+  label: 海岸黎明石台
+  prompt_hint: calm limestone overlook with open journal and morning verse card facing misty sea
+  lighting: soft pastel dawn horizon light
+- scene_id: library_window_nook
+  label: 木质书房窗台
+  prompt_hint: cozy arched reading nook cushion with neatly folded blanket and crisp cream pages
+  lighting: bright gentle overcast daylight
+- scene_id: meadow_picnic_cloth
+  label: 草地亚麻晨读
+  prompt_hint: simple folded woven linen cloth holding slim pocket book and wildflowers
+  lighting: airy fresh morning sunlight
+- scene_id: courtyard_fountain_edge
+  label: 庭院水池边
+  prompt_hint: quiet Mediterranean stone courtyard edge with terracotta planter and open cream page
+  lighting: warm tranquil late-afternoon light
+- scene_id: minimal_flatlay_verse
+  label: 素雅经文俯拍
+  prompt_hint: overhead flatlay of handmade cotton paper card, pressed dried leaf, and gold clip
+  lighting: soft calm diffused studio light
+gameplay_contract:
+  core_action: present serene open-book reading pages, warm verse card, and silk ribbon bookmark
+  forbidden_visuals:
+  - active audio player promises
+  - denominational conflict imagery
+  - cluttered neon badges
+  ui_focus: ivory reading card, botanical olive sprig, gentle warm light beam
+forbidden_terms:
+- guaranteed miracle
+- audio bible live now
+- prosperity cash
+value_pillars:
+- pillar_id: daily_verse
+  label: 每日一句安静陪伴
+  summary: 以柔和纸感经文卡营造晨间仪式
+  angles:
+  - calm_ritual
+  - fresh_drop
+- pillar_id: clear_reading
+  label: 护眼浅色离线阅读
+  summary: 突出简洁舒适的排版与丝带书签
+  angles:
+  - curiosity
+- pillar_id: steady_plan
+  label: 按日打卡温习计划
+  summary: 温和鼓励每天片刻宁静阅读
+  angles:
+  - light_challenge
+default_cta_labels:
+  EN: Open Now
+  PT: Abrir Agora
+  JA: 今すぐ開く
+  KO: 지금 열기
+  ES: Abrir Ahora
+  ID: Buka Sekarang
+reference_keywords:
+- daily verse
+- holy bible
+- reading plan
+- quiet devotion
+safety_notes:
+- 听经等功能若未上线不作为当前卖点展示，视觉保持克制宁静
+cooldown_batches: 3
+enabled: true

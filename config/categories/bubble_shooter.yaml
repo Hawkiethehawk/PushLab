@@ -1,0 +1,115 @@
+category_id: bubble_shooter
+display_name: 泡泡龙
+family: game
+description: 弹射瞄准与连环爆泡休闲益智游戏，突出通透玻璃泡泡光泽与反弹路径。
+monetization_mode: regular
+is_game: true
+allow_reward_copy: false
+allow_cash_emoji: false
+allowed_styles:
+- japanese_cel
+- korean_manhwa
+- american_pop
+- modern_flat
+- clay_paper
+- watercolor_storybook
+- miniature_3d
+- neon_arcade
+- retro_pixel
+default_styles:
+- miniature_3d
+- japanese_cel
+- american_pop
+- clay_paper
+excluded_styles:
+- natural_lifestyle_photo
+brand_cta_hex: '#0E7490'
+cta_palette:
+- '#0E7490'
+- '#BE123C'
+- '#1D4ED8'
+- '#6D28D9'
+- '#0F766E'
+dual_world_mode: unified
+scenes:
+- scene_id: sunny_lagoon_pop
+  label: 阳光泻湖泡阵
+  prompt_hint: bright stylized turquoise bay framed by glowing iridescent bubble clusters above a wooden cannon
+  lighting: sparkling sunlit ocean caustics
+- scene_id: sky_clouds_arc
+  label: 云端彩虹泡链
+  prompt_hint: fluffy sunlit cloud arena with crisp rainbow-tinted glass bubbles bursting into star mist
+  lighting: bright airy azure sky daylight
+- scene_id: botanical_glasshouse
+  label: 玻璃花房泡景
+  prompt_hint: clean sunlit conservatory vault filled with suspended dewy jewel bubbles and curved aim dots
+  lighting: soft luminous greenhouse daylight
+- scene_id: starlight_carousel
+  label: 星光旋转舞台
+  prompt_hint: playful carnival awning glowing with pastel spotlights illuminating glossy clustered bubbles
+  lighting: warm sparkling twilight glow
+- scene_id: bamboo_waterfall
+  label: 翠竹瀑布泡池
+  prompt_hint: serene stylized bamboo alcove framing floating clear jade and coral bubbles
+  lighting: fresh misty morning sunbeams
+- scene_id: candy_arcade_ring
+  label: 甜趣弹射台
+  prompt_hint: clean glossy pop-art lane featuring bouncing candy-colored spheres and snappy shockwave rings
+  lighting: punchy bright studio key light
+- scene_id: twilight_pier_glow
+  label: 暮色码头泡灯
+  prompt_hint: stylized painted wooden pier overlooking shimmering pastel bubbles lit from within
+  lighting: golden dusk rim glow
+- scene_id: crystal_dome_pop
+  label: 水晶穹顶连爆
+  prompt_hint: clean faceted ice dome reflecting rainbow arcs of popping cyan and violet spheres
+  lighting: crisp crystalline rim lighting
+- scene_id: orchard_canopy_pop
+  label: 果园树冠彩泡
+  prompt_hint: cheerful sunlit orchard clearing with berry-bright glossy bubbles sparkling mid-air
+  lighting: warm afternoon golden light
+gameplay_contract:
+  core_action: launch a glossy colored bubble along a dotted aim arc into a clustered honeycomb of shining bubbles
+  forbidden_visuals:
+  - realistic photography background
+  - cash payout claims
+  - crowded messy split panels
+  ui_focus: clean launcher, glowing dotted aim line, radiant popping bubble cluster
+forbidden_terms:
+- win real money
+- cash out
+- guaranteed prize
+value_pillars:
+- pillar_id: aim_and_pop
+  label: 瞄准反弹连环爆
+  summary: 突出虚线瞄准与清脆爆裂快感
+  angles:
+  - instant_thrill
+  - light_challenge
+- pillar_id: glossy_clarity
+  label: 晶莹通透视觉爽感
+  summary: 彩虹高光泡泡带来极强视觉吸引
+  angles:
+  - fresh_drop
+  - curiosity
+- pillar_id: relaxing_rhythm
+  label: 零压力解压节奏
+  summary: 轻松清屏的舒缓成就感
+  angles:
+  - calm_ritual
+default_cta_labels:
+  EN: Play Now
+  PT: Jogar Agora
+  JA: 今すぐ遊ぶ
+  KO: 지금 플레이
+  ES: Jugar Ahora
+  ID: Main Sekarang
+reference_keywords:
+- bubble shooter
+- aim arc
+- color pop
+- bubble cluster
+safety_notes:
+- 排除自然生活摄影，保持游戏化晶莹质感与单连续场景
+cooldown_batches: 3
+enabled: true

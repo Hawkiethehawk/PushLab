@@ -1,0 +1,115 @@
+category_id: coloring
+display_name: 填色
+family: game
+description: 治愈系数字与自由填色解压游戏，轻点铺色焕亮线稿艺术。
+monetization_mode: regular
+is_game: true
+allow_reward_copy: false
+allow_cash_emoji: false
+allowed_styles:
+- japanese_cel
+- korean_manhwa
+- american_pop
+- modern_flat
+- clay_paper
+- watercolor_storybook
+- miniature_3d
+- neon_arcade
+- retro_pixel
+default_styles:
+- watercolor_storybook
+- japanese_cel
+- clay_paper
+- modern_flat
+excluded_styles:
+- natural_lifestyle_photo
+brand_cta_hex: '#BE185D'
+cta_palette:
+- '#BE185D'
+- '#0F766E'
+- '#6D28D9'
+- '#B45309'
+- '#1D4ED8'
+dual_world_mode: unified
+scenes:
+- scene_id: botanical_bloom_page
+  label: 花朵线稿绽放
+  prompt_hint: crisp white line-art peony blooming halfway into radiant coral and teal watercolor washes
+  lighting: bright airy daylight
+- scene_id: sunlit_studio_easel
+  label: 阳光画室桌面
+  prompt_hint: clean wooden desk holding half-colored storybook cottage beside jewel paint pans
+  lighting: soft warm morning window light
+- scene_id: stained_glass_mandala
+  label: 彩窗曼陀罗填充
+  prompt_hint: symmetrical crisp mandala segments lighting up smoothly in sapphire, amber, and jade
+  lighting: luminous radiant backlight
+- scene_id: cozy_cat_sketchbook
+  label: 萌宠线稿上色
+  prompt_hint: charming rounded cat line drawing glowing cleanly as pastel peach and mint paint fills in
+  lighting: cheerful softbox studio light
+- scene_id: butterfly_garden_wash
+  label: 蝶舞花园渐染
+  prompt_hint: airy botanical meadow line-art shifting smoothly from crisp ink to glowing rainbow hues
+  lighting: warm sparkling spring sun
+- scene_id: ceramic_tile_mosaic
+  label: 釉彩瓷砖涂绘
+  prompt_hint: clean geometric Mediterranean tile pattern filling softly with cobalt, saffron, and turquoise
+  lighting: bright crisp afternoon light
+- scene_id: paper_cut_forest
+  label: 纸艺森林上色
+  prompt_hint: layered crisp white paper trees transforming smoothly into vibrant emerald and gold tones
+  lighting: gentle diffused daylight
+- scene_id: seaside_lighthouse_ink
+  label: 灯塔明信片渐彩
+  prompt_hint: crisp inked coastal lighthouse bursting gently with azure sky and coral sunset washes
+  lighting: fresh sunlit coastal glow
+- scene_id: starry_owl_storybook
+  label: 星空猫头鹰绘本
+  prompt_hint: whimsical midnight owl line-art softly filling with luminous indigo, gold, and lilac hues
+  lighting: calm glowing dusk light
+gameplay_contract:
+  core_action: bloom vibrant watercolor or solid pigment cleanly inside crisp botanical or whimsical line-art regions
+  forbidden_visuals:
+  - natural photo clutter
+  - messy scribbled chaos
+  - cash payout banners
+  ui_focus: half-inked half-blooming illustration, clean color swatch dots, delicate brush nib
+forbidden_terms:
+- win real money
+- cash out
+- daily payout
+value_pillars:
+- pillar_id: tap_to_bloom
+  label: 一点晕开治愈彩画
+  summary: 线稿半成品到绚丽满彩的反差极吸睛
+  angles:
+  - calm_ritual
+  - instant_thrill
+- pillar_id: fresh_art_daily
+  label: 每日上新精致图稿
+  summary: 花卉、萌宠、几何多样主题常看常新
+  angles:
+  - fresh_drop
+  - curiosity
+- pillar_id: mindful_focus
+  label: 沉浸涂色放空大脑
+  summary: 轻松无压力的慢节奏体验
+  angles:
+  - light_challenge
+default_cta_labels:
+  EN: Play Now
+  PT: Jogar Agora
+  JA: 今すぐ遊ぶ
+  KO: 지금 플레이
+  ES: Jugar Ahora
+  ID: Main Sekarang
+reference_keywords:
+- color by number
+- coloring book
+- relaxing art
+- paint bloom
+safety_notes:
+- 排除自然生活摄影；保持清爽精致线稿到彩绘的渐变视觉
+cooldown_batches: 3
+enabled: true

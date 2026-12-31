@@ -1,0 +1,122 @@
+category_id: solitaire_reward
+display_name: 纸牌（网赚）
+family: finance_reward
+description: 经典克朗代克接龙游戏，叠加礼盒、转盘与任务金币激励回馈。
+monetization_mode: reward
+is_game: true
+allow_reward_copy: true
+allow_cash_emoji: true
+allowed_styles:
+- japanese_cel
+- korean_manhwa
+- american_pop
+- modern_flat
+- clay_paper
+- watercolor_storybook
+- miniature_3d
+- neon_arcade
+- retro_pixel
+default_styles:
+- miniature_3d
+- modern_flat
+- japanese_cel
+- american_pop
+excluded_styles:
+- natural_lifestyle_photo
+brand_cta_hex: '#166534'
+cta_palette:
+- '#166534'
+- '#B45309'
+- '#1E40AF'
+- '#991B1B'
+- '#0F766E'
+dual_world_mode: unified
+scenes:
+- scene_id: emerald_chest_deal
+  label: 祖母绿开箱接龙
+  prompt_hint: crisp emerald felt table launching a golden flipped card arc toward an open treasure chest
+  lighting: bright balanced table lighting
+- scene_id: lucky_wheel_felt
+  label: 幸运转盘牌桌
+  prompt_hint: royal-teal felt card mat framed by crisp fanned suit stacks and a glossy reward wheel
+  lighting: warm joyful spotlight
+- scene_id: gift_cascade_victory
+  label: 飞牌礼盒狂欢
+  prompt_hint: clean cobalt table bursting trailing ivory cards into golden ribbons and wrapped gift box
+  lighting: luminous bright key light
+- scene_id: piggy_classic_oak
+  label: 橡木金猪局
+  prompt_hint: warm walnut card rim framing tidy classic columns beside a shiny golden piggy reward icon
+  lighting: soft warm afternoon sun
+- scene_id: scratch_card_lounge
+  label: 刮卡惊喜牌列
+  prompt_hint: stylish navy felt showcasing large crisp suit glyphs next to a sparkling golden prize card
+  lighting: crisp gold-cyan rim light
+- scene_id: sunset_harbor_deck
+  label: 落日海湾接龙
+  prompt_hint: warm stylized sunlit terrace felt displaying gliding aces and gentle sparkling gold dust
+  lighting: golden dusk window glow
+- scene_id: pop_red_felt_bonus
+  label: 波普红金飞牌
+  prompt_hint: bold clean burgundy mat contrasting razor-sharp white cards and shining golden bonus coins
+  lighting: punchy vibrant studio light
+- scene_id: paper_craft_reward
+  label: 纸艺层次礼盘
+  prompt_hint: layered sage cardstock columns casting crisp shadows beside a bright golden ticket seal
+  lighting: clean diffused studio light
+- scene_id: minimal_ace_glory
+  label: 极简大字奖励局
+  prompt_hint: calm slate-green felt focusing on clean rising ace stack and gleaming ribbon star burst
+  lighting: airy even daylight
+gameplay_contract:
+  core_action: cascade crisp classic playing cards cleanly onto ace stacks to pop open golden reward chests or bonus wheels
+  forbidden_visuals:
+  - guaranteed cash payout amounts
+  - fake bank screenshots
+  - natural photo clutter
+  ui_focus: crisp fanned playing cards, dynamic golden flip arc, clear reward prop
+forbidden_terms:
+- guaranteed payout
+- 100% cash out
+- get rich quick
+- instant bank deposit
+- fixed daily income
+- zero effort salary
+- guaranteed win payout
+value_pillars:
+- pillar_id: deal_and_reward
+  label: 接龙收牌解锁礼盒
+  summary: 经典飞牌快感衔接金币与转盘激励
+  angles:
+  - reward_hook
+  - instant_thrill
+- pillar_id: crisp_classic_feel
+  label: 大花色清晰顺手
+  summary: 干净绒面桌面一眼识别规则
+  angles:
+  - calm_ritual
+  - fresh_drop
+- pillar_id: honest_task_loop
+  label: 任务进度透明激励
+  summary: 不虚构提现到账金额
+  angles:
+  - curiosity
+  - light_challenge
+default_cta_labels:
+  EN: Claim & Play
+  PT: Jogar e Ganhar
+  JA: 報酬と遊ぶ
+  KO: 보상 받기
+  ES: Jugar y Ganar
+  ID: Main & Klaim
+reference_keywords:
+- solitaire rewards
+- klondike bonus
+- prize wheel
+- card cascade
+safety_notes:
+- 奖励品类仅表达真实任务进度、抽奖转盘、礼盒或金币反馈，不承诺固定收益或保底提现金额
+- 不虚构具体到账数字、银行流水或瞬时暴富界面
+- 排除自然生活摄影，严守单桌清晰构图与真实激励边界
+cooldown_batches: 3
+enabled: true

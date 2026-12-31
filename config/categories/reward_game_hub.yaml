@@ -1,0 +1,122 @@
+category_id: reward_game_hub
+display_name: 网赚游戏
+family: finance_reward
+description: 多玩法休闲任务奖励合集，聚合抽奖转盘、神秘礼盒与小游戏闯关激励反馈。
+monetization_mode: reward
+is_game: true
+allow_reward_copy: true
+allow_cash_emoji: true
+allowed_styles:
+- japanese_cel
+- korean_manhwa
+- american_pop
+- modern_flat
+- clay_paper
+- watercolor_storybook
+- miniature_3d
+- neon_arcade
+- retro_pixel
+default_styles:
+- miniature_3d
+- american_pop
+- clay_paper
+- neon_arcade
+excluded_styles:
+- natural_lifestyle_photo
+brand_cta_hex: '#B45309'
+cta_palette:
+- '#B45309'
+- '#BE123C'
+- '#6D28D9'
+- '#0F766E'
+- '#1D4ED8'
+dual_world_mode: unified
+scenes:
+- scene_id: lucky_wheel_stage
+  label: 幸运转盘主舞台
+  prompt_hint: gleaming emerald and gold prize wheel centered on a crisp festive pedestal with confetti
+  lighting: bright warm celebratory spotlight
+- scene_id: mystery_chest_plaza
+  label: 神秘宝箱广场
+  prompt_hint: bright isometric mini-game plaza spotlighting three glowing ribboned chests bursting stars
+  lighting: cheerful sunlit daylight
+- scene_id: golden_reels_arcade
+  label: 黄金转轴街机
+  prompt_hint: sleek vivid reward reel cabinet pulsing crisp luminous amber and cyan icon lights
+  lighting: electric arcade rim glow
+- scene_id: piggy_milestone_track
+  label: 金猪里程碑赛道
+  prompt_hint: playful curved pastel task trail winding toward a shiny glossy golden piggy milestone
+  lighting: airy joyful softbox light
+- scene_id: scratch_ticket_booth
+  label: 刮卡惊喜亭
+  prompt_hint: clean stylized carnival booth showcasing glossy golden scratch-card props and star sparkles
+  lighting: warm bright festival lighting
+- scene_id: gift_box_cascade
+  label: 礼盒瀑布派对
+  prompt_hint: vibrant cobalt showcase bursting floating wrapped gift boxes and gleaming gold coins
+  lighting: punchy vibrant commercial light
+- scene_id: dice_adventure_board
+  label: 幸运骰子冒险盘
+  prompt_hint: tactile miniature island game board with oversized glossy dice landing on golden reward star
+  lighting: bright sunny sky daylight
+- scene_id: star_jar_collection
+  label: 星光许愿瓶台
+  prompt_hint: sleek studio pedestal featuring a crystal jar filling brightly with luminous golden stars
+  lighting: warm glowing ambient light
+- scene_id: trophy_ribbon_podium
+  label: 奖杯任务领奖台
+  prompt_hint: clean rounded clay podium spotlighting a cheerful glossy trophy and crisp task badge ribbon
+  lighting: balanced crisp studio light
+gameplay_contract:
+  core_action: present an exciting stylized mini-game reward hub featuring a lucky wheel, mystery gift boxes, and glowing
+    task progression tokens
+  forbidden_visuals:
+  - guaranteed cash payout amounts
+  - fake bank app screenshots
+  - natural photo clutter
+  ui_focus: crisp central reward prop (wheel, chest, reels, piggy) framed cleanly with game icons
+forbidden_terms:
+- guaranteed payout
+- 100% cash out
+- get rich quick
+- instant bank deposit
+- fixed daily income
+- zero effort salary
+value_pillars:
+- pillar_id: daily_reward_props
+  label: 转盘礼盒天天有惊喜
+  summary: 聚焦真实奖励道具视觉钩子
+  angles:
+  - reward_hook
+  - fresh_drop
+- pillar_id: play_variety
+  label: 多种轻玩法随心挑
+  summary: 呈现轻松有趣的碎片娱乐氛围
+  angles:
+  - instant_thrill
+  - curiosity
+- pillar_id: safe_transparent
+  label: 激励真实不夸大
+  summary: 严禁承诺保底金额或虚构到账截图
+  angles:
+  - light_challenge
+  - calm_ritual
+default_cta_labels:
+  EN: Claim & Play
+  PT: Jogar e Ganhar
+  JA: 報酬と遊ぶ
+  KO: 보상 받기
+  ES: Jugar y Ganar
+  ID: Main & Klaim
+reference_keywords:
+- reward games
+- lucky wheel
+- mystery gifts
+- daily bonus
+safety_notes:
+- 奖励品类仅表达真实任务进度、抽奖转盘、礼盒或金币反馈，不承诺固定收益或保底提现金额
+- 不虚构具体到账数字、银行流水或瞬时暴富界面
+- 排除自然生活摄影，仅使用合法奖励道具视觉反馈
+cooldown_batches: 3
+enabled: true

@@ -1,0 +1,115 @@
+category_id: bus_queue
+display_name: 巴士排队
+family: game
+description: 彩色巴士疏导停车与同色乘客有序上车排队益智游戏。
+monetization_mode: regular
+is_game: true
+allow_reward_copy: false
+allow_cash_emoji: false
+allowed_styles:
+- japanese_cel
+- korean_manhwa
+- american_pop
+- modern_flat
+- clay_paper
+- watercolor_storybook
+- miniature_3d
+- neon_arcade
+- retro_pixel
+default_styles:
+- miniature_3d
+- clay_paper
+- american_pop
+- modern_flat
+excluded_styles:
+- natural_lifestyle_photo
+brand_cta_hex: '#1D4ED8'
+cta_palette:
+- '#1D4ED8'
+- '#0F766E'
+- '#B45309'
+- '#BE123C'
+- '#1E40AF'
+dual_world_mode: unified
+scenes:
+- scene_id: sunny_city_terminal
+  label: 阳光彩色总站
+  prompt_hint: bright isometric city station with vivid coral, teal, and yellow mini buses lining up neatly
+  lighting: crisp cheerful morning sun
+- scene_id: coastal_boardwalk_stop
+  label: 海岸步道站台
+  prompt_hint: breezy painted seaside bus stop where turquoise buses glide past cheerful color queues
+  lighting: bright airy ocean daylight
+- scene_id: pastel_clay_depot
+  label: 黏土微缩车场
+  prompt_hint: tactile sculpted toy parking plaza holding chunky rounded buses clearing a neat exit lane
+  lighting: soft even tabletop studio light
+- scene_id: autumn_park_loop
+  label: 秋意公园环岛
+  prompt_hint: warm golden-leaved plaza framing crisp painted buses sorting waiting passenger groups
+  lighting: warm late-afternoon sunshine
+- scene_id: airport_shuttle_bay
+  label: 航站楼接驳湾
+  prompt_hint: clean modern shuttle loop guiding matching colored buses cleanly out to loading bays
+  lighting: bright neutral daylight
+- scene_id: theme_park_gate
+  label: 乐园入口候车区
+  prompt_hint: cheerful festive plaza awning framing vivid rounded tour buses picking up neat lines
+  lighting: joyful sunlit daylight
+- scene_id: hillside_campus_stop
+  label: 校园林荫车站
+  prompt_hint: tidy brick-accent lane with bright blue and amber buses gliding cleanly into position
+  lighting: soft morning sunlight
+- scene_id: harbor_ferry_plaza
+  label: 港湾渡口广场
+  prompt_hint: painted stone harbor drop-off yard with crisp lane arrows guiding colorful shuttle vans
+  lighting: crisp blue-sky coastal light
+- scene_id: night_neon_depot
+  label: 霓虹夜间发车场
+  prompt_hint: clean glowing midnight transit lot where bright headlight beams highlight the open lane
+  lighting: vibrant cyan and amber dusk glow
+gameplay_contract:
+  core_action: guide colorful chunky buses out of an organized lot to pick up matching colored waiting passenger queues
+  forbidden_visuals:
+  - realistic traffic crash
+  - angry road rage
+  - real transit logos
+  ui_focus: vivid color-matched bus and passenger queue, clear open exit lane
+forbidden_terms:
+- real crash
+- road rage
+- win real money
+value_pillars:
+- pillar_id: unblock_traffic
+  label: 看准出口一键疏导
+  summary: 高亮可出车道与爽快放行瞬间
+  angles:
+  - instant_thrill
+  - light_challenge
+- pillar_id: color_match_queue
+  label: 同色乘客秒速登车
+  summary: 清晰的色彩对应关系一看即懂
+  angles:
+  - curiosity
+  - fresh_drop
+- pillar_id: tidy_parking_order
+  label: 从拥堵到井然有序
+  summary: 满足整理强迫症的治愈反馈
+  angles:
+  - calm_ritual
+default_cta_labels:
+  EN: Play Now
+  PT: Jogar Agora
+  JA: 今すぐ遊ぶ
+  KO: 지금 플레이
+  ES: Jugar Ahora
+  ID: Main Sekarang
+reference_keywords:
+- bus queue
+- parking jam
+- color sort bus
+- traffic puzzle
+safety_notes:
+- 避免真实交通事故或拥堵焦虑感，保持明快玩具微缩质感；排除自然生活摄影
+cooldown_batches: 3
+enabled: true

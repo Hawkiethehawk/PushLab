@@ -1,0 +1,117 @@
+category_id: parkour_runner
+display_name: 跑酷
+family: game
+description: 明快节奏的滑跃闪避与加速收集跑酷动作游戏。
+monetization_mode: regular
+is_game: true
+allow_reward_copy: false
+allow_cash_emoji: false
+allowed_styles:
+- japanese_cel
+- korean_manhwa
+- american_pop
+- modern_flat
+- clay_paper
+- watercolor_storybook
+- miniature_3d
+- neon_arcade
+- retro_pixel
+default_styles:
+- american_pop
+- japanese_cel
+- miniature_3d
+- neon_arcade
+excluded_styles:
+- natural_lifestyle_photo
+brand_cta_hex: '#C2410C'
+cta_palette:
+- '#C2410C'
+- '#1D4ED8'
+- '#0F766E'
+- '#6D28D9'
+- '#BE123C'
+dual_world_mode: unified
+scenes:
+- scene_id: rooftop_sunrise_dash
+  label: 晨光屋顶疾驰
+  prompt_hint: bright stylized pastel city rooftops with vivid boost pad and curved star trail ahead
+  lighting: fresh crisp sunrise rim light
+- scene_id: neon_metro_track
+  label: 霓虹轨道冲刺
+  prompt_hint: sleek electric cyan and magenta elevated track framing crisp floating jump gates
+  lighting: vibrant synthwave glow
+- scene_id: beach_boardwalk_sprint
+  label: 海岸木栈冲刺
+  prompt_hint: sunny coastal wooden pier dotted with colorful beach hoops and sparkling golden rings
+  lighting: bright vivid ocean daylight
+- scene_id: canyon_rail_glide
+  label: 赤峡滑轨飞跃
+  prompt_hint: stylized warm canyon bridge track bursting with motion arcs across sunlit mesas
+  lighting: golden late-afternoon sun
+- scene_id: cherry_bridge_leap
+  label: 樱桥轻功跃动
+  prompt_hint: vibrant vermilion footbridge showered in pink petals over bright turquoise stream
+  lighting: luminous airy spring light
+- scene_id: candy_coaster_lane
+  label: 糖果云轨飞奔
+  prompt_hint: glossy pastel curved sky track lined with cheerful jelly arches and speed chevrons
+  lighting: joyful bright studio sky
+- scene_id: desert_dune_boost
+  label: 沙丘滑板加速
+  prompt_hint: smooth sculpted golden dune ramp launching dynamic glowing speed ribbons
+  lighting: warm bright sunlit haze
+- scene_id: forest_log_vault
+  label: 林间木桩跳跃
+  prompt_hint: clean sunlit mossy log track framed by glowing emerald firefly boost rings
+  lighting: golden dappled canopy beams
+- scene_id: sky_arena_platforms
+  label: 浮空赛道闪跃
+  prompt_hint: crisp white-and-cobalt floating geometric platforms lined with punchy orange jump pads
+  lighting: bright high-altitude daylight
+gameplay_contract:
+  core_action: dash, vault, and leap playfully along a colorful three-lane stylized course dodging crisp barriers and collecting
+    sparkling stars
+  forbidden_visuals:
+  - violent injuries
+  - blood or harsh traffic crash
+  - photorealistic street clutter
+  ui_focus: dynamic forward motion lines, bright obstacle silhouettes, gleaming boost pad
+forbidden_terms:
+- blood
+- injury
+- win real money
+- cash out
+value_pillars:
+- pillar_id: speed_rush
+  label: 加速闪避超带感
+  summary: 动感透视线条与起跳弧线引爆肾上腺素
+  angles:
+  - instant_thrill
+  - light_challenge
+- pillar_id: vibrant_tracks
+  label: 多元赛道常跑常新
+  summary: 屋顶、海岸、霓虹轨道切换鲜明
+  angles:
+  - fresh_drop
+  - curiosity
+- pillar_id: one_hand_flow
+  label: 单手滑屏轻松上手
+  summary: 干净轨道层次一眼读懂玩法
+  angles:
+  - calm_ritual
+default_cta_labels:
+  EN: Play Now
+  PT: Jogar Agora
+  JA: 今すぐ遊ぶ
+  KO: 지금 플레이
+  ES: Jugar Ahora
+  ID: Main Sekarang
+reference_keywords:
+- endless runner
+- parkour dash
+- speed boost
+- lane dodge
+safety_notes:
+- 避免危险摔伤或写实冲突画面；排除自然生活摄影
+cooldown_batches: 3
+enabled: true

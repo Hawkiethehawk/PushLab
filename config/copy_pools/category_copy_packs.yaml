@@ -1,0 +1,728 @@
+schema_version: 1
+
+localized_names:
+  arrow_puzzle:
+    EN: "Arrow Puzzle"
+    JA: "アローパズル"
+    KO: "화살표 퍼즐"
+    PT: "Quebra-Cabeça de Setas"
+    ES: "Puzzle de Flechas"
+    ID: "Puzzle Panah"
+  arrow_puzzle_reward:
+    EN: "Arrow Puzzle Rewards"
+    JA: "アローパズル報酬"
+    KO: "화살표 퍼즐 리워드"
+    PT: "Setas Premiadas"
+    ES: "Flechas con Premios"
+    ID: "Puzzle Panah Hadiah"
+  bible:
+    EN: "Daily Bible"
+    JA: "毎日の聖書"
+    KO: "매일 성경"
+    PT: "Bíblia Diária"
+    ES: "Biblia Diaria"
+    ID: "Alkitab Harian"
+  block_puzzle:
+    EN: "Block Puzzle"
+    JA: "ブロックパズル"
+    KO: "블록 퍼즐"
+    PT: "Quebra-Cabeça de Blocos"
+    ES: "Puzzle de Bloques"
+    ID: "Puzzle Balok"
+  block_puzzle_reward:
+    EN: "Block Puzzle Rewards"
+    JA: "ブロックパズル報酬"
+    KO: "블록 퍼즐 리워드"
+    PT: "Blocos Premiados"
+    ES: "Bloques con Premios"
+    ID: "Puzzle Balok Hadiah"
+  bubble_shooter:
+    EN: "Bubble Shooter"
+    JA: "バブルシューター"
+    KO: "버블 슈터"
+    PT: "Estoura Bolhas"
+    ES: "Dispara Burbujas"
+    ID: "Tembak Gelembung"
+  bus_queue:
+    EN: "Bus Queue Puzzle"
+    JA: "バス行列パズル"
+    KO: "버스 대기 퍼즐"
+    PT: "Fila do Ônibus"
+    ES: "Cola del Autobús"
+    ID: "Antrean Bus"
+  cake_merge:
+    EN: "Cake Merge"
+    JA: "ケーキマージ"
+    KO: "케이크 머지"
+    PT: "Fusão de Bolos"
+    ES: "Fusión de Pasteles"
+    ID: "Gabung Kue"
+  cleaner:
+    EN: "Phone Cleaner"
+    JA: "スマホクリーナー"
+    KO: "폰 클리너"
+    PT: "Limpador de Celular"
+    ES: "Limpiador de Teléfono"
+    ID: "Pembersih Ponsel"
+  coloring:
+    EN: "Coloring Studio"
+    JA: "ぬりえスタジオ"
+    KO: "컬러링 스튜디오"
+    PT: "Estúdio de Pintura"
+    ES: "Estudio para Colorear"
+    ID: "Studio Mewarnai"
+  downloader:
+    EN: "Fast Downloader"
+    JA: "高速ダウンローダー"
+    KO: "빠른 다운로더"
+    PT: "Downloader Rápido"
+    ES: "Descargador Rápido"
+    ID: "Pengunduh Cepat"
+  file_recovery:
+    EN: "File Recovery"
+    JA: "ファイル復元"
+    KO: "파일 복구"
+    PT: "Recuperar Arquivos"
+    ES: "Recuperar Archivos"
+    ID: "Pemulihan File"
+  flight_landing:
+    EN: "Flight Landing"
+    JA: "着陸シミュレーター"
+    KO: "비행 착륙 시뮬레이터"
+    PT: "Pouso de Avião"
+    ES: "Aterrizaje de Vuelo"
+    ID: "Pendaratan Pesawat"
+  mahjong:
+    EN: "Mahjong Tiles"
+    JA: "麻雀タイル"
+    KO: "마작 타일"
+    PT: "Mahjong Clássico"
+    ES: "Mahjong Clásico"
+    ID: "Mahjong Klasik"
+  mahjong_reward:
+    EN: "Mahjong Rewards"
+    JA: "麻雀報酬ゲーム"
+    KO: "마작 리워드"
+    PT: "Mahjong Premiado"
+    ES: "Mahjong con Premios"
+    ID: "Mahjong Hadiah"
+  match3:
+    EN: "Match-3 Puzzle"
+    JA: "マッチ3パズル"
+    KO: "매치3 퍼즐"
+    PT: "Combinar 3"
+    ES: "Combina 3"
+    ID: "Puzzle Match-3"
+  match3_reward:
+    EN: "Match-3 Rewards"
+    JA: "マッチ3報酬パズル"
+    KO: "매치3 리워드"
+    PT: "Combinar 3 Premiado"
+    ES: "Combina 3 Premios"
+    ID: "Match-3 Hadiah"
+  parkour_runner:
+    EN: "Parkour Runner"
+    JA: "パルクールラン"
+    KO: "파쿠르 러너"
+    PT: "Corrida Parkour"
+    ES: "Carrera Parkour"
+    ID: "Lari Parkour"
+  pdf_tools:
+    EN: "PDF Tools"
+    JA: "PDFツール"
+    KO: "PDF 도구"
+    PT: "Ferramentas PDF"
+    ES: "Herramientas PDF"
+    ID: "Alat PDF"
+  qr_scanner:
+    EN: "QR Scanner"
+    JA: "QRスキャナー"
+    KO: "QR 스캐너"
+    PT: "Leitor de QR"
+    ES: "Escáner QR"
+    ID: "Pemindai QR"
+  reward_game_hub:
+    EN: "Reward Games"
+    JA: "ポイ活ゲーム"
+    KO: "리워드 게임"
+    PT: "Jogos Premiados"
+    ES: "Juegos con Premios"
+    ID: "Game Hadiah"
+  ring_untangle:
+    EN: "Ring Untangle"
+    JA: "リングほどき"
+    KO: "링 풀기 퍼즐"
+    PT: "Desatar Anéis"
+    ES: "Desenredar Anillos"
+    ID: "Urai Cincin"
+  room_sort:
+    EN: "Room Sort"
+    JA: "ルーム整理"
+    KO: "방 정리 퍼즐"
+    PT: "Organizar Quarto"
+    ES: "Ordenar Cuarto"
+    ID: "Rapikan Kamar"
+  short_drama_reward:
+    EN: "Short Drama Rewards"
+    JA: "ショートドラマ報酬"
+    KO: "숏드라마 리워드"
+    PT: "Séries Curtas Premiadas"
+    ES: "Dramas Cortos Premios"
+    ID: "Drama Pendek Hadiah"
+  solitaire:
+    EN: "Classic Solitaire"
+    JA: "定番ソリティア"
+    KO: "클래식 솔리테어"
+    PT: "Paciência Clássica"
+    ES: "Solitario Clásico"
+    ID: "Solitaire Klasik"
+  solitaire_reward:
+    EN: "Solitaire Rewards"
+    JA: "ソリティア報酬"
+    KO: "솔리테어 리워드"
+    PT: "Paciência Premiada"
+    ES: "Solitario Premios"
+    ID: "Solitaire Hadiah"
+  volume_equalizer:
+    EN: "Volume Equalizer"
+    JA: "音量イコライザー"
+    KO: "볼륨 이퀄라이저"
+    PT: "Equalizador de Som"
+    ES: "Ecualizador de Audio"
+    ID: "Equalizer Suara"
+  wallpaper:
+    EN: "4K Wallpapers"
+    JA: "4K壁紙"
+    KO: "4K 배경화면"
+    PT: "Papéis de Parede 4K"
+    ES: "Fondos 4K"
+    ID: "Wallpaper 4K"
+  water_sort:
+    EN: "Water Sort"
+    JA: "ウォーターソート"
+    KO: "워터 소트"
+    PT: "Ordenar Água"
+    ES: "Ordenar Agua"
+    ID: "Urutkan Air"
+  water_sort_reward:
+    EN: "Water Sort Rewards"
+    JA: "ウォーターソート報酬"
+    KO: "워터 소트 리워드"
+    PT: "Água Premiada"
+    ES: "Agua con Premios"
+    ID: "Urutkan Air Hadiah"
+
+family_packs:
+  lifestyle:
+    EN:
+      headlines_906:
+        - "Elevate Your Screen Style ✨"
+        - "Fresh Aesthetic Drop Today"
+        - "Crisp New Look in One Tap"
+        - "Upgrade Your Daily Vibe ⚡"
+      ctas: ["See Styles", "Open Now", "Try Look", "Explore", "Pick One", "Get Drop"]
+      scene_phrases: ["clean minimal studio look", "vibrant 4K display moment", "soft ambient glow", "fresh curated style"]
+    JA:
+      headlines_906:
+        - "画面を一瞬で美しく ✨"
+        - "今日の厳選スタイル登場"
+        - "タップ一つで気分一新"
+      ctas: ["今すぐ見る", "試す", "開く", "一覧へ"]
+      scene_phrases: ["洗練されたミニマル空間", "高精細4Kディスプレイ", "上品なアンビエント光"]
+    KO:
+      headlines_906:
+        - "화면을 한눈에 업그레이드 ✨"
+        - "오늘의 감성 스타일 공개"
+        - "원탭으로 새 분위기 완성"
+      ctas: ["지금 보기", "적용하기", "열기", "둘러보기"]
+      scene_phrases: ["깔끔한 미니멀 무드", "선명한 4K 화면", "은은한 감성 조명"]
+    PT:
+      headlines_906:
+        - "Renove Seu Visual Agora ✨"
+        - "Novo Estilo Fresco Hoje"
+        - "Um Toque, Tela Nova ⚡"
+      ctas: ["Ver Agora", "Abrir", "Explorar", "Testar"]
+      scene_phrases: ["estilo minimalista nítido", "visual vibrante em 4K", "luz suave e elegante"]
+    ES:
+      headlines_906:
+        - "Renueva Tu Estilo Hoy ✨"
+        - "Nuevo Look en Un Toque"
+        - "Frescura Visual al Instante"
+      ctas: ["Ver Ahora", "Abrir", "Explorar", "Probar"]
+      scene_phrases: ["estilo minimalista limpio", "detalle vibrante en 4K", "luz ambiental suave"]
+    ID:
+      headlines_906:
+        - "Tampilan Baru Sekali Ketuk ✨"
+        - "Gaya Segar Hari Ini"
+        - "Upgrade Visual Instan ⚡"
+      ctas: ["Lihat", "Buka", "Coba", "Jelajahi"]
+      scene_phrases: ["nuansa minimalis rapi", "tampilan tajam 4K", "cahaya lembut elegan"]
+  game:
+    EN:
+      headlines_906:
+        - "One Smart Move Wins It ⚡"
+        - "Quick Break, Crisp Win"
+        - "Can You Clear This Stage?"
+        - "Smooth Levels Ready Now ✨"
+      ctas: ["Play Now", "Try Stage", "Jump In", "Start", "Beat It", "Go Now"]
+      scene_phrases: ["crisp puzzle board", "clean winning streak", "tactile satisfying combo", "bright arcade moment"]
+    JA:
+      headlines_906:
+        - "一手で爽快クリア ⚡"
+        - "スキマ時間にサクッと挑戦"
+        - "このステージ解ける？"
+      ctas: ["今すぐ遊ぶ", "挑戦", "プレイ", "開く"]
+      scene_phrases: ["爽快パズル盤面", "テンポ良いコンボ", "スッキリ連鎖"]
+    KO:
+      headlines_906:
+        - "한 수로 통쾌하게 클리어 ⚡"
+        - "짧은 휴식에 딱 좋은 퍼즐"
+        - "이 스테이지 깰 수 있을까?"
+      ctas: ["지금 플레이", "도전하기", "시작", "열기"]
+      scene_phrases: ["깔끔한 퍼즐 보드", "짜릿한 콤보", "쾌적한 스테이지"]
+    PT:
+      headlines_906:
+        - "Um Movimento e Vitória ⚡"
+        - "Pausa Rápida, Pura Diversão"
+        - "Consegue Limpar a Fase?"
+      ctas: ["Jogar", "Tentar", "Iniciar", "Vamos"]
+      scene_phrases: ["tabuleiro vibrante", "combo satisfatório", "fase rápida e fluida"]
+    ES:
+      headlines_906:
+        - "Una Jugada Brillante ⚡"
+        - "Ronda Rápida y Divertida"
+        - "¿Puedes Superar Este Nivel?"
+      ctas: ["Jugar", "Probar", "Empezar", "Ir Ahora"]
+      scene_phrases: ["tablero nítido", "combo fluido", "reto rápido"]
+    ID:
+      headlines_906:
+        - "Satu Langkah Cerdas Menang ⚡"
+        - "Main Cepat, Seru Maksimal"
+        - "Bisa Selesaikan Level Ini?"
+      ctas: ["Main", "Coba", "Mulai", "Gas"]
+      scene_phrases: ["papan puzzle seru", "kombo mulus", "tantangan cepat"]
+  finance_reward:
+    EN:
+      headlines_906:
+        - "Play & Stack Bonus Coins 💰"
+        - "Fresh Coin Drop Inside ✨"
+        - "Spin Fast, Collect More 🪙"
+        - "Daily Reward Box Ready 🎁"
+      ctas: ["Claim Now", "Spin Now", "Grab Gift", "Open Box", "Collect", "Play Now"]
+      scene_phrases: ["glowing bonus round", "shiny coin chest", "daily reward streak", "lucky spin event"]
+    JA:
+      headlines_906:
+        - "遊んでボーナスGET 💰"
+        - "今日の報酬ボックス到着 🎁"
+        - "サクッと回してコイン獲得 🪙"
+      ctas: ["受け取る", "回す", "開ける", "挑戦"]
+      scene_phrases: ["輝くボーナスラウンド", "毎日コイン特典", "ラッキースピン"]
+    KO:
+      headlines_906:
+        - "플레이하고 코인 적립 💰"
+        - "오늘의 보상 상자 도착 🎁"
+        - "가볍게 돌리고 보너스 🪙"
+      ctas: ["받기", "돌리기", "열기", "시작"]
+      scene_phrases: ["반짝이는 보너스 라운드", "일일 코인 혜택", "럭키 스핀"]
+    PT:
+      headlines_906:
+        - "Jogue e Junte Moedas 💰"
+        - "Caixa Bônus Pronta Hoje 🎁"
+        - "Gire Rápido, Colete Mais 🪙"
+      ctas: ["Resgatar", "Girar", "Abrir", "Coletar"]
+      scene_phrases: ["rodada bônus brilhante", "baú diário de moedas", "giro da sorte"]
+    ES:
+      headlines_906:
+        - "Juega y Suma Monedas 💰"
+        - "Caja Bono Lista Hoy 🎁"
+        - "Gira Rápido y Colecciona 🪙"
+      ctas: ["Reclamar", "Girar", "Abrir", "Cobrar"]
+      scene_phrases: ["ronda bono brillante", "cofre diario de monedas", "giro de suerte"]
+    ID:
+      headlines_906:
+        - "Main & Kumpulkan Koin 💰"
+        - "Kotak Bonus Siap Hari Ini 🎁"
+        - "Putar Cepat, Raih Hadiah 🪙"
+      ctas: ["Klaim", "Putar", "Buka", "Ambil"]
+      scene_phrases: ["ronde bonus berkilau", "peti koin harian", "putaran keberuntungan"]
+  utility:
+    EN:
+      headlines_906:
+        - "Cleaner, Faster in One Tap ⚡"
+        - "Quick Fix, Zero Hassle"
+        - "Smooth Performance Ready"
+      ctas: ["Run Now", "Fix Fast", "Open Tool", "Start", "Check"]
+      scene_phrases: ["clean instant scan", "one-tap optimization", "tidy storage status"]
+    JA:
+      headlines_906:
+        - "ワンタップでスッキリ高速 ⚡"
+        - "手間なし・即解決ツール"
+        - "今すぐ状態をすっきり整理"
+      ctas: ["今すぐ実行", "スキャン", "開く", "確認"]
+      scene_phrases: ["ワンタップ高速診断", "スッキリ整理完了", "快適な動作環境"]
+    KO:
+      headlines_906:
+        - "원탭으로 깔끔하고 빠르게 ⚡"
+        - "복잡함 없는 즉시 정리"
+        - "지금 바로 상태 점검하기"
+      ctas: ["실행하기", "스캔", "열기", "확인"]
+      scene_phrases: ["원탭 빠른 스캔", "깔끔한 저장공간", "쾌적한 속도"]
+    PT:
+      headlines_906:
+        - "Mais Rápido em Um Toque ⚡"
+        - "Solução Prática e Direta"
+        - "Desempenho Limpo Agora"
+      ctas: ["Limpar", "Executar", "Abrir", "Testar"]
+      scene_phrases: ["análise instantânea", "otimização em um toque", "espaço organizado"]
+    ES:
+      headlines_906:
+        - "Más Rápido en Un Toque ⚡"
+        - "Solución Clara al Instante"
+        - "Rendimiento Limpio Hoy"
+      ctas: ["Ejecutar", "Limpiar", "Abrir", "Probar"]
+      scene_phrases: ["escaneo instantáneo", "optimización rápida", "espacio ordenado"]
+    ID:
+      headlines_906:
+        - "Lebih Cepat Sekali Ketuk ⚡"
+        - "Solusi Praktis Tanpa Ribet"
+        - "Performa Bersih Seketika"
+      ctas: ["Jalankan", "Cek Now", "Buka", "Mulai"]
+      scene_phrases: ["pindai cepat", "optimasi satu ketuk", "ruang rapi"]
+  productivity:
+    EN:
+      headlines_906:
+        - "Finish Docs in Seconds ⚡"
+        - "Clean Tools, Instant Output"
+        - "Scan, Edit & Share Fast"
+      ctas: ["Open Now", "Start", "Use Tool", "Try Fast"]
+      scene_phrases: ["crisp document workflow", "clean page conversion", "one-tap file polish"]
+    JA:
+      headlines_906:
+        - "書類作業を数秒で完了 ⚡"
+        - "見やすく変換・すぐ共有"
+      ctas: ["今すぐ使う", "開く", "開始"]
+      scene_phrases: ["スッキリ書類変換", "ワンタップ共有"]
+    KO:
+      headlines_906:
+        - "문서 작업 몇 초 만에 완료 ⚡"
+        - "깔끔한 변환과 빠른 공유"
+      ctas: ["바로 사용", "열기", "시작"]
+      scene_phrases: ["빠른 문서 변환", "간편한 파일 정리"]
+    PT:
+      headlines_906:
+        - "Resolva Arquivos em Segundos"
+        - "Edite e Compartilhe Rápido"
+      ctas: ["Abrir", "Usar", "Iniciar"]
+      scene_phrases: ["fluxo limpo de documentos", "conversão rápida"]
+    ES:
+      headlines_906:
+        - "Listo en Segundos ⚡"
+        - "Edita y Comparte Fácil"
+      ctas: ["Abrir", "Usar", "Empezar"]
+      scene_phrases: ["flujo rápido de documentos", "conversión nítida"]
+    ID:
+      headlines_906:
+        - "Dokumen Beres Sekejap ⚡"
+        - "Edit & Bagikan Praktis"
+      ctas: ["Buka", "Pakai", "Mulai"]
+      scene_phrases: ["alur dokumen rapi", "konversi cepat"]
+  content:
+    EN:
+      headlines_906:
+        - "Today's Inspiring Pick ✨"
+        - "Fresh Chapter Awaits You"
+        - "Calm Moment Starts Here"
+      ctas: ["Read Now", "Watch", "Open", "Explore"]
+      scene_phrases: ["quiet daily reading", "featured episode drop", "calm evening pick"]
+    JA:
+      headlines_906:
+        - "今日の心に響く特集 ✨"
+        - "新しいエピソード公開中"
+      ctas: ["読む", "観る", "開く"]
+      scene_phrases: ["落ち着いた読書時間", "注目の最新回"]
+    KO:
+      headlines_906:
+        - "오늘의 영감 한 편 ✨"
+        - "새로운 이야기 지금 공개"
+      ctas: ["읽기", "보기", "열기"]
+      scene_phrases: ["차분한 데일리 콘텐츠", "최신 에피소드"]
+    PT:
+      headlines_906:
+        - "Destaque Especial de Hoje ✨"
+        - "Novo Capítulo Esperando"
+      ctas: ["Ler Agora", "Assistir", "Abrir"]
+      scene_phrases: ["leitura tranquila", "episódio em destaque"]
+    ES:
+      headlines_906:
+        - "Selección Especial Hoy ✨"
+        - "Nuevo Capítulo Listo"
+      ctas: ["Leer", "Ver", "Abrir"]
+      scene_phrases: ["lectura serena", "capítulo destacado"]
+    ID:
+      headlines_906:
+        - "Pilihan Inspiratif Hari Ini ✨"
+        - "Bab Baru Siap Dinikmati"
+      ctas: ["Baca", "Tonton", "Buka"]
+      scene_phrases: ["momen tenang harian", "episode unggulan"]
+  default:
+    EN:
+      headlines_906:
+        - "Fresh Pick Ready for You ✨"
+        - "Instant Upgrade in One Tap"
+      ctas: ["Open Now", "Explore", "Try Now", "Start"]
+      scene_phrases: ["fresh daily pick", "clean featured highlight"]
+
+category_packs:
+  wallpaper:
+    EN:
+      localized_name: "4K Wallpapers"
+      headlines_906:
+        - "4K Glow for Your Screen ✨"
+        - "Make Your Screen Pop ⚡"
+        - "Fresh 4K Walls Daily"
+        - "Ultra-Sharp Art Inside"
+        - "New Neon City Drop ✨"
+        - "Elevate Your Lock Screen"
+        - "Crisp Midnight Styles"
+        - "Instant Display Upgrade ⚡"
+        - "Bold Hues, Zero Clutter"
+        - "Curated Aesthetics Ready"
+        - "Vivid Worlds in Your Hand"
+        - "Sleek Look in One Tap"
+        - "Studio-Grade Visuals Daily"
+        - "Brighten Every Unlock ✨"
+        - "Pure Clarity on Display"
+        - "Standout Themes Unlocked"
+      ctas: ["Get 4K", "See Walls", "Try Look", "Set Now", "Open Pack", "Pick Style", "Explore", "Preview", "Browse", "View All"]
+      scene_phrases:
+        - "neon 4K city glow"
+        - "aurora lock-screen art"
+        - "velvet ocean waves"
+        - "sunlit alpine glow"
+        - "emerald glass botanicals"
+        - "molten amber sunset"
+      pushes:
+        "901":
+          title: "Fresh 4K wallpaper drop ✨"
+          body: "Swap in a crisp new {scene_hint} look and light up your lock screen."
+        "902":
+          title: "Your lock screen deserves 4K"
+          body: "Explore ultra-sharp {scene_hint} artwork curated for today's mood."
+        "903":
+          title: "One tap to a brand-new vibe"
+          body: "Open {category_label} and preview today's standout screen styles."
+    JA:
+      localized_name: "4K壁紙"
+      headlines_906:
+        - "4K壁紙で画面が一瞬で映える ✨"
+        - "ロック画面を鮮やかに更新 ⚡"
+        - "今日の厳選4Kアート到着"
+        - "ネオンの輝きを手のひらに"
+      ctas: ["今すぐ見る", "試す", "設定する", "一覧へ"]
+      scene_phrases: ["ネオン夜景4K", "極光アート壁紙", "深海ターコイズ波", "朝焼けアルプス"]
+      pushes:
+        "901":
+          title: "新着4K壁紙が入荷 ✨"
+          body: "{scene_hint}の鮮やかな新作で、ロック画面を気分一新しませんか。"
+        "902":
+          title: "今日の厳選4Kスタイル"
+          body: "高精細な{scene_hint}デザインをワンタップでプレビューできます。"
+        "903":
+          title: "画面の印象をすっきり更新"
+          body: "{category_label}を開いて、あなたに合う一枚を見つけてください。"
+    KO:
+      localized_name: "4K 배경화면"
+      headlines_906:
+        - "4K 빛으로 화면 분위기 완성 ✨"
+        - "잠금화면을 선명하게 업그레이드 ⚡"
+        - "오늘의 감성 4K 신작 공개"
+        - "초고화질 네온 아트로 변신"
+      ctas: ["지금 보기", "적용하기", "스타일 선택", "열기"]
+      scene_phrases: ["네온 4K 야경", "오로라 감성 아트", "에메랄드 바다 물결", "황금빛 설산"]
+      pushes:
+        "901":
+          title: "새로운 4K 배경화면 도착 ✨"
+          body: "선명한 {scene_hint} 스타일로 잠금화면을 산뜻하게 바꿔 보세요."
+        "902":
+          title: "오늘의 추천 4K 컬렉션"
+          body: "{category_label}에서 취향에 맞는 고화질 작품을 바로 미리보기하세요."
+        "903":
+          title: "원탭으로 새 화면 무드"
+          body: "지금 {scene_hint} 배경으로 휴대폰 분위기를 한층 업그레이드하세요."
+    PT:
+      localized_name: "Papéis de Parede 4K"
+      headlines_906:
+        - "Brilho 4K na Sua Tela ✨"
+        - "Sua Tela Mais Vibrante ⚡"
+        - "Novos Fundos 4K Todo Dia"
+        - "Arte 4K Ultra Nítida Aqui"
+      ctas: ["Ver 4K", "Aplicar", "Explorar", "Testar"]
+      scene_phrases: ["brilho neon em 4K", "aurora vibrante", "ondas turquesa", "pôr do sol dourado"]
+      pushes:
+        "901":
+          title: "Novos papéis 4K no ar ✨"
+          body: "Renove sua tela com o visual nítido de {scene_hint} em um toque."
+        "902":
+          title: "Destaque 4K para hoje"
+          body: "Confira coleções de {category_label} selecionadas para o seu estilo."
+        "903":
+          title: "Um toque, tela renovada"
+          body: "Abra agora e experimente {scene_hint} na tela de bloqueio."
+    ES:
+      localized_name: "Fondos 4K"
+      headlines_906:
+        - "Brillo 4K en Tu Pantalla ✨"
+        - "Haz Que Tu Pantalla Destaque ⚡"
+        - "Nuevos Fondos 4K Cada Día"
+        - "Arte 4K Ultra Nítido Aquí"
+      ctas: ["Ver 4K", "Aplicar", "Explorar", "Probar"]
+      scene_phrases: ["brillo neón 4K", "aurora luminosa", "olas turquesa", "atardecer ámbar"]
+      pushes:
+        "901":
+          title: "Nuevos fondos 4K listos ✨"
+          body: "Cambia tu pantalla hoy con un estilo nítido de {scene_hint}."
+        "902":
+          title: "Tu bloqueo en calidad 4K"
+          body: "Explora {category_label} con arte vibrante seleccionado para hoy."
+        "903":
+          title: "Un toque, estilo nuevo"
+          body: "Descubre {scene_hint} y renueva tu pantalla al instante."
+    ID:
+      localized_name: "Wallpaper 4K"
+      headlines_906:
+        - "Kilau 4K untuk Layarmu ✨"
+        - "Layar Makin Hidup & Tajam ⚡"
+        - "Wallpaper 4K Baru Tiap Hari"
+        - "Seni 4K Ultra Tajam Siap"
+      ctas: ["Lihat 4K", "Pasang", "Pilih", "Buka"]
+      scene_phrases: ["cahaya neon 4K", "aurora bercahaya", "ombak toska lembut", "senja keemasan"]
+      pushes:
+        "901":
+          title: "Koleksi wallpaper 4K baru ✨"
+          body: "Segarkan layar kuncimu dengan tampilan tajam {scene_hint}."
+        "902":
+          title: "Layar lebih estetik dalam 4K"
+          body: "Buka {category_label} dan pilih gaya favoritmu hari ini."
+        "903":
+          title: "Sekali ketuk, suasana baru"
+          body: "Coba {scene_hint} untuk tampilan layar yang lebih segar."
+
+  solitaire:
+    EN:
+      localized_name: "Classic Solitaire"
+      headlines_906:
+        - "Crisp Deal, Smooth Win ♠️"
+        - "Calm Cards, Clever Moves"
+        - "Beat Your Best Streak Today"
+      ctas: ["Deal Now", "Play", "Start", "Try It"]
+      scene_phrases: ["clean green felt deck", "smooth winning cascade", "fresh classic deal"]
+
+  solitaire_reward:
+    EN:
+      localized_name: "Solitaire Rewards"
+      headlines_906:
+        - "Clear Cards, Collect Coins 💰"
+        - "Fresh Deal with Bonus Perks 🪙"
+        - "Lucky Streak Chest Ready 🎁"
+      ctas: ["Play & Win", "Claim Now", "Deal Now", "Open Box"]
+      scene_phrases: ["golden card streak", "bonus coin deal", "daily reward deck"]
+
+  mahjong:
+    EN:
+      localized_name: "Mahjong Tiles"
+      headlines_906:
+        - "Clear Pairs, Calm Mind ✨"
+        - "Crisp Tiles Ready to Match"
+        - "One Smart Pair Unlocks It"
+      ctas: ["Match Now", "Play", "Start", "Try Board"]
+      scene_phrases: ["ivory tile board", "zen garden table", "clean layered pairs"]
+
+  mahjong_reward:
+    EN:
+      localized_name: "Mahjong Rewards"
+      headlines_906:
+        - "Match Tiles, Earn Coins 💰"
+        - "Bonus Pairs Are Glowing 🪙"
+        - "Unlock Your Tile Chest 🎁"
+      ctas: ["Claim Now", "Match Now", "Open Box", "Play"]
+      scene_phrases: ["golden tile match", "bonus coin board", "daily chest tiles"]
+
+  block_puzzle:
+    EN:
+      localized_name: "Block Puzzle"
+      headlines_906:
+        - "Snap Blocks, Clear Lines ⚡"
+        - "Zero Clutter, Pure Combo"
+        - "Can You Beat This Grid?"
+      ctas: ["Play Now", "Try Grid", "Start", "Go"]
+      scene_phrases: ["glowing jewel grid", "triple-line blast", "clean wooden board"]
+
+  water_sort:
+    EN:
+      localized_name: "Water Sort"
+      headlines_906:
+        - "Pour Smart, Sort Clean ✨"
+        - "Satisfying Color Flow Now"
+        - "Solve This Tube in 3 Moves"
+      ctas: ["Sort Now", "Play", "Try Level", "Start"]
+      scene_phrases: ["bright glass tubes", "layered color pour", "calm sorting bench"]
+
+  cleaner:
+    EN:
+      localized_name: "Phone Cleaner"
+      headlines_906:
+        - "Clear Junk in One Tap ⚡"
+        - "Free Up Space Instantly"
+        - "Keep Your Phone Snappy"
+      ctas: ["Clean Now", "Scan", "Free Space", "Run"]
+      scene_phrases: ["quick storage scan", "one-tap junk sweep", "fresh speed boost"]
+
+  pdf_tools:
+    EN:
+      localized_name: "PDF Tools"
+      headlines_906:
+        - "Scan & Convert PDFs Fast ⚡"
+        - "Clean PDF Edits in Seconds"
+        - "Merge, Sign & Share Easy"
+      ctas: ["Open PDF", "Scan Now", "Convert", "Start"]
+      scene_phrases: ["sharp document scan", "one-tap PDF merge", "crisp page export"]
+
+  qr_scanner:
+    EN:
+      localized_name: "QR Scanner"
+      headlines_906:
+        - "Instant Scan, Zero Delay ⚡"
+        - "Point, Scan & Open Fast"
+        - "Smart QR & Barcode Reader"
+      ctas: ["Scan Now", "Open", "Try Fast", "Start"]
+      scene_phrases: ["crisp laser viewfinder", "instant code decode", "quick link check"]
+
+  bible:
+    EN:
+      localized_name: "Daily Bible"
+      headlines_906:
+        - "A Peaceful Verse for Today ✨"
+        - "Start Your Morning with Hope"
+        - "Quiet Reflection Awaits"
+      ctas: ["Read Verse", "Open", "Reflect", "Start"]
+      scene_phrases: ["morning verse card", "quiet candlelit page", "daily devotional calm"]
+
+  short_drama_reward:
+    EN:
+      localized_name: "Short Drama Rewards"
+      headlines_906:
+        - "Watch Episodes, Earn Coins 💰"
+        - "New Drama Drop + Bonus 🎁"
+        - "Binge Fast, Collect Perks 🪙"
+      ctas: ["Watch Now", "Claim Now", "Open", "Start"]
+      scene_phrases: ["featured mini-episode", "bonus watch streak", "cliffhanger finale"]
+
+  reward_game_hub:
+    EN:
+      localized_name: "Reward Games"
+      headlines_906:
+        - "Play Games, Stack Coins 💰"
+        - "Daily Bonus Pool Is Live 🎁"
+        - "Quick Rounds, Shiny Perks 🪙"
+      ctas: ["Claim Now", "Play Now", "Spin Now", "Open Box"]
+      scene_phrases: ["daily reward wheel", "bonus game lobby", "golden coin streak"]

@@ -1,0 +1,402 @@
+schema_version: 1
+language_code: KO
+locale: ko-KR
+max_cta_chars: 10
+require_non_latin: true
+banned_english_leak_min_len: 3
+english_leak_allowlist:
+  - OK
+  - HD
+  - 4K
+  - 3D
+  - VIP
+  - PRO
+  - PDF
+  - AI
+banned_mt_terms:
+  - bad: 消去キャッシュ
+    replacement: 불필요한 파일 정리
+    reason: 타 언어 기계번역 잔재
+  - bad: がるろーえ
+    replacement: 지금 확인
+    reason: 손상된 기계번역 노이즈
+  - bad: snag
+    replacement: 챙기기
+    reason: 영어 혼입 기계번역 잔재
+  - bad: 캐시를 지우다
+    replacement: 가볍게 정리하기
+    reason: 부자연스러운 직역 표현
+  - bad: 무조건 현금 보장
+    replacement: 다양한 보너스 혜택
+    reason: 오해를 부르는 보장 표현 회피
+  - bad: 여기를 즉시 클릭
+    replacement: 바로 열기
+    reason: 어색한 직역 문구
+reward_only_terms:
+  - 보너스 코인
+  - 행운의 룰렛
+  - 보물 상자
+  - 스크래치 카드
+  - 황금 돼지
+  - 리워드 릴
+  - 상금
+  - "💰"
+  - "💵"
+  - "🪙"
+invalid_symbols:
+  - "\ufffd"
+  - "□"
+  - "■"
+  - "◆"
+  - "◇"
+  - "▲"
+  - "▼"
+  - "►"
+  - "▸"
+  - "●"
+  - "○"
+  - "※"
+  - "√"
+  - "✗"
+copy_angles:
+  curiosity:
+    regular:
+      - headline: "오늘의 추천, 확인하셨나요? ✨"
+        cta: "지금 보기"
+        push_901:
+          title: "새로운 픽이 도착했어요 👀"
+          body: "{category_label}에서 지금 딱 맞는 새 소식을 살펴보세요."
+        push_902:
+          title: "안에 뭐가 있을지 궁금하죠?"
+          body: "한 번의 탭으로 {scene_hint}의 매력을 바로 만나요."
+        push_903:
+          title: "10초만 가볍게 둘러보세요"
+          body: "{category_label}의 오늘 하이라이트가 준비됐어요."
+      - headline: "작은 반전이 기다리고 있어요"
+        cta: "살펴보기"
+        push_901:
+          title: "새로운 포인트 발견 ✨"
+          body: "{category_label}에서 다음 최애 픽이 기다립니다."
+        push_902:
+          title: "달라진 모습 보셨나요?"
+          body: "훨씬 깔끔해진 오늘 구성을 확인해 보세요."
+        push_903:
+          title: "잠깐 들러 확인하기 좋아요"
+          body: "지금 뜨는 포인트를 가볍게 만나보세요."
+    reward:
+      - headline: "깜짝 보너스가 열렸어요 🎁"
+        cta: "받기"
+        push_901:
+          title: "반가운 코인 혜택 도착! 💰"
+          body: "{category_label}을 열고 오늘의 보너스를 확인해 보세요."
+        push_902:
+          title: "오늘 상자 열어볼까요? 🪙"
+          body: "{scene_hint} 한 판으로 코인을 차곡차곡 모아요."
+        push_903:
+          title: "가벼운 확인, 기분 좋은 혜택 💵"
+          body: "잠깐 들러 오늘 진행 보너스를 챙겨 보세요."
+      - headline: "금고 속 반짝임 확인 ✨"
+        cta: "혜택 보기"
+        push_901:
+          title: "보상 상자가 반짝여요 🎁"
+          body: "{category_label}에 준비된 보너스 코인을 확인하세요."
+        push_902:
+          title: "눈길 끄는 신상 도착 💰"
+          body: "오늘의 추천 라운드가 열려 있어요."
+        push_903:
+          title: "탭 한 번으로 설렘 오픈 🪙"
+          body: "짧게 즐기고 추가 혜택을 누리세요."
+  instant_thrill:
+    regular:
+      - headline: "탭 한 번에 바로 기분전환 ⚡"
+        cta: "바로 시작"
+        push_901:
+          title: "기다림 없이 바로 출발!"
+          body: "{category_label}을 열고 경쾌한 템포를 즐겨 보세요."
+        push_902:
+          title: "2분만 상쾌하게 쉬어가요 🔥"
+          body: "{scene_hint}의 산뜻한 한 판이 바로 시작돼요."
+        push_903:
+          title: "빠르고 깔끔하게 준비 완료"
+          body: "지금 흐름 그대로 이어가 보세요."
+      - headline: "지금 바로 산뜻한 한 판"
+        cta: "플레이"
+        push_901:
+          title: "리듬 타고 출발해요 ⚡"
+          body: "{category_label}의 가장 깔끔한 순간으로 바로 입장."
+        push_902:
+          title: "짧은 휴식에 딱 맞는 속도"
+          body: "부담 없이 한 판 즐기기 좋아요."
+        push_903:
+          title: "모든 준비 끝났어요"
+          body: "탭 한 번으로 다음 장면으로."
+    reward:
+      - headline: "가볍게 돌리고 코인 적립 🪙"
+        cta: "돌리기"
+        push_901:
+          title: "경쾌한 한 판, 보너스 에너지! 💰"
+          body: "{category_label}에서 즐기며 코인을 차곡차곡 모으세요."
+        push_902:
+          title: "보너스 타임 진행 중 💵"
+          body: "짧은 플레이로도 알찬 혜택을 챙겨요."
+        push_903:
+          title: "좋은 흐름 계속 이어가요 🔥"
+          body: "지금 열고 추가 코인 템포를 느껴 보세요."
+      - headline: "짜릿한 플레이에 혜택 더하기 ✨"
+        cta: "도전하기"
+        push_901:
+          title: "특별 라운드 시작! 🎉"
+          body: "{category_label}을 가볍게 즐기고 보상 게이지를 채워요."
+        push_902:
+          title: "탄력 받았을 때 한 판 더 🪙"
+          body: "부스트가 켜져 있을 때 놓치지 마세요."
+        push_903:
+          title: "탭 한 번에 톡톡 즐거움 💰"
+          body: "산뜻하게 플레이하고 보상을 만나세요."
+  fresh_drop:
+    regular:
+      - headline: "오늘의 신상이 도착했어요"
+        cta: "신상 보기"
+        push_901:
+          title: "새로 고른 추천 리스트 ✨"
+          body: "{category_label}에 신선한 {scene_hint}이 추가됐어요."
+        push_902:
+          title: "깔끔하게 새로워진 구성"
+          body: "오늘 분위기에 어울리는 픽을 골라 보세요."
+        push_903:
+          title: "오늘 감성으로 업데이트"
+          body: "방금 도착한 모음을 둘러보세요."
+      - headline: "새로운 세트가 준비됐어요"
+        cta: "둘러보기"
+        push_901:
+          title: "새 업데이트 반영 완료"
+          body: "남들보다 먼저 마음에 드는 픽을 찾으세요."
+        push_902:
+          title: "새로운 무드를 느껴 보세요"
+          body: "{category_label}의 최신 조합을 확인하세요."
+        push_903:
+          title: "일상에 산뜻한 변화"
+          body: "원할 때 언제든 가볍게 열어 보세요."
+    reward:
+      - headline: "신규 보너스 오픈! 🎁"
+        cta: "챙기기"
+        push_901:
+          title: "새 보상 구성이 열렸어요 💰"
+          body: "{category_label}에서 오늘 미션과 코인 혜택을 확인하세요."
+        push_902:
+          title: "오늘 새로 나온 혜택 🪙"
+          body: "새 {scene_hint}에서 가볍게 코인을 모아 보세요."
+        push_903:
+          title: "방금 열린 새 라운드 💵"
+          body: "바뀌기 전에 먼저 확인해 보세요."
+      - headline: "새 보너스 스테이지 오픈 ✨"
+        cta: "열기"
+        push_901:
+          title: "데일리 새로고침 완료! 🎉"
+          body: "{category_label}에 새로운 선물 상자가 준비됐어요."
+        push_902:
+          title: "반짝이는 새 보상 추가 💰"
+          body: "오늘의 보너스 구성을 가볍게 살펴보세요."
+        push_903:
+          title: "새 코인을 모아 볼 시간 🪙"
+          body: "가볍게 탭하고 시작 혜택을 챙기세요."
+  light_challenge:
+    regular:
+      - headline: "이번 판, 가볍게 넘겨볼까요?"
+        cta: "도전하기"
+        push_901:
+          title: "부담 없는 미니 챌린지"
+          body: "{category_label}의 {scene_hint}에서 감각을 깨워 보세요."
+        push_902:
+          title: "한 수면 깔끔하게 정리"
+          body: "지난번보다 더 매끄럽게 클리어할 수 있어요."
+        push_903:
+          title: "기분전환용 딱 좋은 난이도"
+          body: "잠깐 쉬는 동안 가볍게 도전해 보세요."
+      - headline: "최고 기록에 다시 도전"
+        cta: "해보기"
+        push_901:
+          title: "새 기록이 기다리고 있어요"
+          body: "{category_label}을 열고 오늘 컨디션을 확인하세요."
+        push_902:
+          title: "완벽한 한 줄 찾을 수 있을까?"
+          body: "재치 있는 새 스테이지가 준비됐어요."
+        push_903:
+          title: "짧고 산뜻한 성취감"
+          body: "지금 잠깐 한 판 즐겨 보세요."
+    reward:
+      - headline: "클리어하고 코인 보너스 🪙"
+        cta: "도전하기"
+        push_901:
+          title: "재미있는 도전, 알찬 혜택! 💰"
+          body: "{category_label}의 {scene_hint}를 넘기고 코인을 모아요."
+        push_902:
+          title: "연속 기록 이어가요 💵"
+          body: "한 판씩 넘길 때마다 다음 상자에 가까워져요."
+        push_903:
+          title: "작은 승리, 기분 좋은 보상 ✨"
+          body: "오늘 스테이지로 코인 저금통을 채워요."
+      - headline: "한 끗 차이로 혜택 업"
+        cta: "바로 가기"
+        push_901:
+          title: "보너스 목표가 코앞에 🎯"
+          body: "{category_label} 한 판이면 게이지가 쑥 올라가요."
+        push_902:
+          title: "리듬 타며 코인 더 챙기기 🪙"
+          body: "배율 업 타임에 가볍게 도전하세요."
+        push_903:
+          title: "상쾌한 달성감을 느껴요 🎉"
+          body: "여유롭게 즐기며 목표를 채워 보세요."
+  calm_ritual:
+    regular:
+      - headline: "편안한 하루 루틴 시작"
+        cta: "쉬어가기"
+        push_901:
+          title: "잠시 숨 고르는 시간"
+          body: "{category_label}을 가볍게 열고 기분을 정리해 보세요."
+        push_902:
+          title: "단정하고 여유롭게"
+          body: "{scene_hint}의 차분한 순간이 기다려요."
+        push_903:
+          title: "내 속도대로 편안하게"
+          body: "오늘 추천 구성을 천천히 살펴보세요."
+      - headline: "오늘을 산뜻하게 정리해요 ✨"
+        cta: "체크하기"
+        push_901:
+          title: "잔잔한 리듬으로 다시"
+          body: "기분 전환이 필요할 때 {category_label}을 열어 보세요."
+        push_902:
+          title: "가볍게 이어지는 좋은 습관"
+          body: "오늘의 하이라이트를 느긋하게 만나요."
+        push_903:
+          title: "편안하게 탭 한 번"
+          body: "언제든 깔끔하게 시작할 수 있어요."
+    reward:
+      - headline: "여유롭게 즐기고 코인 모으기 🪙"
+        cta: "모으기"
+        push_901:
+          title: "따뜻한 매일 보너스 💰"
+          body: "{category_label}에서 잠깐 쉬며 출석 코인을 챙겨요."
+        push_902:
+          title: "포근한 휴식과 보상 타임 ☕"
+          body: "{scene_hint}을 천천히 즐기며 소소한 혜택을."
+        push_903:
+          title: "나만의 가벼운 보상 루틴 ✨"
+          body: "들러서 오늘 진행도를 이어가 보세요."
+      - headline: "휴식 시간에 기분 좋은 혜택 🎁"
+        cta: "받기"
+        push_901:
+          title: "오늘 저금통이 준비됐어요 💵"
+          body: "{category_label} 방문만으로 코인이 차곡차곡."
+        push_902:
+          title: "서두르지 않아도 좋아요 🪙"
+          body: "편한 시간에 오늘 선물을 받아 가세요."
+        push_903:
+          title: "꾸준한 리듬을 이어가요"
+          body: "하루가 끝나기 전 가볍게 체크인하세요."
+  reward_hook:
+    regular:
+      - headline: "오늘의 추천을 열어보세요"
+        cta: "열어보기"
+        push_901:
+          title: "특별한 하이라이트 대기 중 ✨"
+          body: "{category_label}에서 오늘 가장 돋보이는 경험을 확인하세요."
+        push_902:
+          title: "좋은 선택, 놓치지 마세요"
+          body: "{scene_hint}의 핵심 포인트를 바로 만나요."
+        push_903:
+          title: "탭 한 번으로 산뜻한 변화"
+          body: "오늘 추천 세팅을 바로 써 보세요."
+      - headline: "오늘의 핵심 픽 준비 완료"
+        cta: "열기"
+        push_901:
+          title: "더 깔끔한 선택이 기다려요"
+          body: "{category_label}을 열고 오늘 추천을 활용해 보세요."
+        push_902:
+          title: "완성도 높은 구성 오픈"
+          body: "정성껏 고른 조합을 둘러보세요."
+        push_903:
+          title: "가볍게 얻는 작은 만족"
+          body: "한 번의 탭으로 지금 확인하세요."
+    reward:
+      - headline: "보너스 코인이 기다려요 💰"
+        cta: "바로 받기"
+        push_901:
+          title: "보상 게이지가 쑥쑥! 💵"
+          body: "{category_label}에서 코인을 모으고 상자를 열어 보세요."
+        push_902:
+          title: "반짝이는 혜택 대기 중 🪙"
+          body: "{scene_hint}을 짧게 즐기고 추가 드롭을 받아요."
+        push_903:
+          title: "오늘 코인 준비 끝 🎉"
+          body: "지금 열고 즐겁게 혜택을 쌓아 보세요."
+      - headline: "오늘 선물과 코인 챙기기 🎁"
+        cta: "챙기기"
+        push_901:
+          title: "신선한 코인이 도착했어요! 💰"
+          body: "{category_label}에 들러 선물 상자를 열어 보세요."
+        push_902:
+          title: "추가 혜택 타임 켜졌어요 ✨"
+          body: "반짝일 때 가볍게 한 판 즐겨요."
+        push_903:
+          title: "오늘도 기분 좋게 플러스 💵"
+          body: "즐기면서 보상 단계를 채워 보세요."
+reward_prop_hooks:
+  lucky_wheel:
+    label: "행운의 룰렛"
+    headline: "행운의 룰렛 돌려볼까요 🎡"
+    push_hint: "오늘의 행운의 룰렛으로 보너스 코인을 모아 보세요! 🪙"
+  reward_reels:
+    label: "리워드 릴"
+    headline: "맞추고 돌리는 리워드 릴 🎰"
+    push_hint: "반짝이는 릴을 한 번 돌려 기분 좋은 혜택을 만나요! 💰"
+  treasure_chest:
+    label: "보물 상자"
+    headline: "반짝이는 보물 상자 오픈 🎁"
+    push_hint: "보너스 코인이 담긴 보물 상자가 열리길 기다려요! 🪙"
+  mystery_gifts:
+    label: "미스터리 선물"
+    headline: "오늘의 선물 열어보기 🎁"
+    push_hint: "어떤 상자에서 추가 코인이 나올지 확인해 보세요! ✨"
+  scratch_card:
+    label: "스크래치 카드"
+    headline: "긁어서 보너스 확인 💵"
+    push_hint: "새 스크래치 카드로 오늘의 깜짝 혜택을 만나요! 💰"
+  golden_piggy:
+    label: "황금 돼지"
+    headline: "황금 돼지 가득 채우기 🪙"
+    push_hint: "한 판 이길 때마다 황금 돼지에 코인이 쏙쏙! 💰"
+fallback_ctas:
+  regular:
+    - "지금 보기"
+    - "열기"
+    - "살펴보기"
+    - "바로 시작"
+    - "도전하기"
+    - "쉬어가기"
+    - "열어보기"
+    - "체크하기"
+  reward:
+    - "받기"
+    - "돌리기"
+    - "챙기기"
+    - "모으기"
+    - "혜택 보기"
+    - "열기"
+    - "바로 받기"
+    - "도전하기"
+fallback_openers:
+  regular:
+    - "오늘"
+    - "지금"
+    - "작은"
+    - "새로"
+    - "편안"
+    - "탭한"
+  reward:
+    - "보너스"
+    - "깜짝"
+    - "반짝"
+    - "신규"
+    - "매일"
+    - "기분"

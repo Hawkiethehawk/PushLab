@@ -1,0 +1,115 @@
+category_id: cleaner
+display_name: 清理
+family: utility
+description: 相册整理、重复文件识别与存储空间清爽管理实用工具。
+monetization_mode: regular
+is_game: false
+allow_reward_copy: false
+allow_cash_emoji: false
+allowed_styles:
+- japanese_cel
+- korean_manhwa
+- american_pop
+- modern_flat
+- clay_paper
+- watercolor_storybook
+- natural_lifestyle_photo
+- miniature_3d
+default_styles:
+- modern_flat
+- miniature_3d
+- clay_paper
+excluded_styles:
+- neon_arcade
+- retro_pixel
+brand_cta_hex: '#0F766E'
+cta_palette:
+- '#0F766E'
+- '#0369A1'
+- '#1D4ED8'
+- '#047857'
+- '#1E3A8A'
+dual_world_mode: unified
+scenes:
+- scene_id: linen_closet_refresh
+  label: 清爽衣柜收纳
+  prompt_hint: open wooden closet shelf transitioning into neatly folded crisp pastel stacks
+  lighting: bright fresh morning breeze daylight
+- scene_id: photo_album_table
+  label: 相片桌面整理
+  prompt_hint: clean studio desk sorting fanned glossy photo cards into neat tidy piles
+  lighting: clear even daylight
+- scene_id: ceramic_desk_reset
+  label: 极简书桌归位
+  prompt_hint: calm workspace tray holding sleek brush, sparkling glass jar, and stacked cards
+  lighting: soft airy morning light
+- scene_id: atelier_drawer_grid
+  label: 分格收纳抽屉
+  prompt_hint: top-down wooden drawer with neat geometric compartments and tidy paper tabs
+  lighting: clean bright diffused light
+- scene_id: botanical_laundry_shelf
+  label: 阳光洗护架
+  prompt_hint: fresh white shelf with folded linen towels, glass spray bottle, and eucalyptus sprig
+  lighting: crisp sunlit morning glare-free light
+- scene_id: gallery_wall_curation
+  label: 画廊墙面精简
+  prompt_hint: minimal white studio wall showing curated duplicate photo frames pared to one hero
+  lighting: soft directional gallery daylight
+- scene_id: stationery_tray_sparkle
+  label: 文具托盘焕新
+  prompt_hint: orderly mint ceramic tray holding neat geometric blocks and sparkling dust wisps
+  lighting: cool bright studio key light
+- scene_id: archive_box_labeling
+  label: 归档箱分拣角
+  prompt_hint: bright tidy storage corner with clean translucent bins and neat color tags
+  lighting: clear natural daylight
+- scene_id: breezy_window_desk
+  label: 明净窗边工作台
+  prompt_hint: uncluttered light-wood desk with gentle breeze curtains and sparkling clean surface
+  lighting: luminous clean morning sun
+gameplay_contract:
+  core_action: tidy cluttered abstract tiles or photo cards into crisp empty organizer trays
+  forbidden_visuals:
+  - fake GB numbers
+  - fake virus warning
+  - fake 100% cleaned meter
+  ui_focus: breezy sparkles, neat photo stacks, clean open tray contrast
+forbidden_terms:
+- virus detected
+- phone will crash
+- freed 10gb
+- 100% cleaned
+value_pillars:
+- pillar_id: calm_declutter
+  label: 轻松告别杂乱
+  summary: 用从杂乱到整洁的视觉秩序传达清爽感
+  angles:
+  - calm_ritual
+  - fresh_drop
+- pillar_id: photo_sorting
+  label: 相册相似图精简
+  summary: 展示叠放照片卡片整理成单一精选
+  angles:
+  - curiosity
+  - light_challenge
+- pillar_id: breezy_space
+  label: 呼吸感空间体验
+  summary: 明亮色调与留白突出轻量感
+  angles:
+  - instant_thrill
+default_cta_labels:
+  EN: Open Now
+  PT: Abrir Agora
+  JA: 今すぐ開く
+  KO: 지금 열기
+  ES: Abrir Ahora
+  ID: Buka Sekarang
+reference_keywords:
+- storage cleaner
+- photo organizer
+- duplicate cleanup
+- tidy files
+safety_notes:
+- 禁止伪造具体容量数字、清理完成状态、品牌词或系统恐吓弹窗
+cooldown_batches: 3
+enabled: true

@@ -1,0 +1,114 @@
+schema_version: 1
+months:
+  "1":
+    default:
+      theme: "fresh new-year reset"
+      color_mood: "crisp electric cobalt, frost white, champagne gold"
+      visual_accents: "clean geometric light rays and optimistic airy sparkles"
+      copy_hook: "fresh_drop"
+    JP:
+      theme: "New Year Hatsuhinode glow and clean start"
+      color_mood: "vermilion red, sunrise gold, porcelain white"
+      visual_accents: "warm sunrise fans and crisp geometric gold flecks"
+      copy_hook: "fresh_drop"
+  "2":
+    default:
+      theme: "warm neon romance and crisp late-winter brightness"
+      color_mood: "coral rose, royal violet, warm amber"
+      visual_accents: "soft bokeh hearts, glossy light ribbons, iridescent sheen"
+      copy_hook: "curiosity"
+  "3":
+    default:
+      theme: "early spring renewal and botanical energy"
+      color_mood: "emerald mint, sunlit buttercup, sky azure"
+      visual_accents: "fresh translucent petals, sunlit shafts, crisp botanical edges"
+      copy_hook: "fresh_drop"
+    JP:
+      theme: "sakura blossom season and breezy daylight"
+      color_mood: "luminous sakura pink, clear cerulean, warm gold"
+      visual_accents: "drifting blossom petals and sparkling diagonal sunlight"
+      copy_hook: "fresh_drop"
+  "4":
+    default:
+      theme: "vibrant spring pop and playful outdoor color"
+      color_mood: "aqua teal, marigold yellow, lavender pop"
+      visual_accents: "playful floating prisms and bold daylight contrast"
+      copy_hook: "instant_thrill"
+  "5":
+    default:
+      theme: "sunlit golden bloom and upbeat momentum"
+      color_mood: "citrus coral, bright cobalt, creamy ivory"
+      visual_accents: "layered color waves and crisp morning highlights"
+      copy_hook: "instant_thrill"
+  "6":
+    default:
+      theme: "bright early-summer splash and electric skies"
+      color_mood: "pool turquoise, tangerine orange, crisp white"
+      visual_accents: "water caustics, sun flares, bold geometric stripes"
+      copy_hook: "instant_thrill"
+  "7":
+    default:
+      theme: "peak summer vibrancy and festival energy"
+      color_mood: "electric cyan, sunset magenta, solar gold"
+      visual_accents: "luminous bokeh bursts and dynamic diagonal motion lines"
+      copy_hook: "light_challenge"
+  "8":
+    default:
+      theme: "sunset beach glow and tropical clarity"
+      color_mood: "lagoon blue, coral peach, molten gold"
+      visual_accents: "shimmering gradient bands and warm lens flare"
+      copy_hook: "calm_ritual"
+  "9":
+    default:
+      theme: "crisp autumn kickoff and polished editorial tones"
+      color_mood: "burnt amber, deep teal, warm alabaster"
+      visual_accents: "structured geometric arches and golden rim glow"
+      copy_hook: "fresh_drop"
+  "10":
+    default:
+      theme: "autumn festival contrast and bold twilight energy"
+      color_mood: "violet indigo, glowing pumpkin amber, electric lime accent"
+      visual_accents: "playful dramatic rim lighting and crisp layered silhouettes"
+      copy_hook: "curiosity"
+  "11":
+    default:
+      theme: "luminous late-autumn warmth and bold shopping-season pop"
+      color_mood: "crimson berry, metallic gold, deep midnight indigo"
+      visual_accents: "kinetic ribbon sweeps and glowing prism sparkles"
+      copy_hook: "instant_thrill"
+  "12":
+    default:
+      theme: "year-end celebration lights and crisp futuristic glow"
+      color_mood: "royal sapphire, ruby crimson, dazzling champagne gold"
+      visual_accents: "festive bokeh orbs, crisp starbursts, iridescent confetti sheen"
+      copy_hook: "fresh_drop"
+    US:
+      theme: "winter holiday lights and bold year-end refresh"
+      color_mood: "electric sapphire, ruby red, radiant gold"
+      visual_accents: "twinkling festival bokeh, glossy glass ribbons, crisp starbursts"
+      copy_hook: "fresh_drop"
+    JP:
+      theme: "winter illumination nights and crisp stylish glow"
+      color_mood: "cobalt blue, champagne gold, pearlescent ice"
+      visual_accents: "shimmering illumination orbs and sleek glass reflections"
+      copy_hook: "fresh_drop"
+    KR:
+      theme: "year-end neon city sparkle and chic winter style"
+      color_mood: "icy violet, rose gold, deep sapphire"
+      visual_accents: "glossy light streaks and crisp bokeh layers"
+      copy_hook: "fresh_drop"
+    BR:
+      theme: "vibrant summer holiday fiesta and solar energy"
+      color_mood: "tropical emerald, solar yellow, electric coral"
+      visual_accents: "sunny geometric sunburst rays and joyful confetti glow"
+      copy_hook: "instant_thrill"
+    MX:
+      theme: "festive year-end radiance and warm bold color"
+      color_mood: "fiesta magenta, golden amber, turquoise pop"
+      visual_accents: "radiant paper-cut color bands and celebratory sparkles"
+      copy_hook: "fresh_drop"
+    ID:
+      theme: "bright tropical year-end glow and joyful renewal"
+      color_mood: "turquoise, sunset gold, coral berry"
+      visual_accents: "clean radiant arcs and lively luminous particles"
+      copy_hook: "fresh_drop"

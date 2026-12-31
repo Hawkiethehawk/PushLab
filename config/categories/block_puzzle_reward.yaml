@@ -1,0 +1,121 @@
+category_id: block_puzzle_reward
+display_name: 方块拼图（网赚）
+family: finance_reward
+description: 木质与宝石积木填行消除游戏，叠加宝箱、幸运转盘与金币任务激励反馈。
+monetization_mode: reward
+is_game: true
+allow_reward_copy: true
+allow_cash_emoji: true
+allowed_styles:
+- japanese_cel
+- korean_manhwa
+- american_pop
+- modern_flat
+- clay_paper
+- watercolor_storybook
+- miniature_3d
+- neon_arcade
+- retro_pixel
+default_styles:
+- miniature_3d
+- clay_paper
+- american_pop
+- modern_flat
+excluded_styles:
+- natural_lifestyle_photo
+brand_cta_hex: '#9A3412'
+cta_palette:
+- '#9A3412'
+- '#B45309'
+- '#166534'
+- '#1E40AF'
+- '#BE123C'
+dual_world_mode: unified
+scenes:
+- scene_id: walnut_chest_clear
+  label: 木盘清行开箱
+  prompt_hint: warm sculpted oak block board bursting a glowing full row beside a gleaming treasure chest
+  lighting: warm crisp studio key light
+- scene_id: gold_block_cascade
+  label: 流金方块连消
+  prompt_hint: deep teal mat illuminating chunky amber and emerald blocks unlocking floating gold sparkles
+  lighting: vivid gold-teal rim glow
+- scene_id: lucky_wheel_workshop
+  label: 幸运转盘积木台
+  prompt_hint: cheerful miniature workshop pairing crisp wooden puzzle grid with glossy bonus prize wheel
+  lighting: bright warm daylight
+- scene_id: piggy_snap_table
+  label: 金猪礼赏棋盘
+  prompt_hint: clean pastel tray snapping beveled cubes into a full glowing bar beside a cute golden piggy
+  lighting: soft even tabletop light
+- scene_id: gift_row_sweep
+  label: 礼盒扫光满行
+  prompt_hint: vivid pop-art square grid sweeping a radiant horizontal beam toward a satin gift box
+  lighting: punchy vibrant commercial light
+- scene_id: emerald_vault_grid
+  label: 翡翠礼库拼盘
+  prompt_hint: refined matte jade board featuring crisp ruby and gold geometric tiles glowing brightly
+  lighting: crisp angled warm key light
+- scene_id: arcade_bonus_streak
+  label: 霓虹街机积木奖
+  prompt_hint: sleek midnight grid pulsing electric gold line-clear waves into a glowing reward emblem
+  lighting: electric neon rim glow
+- scene_id: honey_wood_scratch
+  label: 蜜木刮卡惊喜
+  prompt_hint: warm honey-grain board holding smooth block shapes beside a shiny golden scratch card prop
+  lighting: gentle sunny studio light
+- scene_id: clay_trophy_plinth
+  label: 黏土奖杯积木台
+  prompt_hint: tactile rounded clay square board crowning a cleared row with sparkling golden stars
+  lighting: cheerful bright softbox light
+gameplay_contract:
+  core_action: snap geometric blocks to clear a glowing full line and charge a golden treasure chest or reward meter cue
+  forbidden_visuals:
+  - guaranteed cash payout amounts
+  - fake bank screenshots
+  - natural lifestyle photo clutter
+  ui_focus: single crisp block grid + golden row-clear streak feeding a reward prop
+forbidden_terms:
+- guaranteed payout
+- 100% cash out
+- get rich quick
+- instant bank deposit
+- fixed daily income
+- zero effort salary
+value_pillars:
+- pillar_id: clear_row_bonus
+  label: 整行清除触发奖励
+  summary: 木块卡位清行直接连接礼盒/转盘反馈
+  angles:
+  - reward_hook
+  - instant_thrill
+- pillar_id: tactile_craft
+  label: 精致木质宝石质感
+  summary: 清晰棋盘网格与高对比配色
+  angles:
+  - fresh_drop
+  - curiosity
+- pillar_id: steady_challenge
+  label: 轻松烧脑每日惊喜
+  summary: 不夸大收益，强调任务进度
+  angles:
+  - light_challenge
+  - calm_ritual
+default_cta_labels:
+  EN: Claim & Play
+  PT: Jogar e Ganhar
+  JA: 報酬と遊ぶ
+  KO: 보상 받기
+  ES: Jugar y Ganar
+  ID: Main & Klaim
+reference_keywords:
+- block puzzle rewards
+- wood block bonus
+- prize chest
+- line clear reward
+safety_notes:
+- 奖励品类仅表达真实任务进度、抽奖转盘、礼盒或金币反馈，不承诺固定收益或保底提现金额
+- 不虚构具体到账数字、银行流水或瞬时暴富界面
+- 排除自然生活摄影，严守单盘面与奖励真实性边界
+cooldown_batches: 3
+enabled: true

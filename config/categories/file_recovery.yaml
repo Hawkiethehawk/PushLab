@@ -1,0 +1,114 @@
+category_id: file_recovery
+display_name: 文件恢复
+family: utility
+description: 面向误删照片、视频与文档的检索扫描与预览恢复工具。
+monetization_mode: regular
+is_game: false
+allow_reward_copy: false
+allow_cash_emoji: false
+allowed_styles:
+- japanese_cel
+- korean_manhwa
+- american_pop
+- modern_flat
+- clay_paper
+- watercolor_storybook
+- natural_lifestyle_photo
+- miniature_3d
+default_styles:
+- modern_flat
+- miniature_3d
+- natural_lifestyle_photo
+excluded_styles:
+- neon_arcade
+- retro_pixel
+brand_cta_hex: '#0369A1'
+cta_palette:
+- '#0369A1'
+- '#0F766E'
+- '#1D4ED8'
+- '#334155'
+- '#1E40AF'
+dual_world_mode: unified
+scenes:
+- scene_id: darkroom_light_table
+  label: 暗房看片灯箱
+  prompt_hint: warm illuminated light table displaying crisp glowing photo slides and loupe lens
+  lighting: soft focused backlight table glow
+- scene_id: memory_box_desk
+  label: 铁盒相册书桌
+  prompt_hint: open keepsake tin revealing neatly preserved travel snapshot cards and magnifying glass
+  lighting: warm gentle afternoon light
+- scene_id: film_archive_shelf
+  label: 胶片档案柜台
+  prompt_hint: clean studio shelf holding labeled media reels and tidy translucent sleeve folders
+  lighting: even neutral studio illumination
+- scene_id: editor_preview_desk
+  label: 剪辑台缩略图
+  prompt_hint: calm editing desk with clean grid of glowing video thumbnail tiles under soft beam
+  lighting: balanced cool-warm studio light
+- scene_id: archivist_flatlay
+  label: 归档整理俯拍
+  prompt_hint: overhead view of faded outline cards snapping cleanly into crisp full-color prints
+  lighting: soft diffused daylight
+- scene_id: ceramic_tray_scan
+  label: 托盘检索台
+  prompt_hint: tidy slate tray where glowing glass magnifier passes over crisp square media tiles
+  lighting: clean crisp cool key light
+- scene_id: sunlit_journal_table
+  label: 阳光回忆手账桌
+  prompt_hint: open linen scrapbook table gathering loose photo prints back into neat rows
+  lighting: soft warm morning sun
+- scene_id: cloud_folder_bridge
+  label: 云端文件夹台
+  prompt_hint: clean desk pedestal connecting translucent archive box to glowing display frame
+  lighting: bright airy daylight
+- scene_id: studio_gallery_rack
+  label: 工作室陈列架
+  prompt_hint: minimal oak rack holding glowing square video frames in calm sequence
+  lighting: soft architectural gallery light
+gameplay_contract:
+  core_action: surface faded photo or media thumbnail cards from layered archive trays for preview
+  forbidden_visuals:
+  - 100% recovery guarantee
+  - fake recovered count
+  - alarming red error dialog
+  ui_focus: magnifier sweep revealing crisp thumbnail cards inside organized folders
+forbidden_terms:
+- guaranteed recovery
+- 100% restored
+- permanently lost warning
+value_pillars:
+- pillar_id: preview_first
+  label: 先预览再找回选项
+  summary: 只邀请查看检索结果，绝不夸张保证
+  angles:
+  - curiosity
+  - calm_ritual
+- pillar_id: media_types
+  label: 照片视频文档分区
+  summary: 多类型缩略图阵列一目了然
+  angles:
+  - fresh_drop
+  - light_challenge
+- pillar_id: gentle_reassurance
+  label: 安心冷静的视觉
+  summary: 稳定蓝青色调安抚误删焦虑
+  angles:
+  - calm_ritual
+default_cta_labels:
+  EN: Open Now
+  PT: Abrir Agora
+  JA: 今すぐ開く
+  KO: 지금 열기
+  ES: Abrir Ahora
+  ID: Buka Sekarang
+reference_keywords:
+- photo recovery
+- video thumbnail
+- restore files
+- media preview
+safety_notes:
+- 仅邀请用户查看可恢复预览选项，禁止承诺 100% 找回或虚构恢复数量
+cooldown_batches: 3
+enabled: true

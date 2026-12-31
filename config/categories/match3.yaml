@@ -1,0 +1,115 @@
+category_id: match3
+display_name: 消除
+family: game
+description: 经典三消与连击消除益智游戏，聚焦清脆爆裂手感与色彩爽感。
+monetization_mode: regular
+is_game: true
+allow_reward_copy: false
+allow_cash_emoji: false
+allowed_styles:
+- japanese_cel
+- korean_manhwa
+- american_pop
+- modern_flat
+- clay_paper
+- watercolor_storybook
+- miniature_3d
+- neon_arcade
+- retro_pixel
+default_styles:
+- miniature_3d
+- clay_paper
+- japanese_cel
+- american_pop
+excluded_styles:
+- natural_lifestyle_photo
+brand_cta_hex: '#BE123C'
+cta_palette:
+- '#BE123C'
+- '#1D4ED8'
+- '#0F766E'
+- '#B45309'
+- '#6D28D9'
+dual_world_mode: unified
+scenes:
+- scene_id: candy_island_board
+  label: 糖果浮岛棋盘
+  prompt_hint: floating pastel island plinth supporting glossy gem match-3 grid mid combo burst
+  lighting: bright joyful sunny sky light
+- scene_id: enchanted_grove_tiles
+  label: 森林宝石阵
+  prompt_hint: mossy sunlit clearing with luminous carved stone match board and glowing leaf sparkles
+  lighting: warm golden dappled forest beams
+- scene_id: bakery_glaze_tray
+  label: 甜品釉面盘
+  prompt_hint: glossy frosted pastry tray filled with colorful matching macaron and berry tiles
+  lighting: crisp cheerful patisserie lighting
+- scene_id: crystal_cavern_glow
+  label: 水晶洞窟盘面
+  prompt_hint: clean sapphire crystal alcove illuminating crisp glowing faceted matching gems
+  lighting: luminous cool-warm crystalline rim light
+- scene_id: meadow_picnic_grid
+  label: 花甸野餐棋盘
+  prompt_hint: bright stylized spring meadow board packed with vivid juicy fruit and blossom tiles
+  lighting: airy cheerful daylight
+- scene_id: clockwork_toy_table
+  label: 发条玩具桌
+  prompt_hint: charming painted wooden workshop table holding rounded tactile tile matching frame
+  lighting: warm cozy studio key light
+- scene_id: coral_reef_bubbles
+  label: 珊瑚海砖阵
+  prompt_hint: sunny shallow turquoise reef framing glossy pearl and shell match tiles with bubbles
+  lighting: sparkling sunlit underwater caustics
+- scene_id: festival_lantern_board
+  label: 灯笼庆典盘
+  prompt_hint: vibrant stylized twilight plaza glowing with jade and amber lanterns around a crisp tile board
+  lighting: warm festive lantern rim light
+- scene_id: starlit_arcade_stage
+  label: 星辉舞台盘
+  prompt_hint: glossy midnight arcade platform bursting with neon confetti above matched trio tiles
+  lighting: electric cyan and magenta glow
+gameplay_contract:
+  core_action: match three or more glossy faceted tiles on one crisp unified game board with sparkling combo burst
+  forbidden_visuals:
+  - duplicate boards
+  - cash/coin payout banner in regular mode
+  - photorealistic human face clutter
+  ui_focus: single clear grid segment, glowing matched trio, juicy particle burst
+forbidden_terms:
+- win real money
+- cash out
+- daily payout
+value_pillars:
+- pillar_id: juicy_combo
+  label: 三连爆裂超解压
+  summary: 强化高亮消除瞬间与清脆粒子反馈
+  angles:
+  - instant_thrill
+  - light_challenge
+- pillar_id: visual_variety
+  label: 色彩丰富一眼读懂
+  summary: 高辨识度棋子形状与清晰单盘面
+  angles:
+  - fresh_drop
+  - curiosity
+- pillar_id: casual_flow
+  label: 随时随地轻松来一局
+  summary: 传递碎片时间的治愈爽感
+  angles:
+  - calm_ritual
+default_cta_labels:
+  EN: Play Now
+  PT: Jogar Agora
+  JA: 今すぐ遊ぶ
+  KO: 지금 플레이
+  ES: Jugar Ahora
+  ID: Main Sekarang
+reference_keywords:
+- match 3
+- tile match
+- combo burst
+- puzzle board
+safety_notes:
+- 常规品类严格隔离网赚现金/提现暗示；排除自然生活摄影风格
+cooldown_batches: 3
+enabled: true

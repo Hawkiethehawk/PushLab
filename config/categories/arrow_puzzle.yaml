@@ -1,0 +1,115 @@
+category_id: arrow_puzzle
+display_name: 箭头
+family: game
+description: 方向箭头解谜逃脱游戏，点击疏通交错彩箭路径并清屏过关。
+monetization_mode: regular
+is_game: true
+allow_reward_copy: false
+allow_cash_emoji: false
+allowed_styles:
+- japanese_cel
+- korean_manhwa
+- american_pop
+- modern_flat
+- clay_paper
+- watercolor_storybook
+- miniature_3d
+- neon_arcade
+- retro_pixel
+default_styles:
+- miniature_3d
+- modern_flat
+- american_pop
+- clay_paper
+excluded_styles:
+- natural_lifestyle_photo
+brand_cta_hex: '#1D4ED8'
+cta_palette:
+- '#1D4ED8'
+- '#0F766E'
+- '#6D28D9'
+- '#B45309'
+- '#BE123C'
+dual_world_mode: unified
+scenes:
+- scene_id: ivory_grid_studio
+  label: 象牙白清晰棋盘
+  prompt_hint: clean sculpted ivory square board with bold coral, teal, and indigo arrows sliding free
+  lighting: crisp bright studio key light
+- scene_id: slate_neon_escape
+  label: 午夜霓虹矢阵
+  prompt_hint: sleek dark slate board where luminous cyan and amber arrows streak smoothly outward
+  lighting: electric rim-lit glow
+- scene_id: pastel_clay_arrows
+  label: 黏土积木箭阵
+  prompt_hint: soft rounded clay puzzle frame holding chunky smiling directional arrow tiles
+  lighting: cheerful even tabletop light
+- scene_id: wooden_maze_tray
+  label: 原木滑道解谜
+  prompt_hint: refined pale birch box tray guiding crisp painted arrows along clean exit grooves
+  lighting: warm morning daylight
+- scene_id: sky_island_arrows
+  label: 天空浮岛路径
+  prompt_hint: floating minimal geometric platform with vivid glossy arrows zipping off open edges
+  lighting: fresh airy sunlit sky
+- scene_id: blueprint_vector_pad
+  label: 极简蓝图矢道
+  prompt_hint: stylish cobalt drafting mat highlighting one glowing golden arrow breaking free
+  lighting: clean diffused studio light
+- scene_id: coral_arcade_deck
+  label: 波普街机箭头
+  prompt_hint: punchy solid-color pop-art board radiating dynamic speed streaks behind exiting arrows
+  lighting: high-energy crisp lighting
+- scene_id: jade_courtyard_grid
+  label: 青玉庭院石阵
+  prompt_hint: calm sculpted cream stone grid adorned with glossy emerald and vermilion arrow tiles
+  lighting: gentle angled golden sun
+- scene_id: frosted_glass_board
+  label: 磨砂玻璃矢局
+  prompt_hint: layered translucent frosted-glass tiles casting crisp colorful shadows as arrows glide
+  lighting: cool crisp modern daylight
+gameplay_contract:
+  core_action: slide crisp glowing directional arrows clear out of a neat interlocking puzzle grid without colliding
+  forbidden_visuals:
+  - natural photo clutter
+  - cash payout banners in regular mode
+  - messy unreadable mazes
+  ui_focus: bold colorful directional arrow blocks, glowing exit motion trail
+forbidden_terms:
+- win real money
+- cash out
+- daily earnings
+value_pillars:
+- pillar_id: tap_to_unblock
+  label: 找准顺序一键飞出
+  summary: 用流光尾迹表现疏通箭阵的畅快
+  angles:
+  - instant_thrill
+  - light_challenge
+- pillar_id: clean_logic
+  label: 极简规则一眼就懂
+  summary: 鲜明方向与配色降低理解门槛
+  angles:
+  - curiosity
+  - fresh_drop
+- pillar_id: satisfying_clear
+  label: 逐一清空强迫症福音
+  summary: 营造整洁清屏的治愈感
+  angles:
+  - calm_ritual
+default_cta_labels:
+  EN: Play Now
+  PT: Jogar Agora
+  JA: 今すぐ遊ぶ
+  KO: 지금 플레이
+  ES: Jugar Ahora
+  ID: Main Sekarang
+reference_keywords:
+- arrow puzzle
+- tap away
+- direction escape
+- clear grid
+safety_notes:
+- 常规模式排除现金/网赚文案；排除自然生活摄影风格
+cooldown_batches: 3
+enabled: true

@@ -1,0 +1,122 @@
+category_id: water_sort_reward
+display_name: 水排序（网赚）
+family: finance_reward
+description: 彩色液体试管归类益智游戏，融合任务进度礼盒、金币与抽奖激励反馈。
+monetization_mode: reward
+is_game: true
+allow_reward_copy: true
+allow_cash_emoji: true
+allowed_styles:
+- japanese_cel
+- korean_manhwa
+- american_pop
+- modern_flat
+- clay_paper
+- watercolor_storybook
+- miniature_3d
+- neon_arcade
+- retro_pixel
+default_styles:
+- miniature_3d
+- japanese_cel
+- clay_paper
+- american_pop
+excluded_styles:
+- natural_lifestyle_photo
+brand_cta_hex: '#0F766E'
+cta_palette:
+- '#0F766E'
+- '#B45309'
+- '#1D4ED8'
+- '#BE123C'
+- '#6D28D9'
+dual_world_mode: unified
+scenes:
+- scene_id: elixir_chest_pour
+  label: 满管亮光开宝箱
+  prompt_hint: sleek glass tube pouring radiant turquoise liquid as a golden bonus chest pops with sparkles
+  lighting: crisp sunlit studio rim light
+- scene_id: lucky_wheel_vials
+  label: 彩液转盘工坊
+  prompt_hint: bright clean rack holding jewel-toned layered tubes beside a cheerful glossy prize wheel
+  lighting: airy balanced daylight
+- scene_id: golden_cork_reward
+  label: 金塞满管庆典
+  prompt_hint: glossy pastel vials sealing cleanly with golden corks amid shimmering coin bursts
+  lighting: warm joyful tabletop glow
+- scene_id: piggy_potion_tray
+  label: 金猪彩液托盘
+  prompt_hint: tactile sculpted ceramic tray linking crisp matched tubes to a gleaming golden piggy icon
+  lighting: bright even softbox light
+- scene_id: midnight_neon_flasks
+  label: 星夜霓虹液瓶
+  prompt_hint: deep navy plinth lighting up glowing cyan and amber pouring streams beside a reward badge
+  lighting: vivid neon rim lighting
+- scene_id: gift_ribbon_rack
+  label: 礼盒彩管展架
+  prompt_hint: clean sculpted white rack with pouring berry stream next to an opening golden gift box
+  lighting: bright joyful commercial light
+- scene_id: jade_courtyard_bonus
+  label: 玉庭花露礼盘
+  prompt_hint: serene bright stone stand featuring crisp pouring jade liquid and subtle golden star sparkles
+  lighting: warm golden morning light
+- scene_id: arcade_pop_tubes
+  label: 波普弹跳液管
+  prompt_hint: bold solid-color backdrop amplifying crisp pouring arcs and shiny prize ribbon accents
+  lighting: punchy vivid studio light
+- scene_id: crystal_scratch_bar
+  label: 水晶刮卡液台
+  prompt_hint: frosted glass counter holding gleaming filled tubes paired with a sparkling golden ticket
+  lighting: crisp cool-warm key light
+gameplay_contract:
+  core_action: pour luminous colored liquids into matching crisp glass tubes to sparkle-fill a golden bonus chest or spinning
+    prize wheel
+  forbidden_visuals:
+  - guaranteed cash amounts
+  - fake bank payout screens
+  - natural photo clutter
+  ui_focus: single tilted tube stream, completed solid-color glow, golden reward prop
+forbidden_terms:
+- guaranteed payout
+- 100% cash out
+- get rich quick
+- instant bank deposit
+- fixed daily income
+- zero effort salary
+value_pillars:
+- pillar_id: fill_and_unlock
+  label: 归满一管解锁礼盒
+  summary: 用满管金塞闪光衔接奖励激励
+  angles:
+  - reward_hook
+  - instant_thrill
+- pillar_id: soothing_pour
+  label: 丝滑倾倒轻松解压
+  summary: 治愈液流与明亮配色保留核心乐趣
+  angles:
+  - calm_ritual
+  - fresh_drop
+- pillar_id: clear_progress
+  label: 关卡进度直观透明
+  summary: 呈现真实奖励道具，不虚构金额
+  angles:
+  - curiosity
+  - light_challenge
+default_cta_labels:
+  EN: Claim & Play
+  PT: Jogar e Ganhar
+  JA: 報酬と遊ぶ
+  KO: 보상 받기
+  ES: Jugar y Ganar
+  ID: Main & Klaim
+reference_keywords:
+- water sort rewards
+- color tubes bonus
+- prize wheel
+- liquid puzzle
+safety_notes:
+- 奖励品类仅表达真实任务进度、抽奖转盘、礼盒或金币反馈，不承诺固定收益或保底提现金额
+- 不虚构具体到账数字、银行流水或瞬时暴富界面
+- 排除自然生活摄影，保持玻璃液体高通透与明确奖励道具
+cooldown_batches: 3
+enabled: true
